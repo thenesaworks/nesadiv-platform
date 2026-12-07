@@ -34,13 +34,54 @@
   <meta name="twitter:description" content="Decode Indian CTCs, verify your exact market worth, and negotiate with verified Q4 2026 salary bands." />
   <meta name="twitter:image" content="https://www.nesadiv.com/logo.png" />
 
-  <!-- Anti-FOUT Typography: Preconnect + display=optional -->
+  <!-- Anti-FOUT Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=optional" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="/assets/css/main.css" />
+
+  <style>
+    .nd-grid-bg {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+    }
+    .nd-dark-grid {
+      background-size: 32px 32px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    }
+    input[type="range"].nd-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"].nd-slider::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: #1e293b;
+    }
+    input[type="range"].nd-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -6px;
+      background-color: #38bdf8;
+      border: 2px solid #020617;
+      height: 18px;
+      width: 18px;
+      border-radius: 50%;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.25);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].nd-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+  </style>
 
   <!-- Comprehensive AEO, SEO & Google Sitelinks JSON-LD Graph -->
   <script type="application/ld+json">
@@ -158,90 +199,138 @@
   }
   </script>
 </head>
-<body class="bg-white text-slate-900 antialiased">
+<body class="bg-white text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
 
   <!-- Global Master Header & 3-Column Mega Menu -->
   <div id="nd-header"></div>
 
   <main id="nd-main-content">
 
-    <!-- 1. HERO SECTION: Institutional Split Layout -->
-    <section class="border-b border-slate-200 bg-gradient-to-b from-slate-50/90 to-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+    <!-- 1. HERO SECTION: Institutional Architectural Grid + Live Interactive CTC X-Ray -->
+    <section class="relative overflow-hidden border-b border-slate-200 nd-grid-bg">
+      <!-- Subtle Ambient Radial Glow -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-[560px] h-[560px] rounded-full bg-blue-500/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-40 -left-24 w-[420px] h-[420px] rounded-full bg-cyan-400/10 blur-3xl"></div>
 
-          <!-- Left: Core Value Prop -->
-          <div class="lg:col-span-7">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-blue-50 border border-blue-200 text-[9px] font-mono-num font-semibold text-blue-900 uppercase tracking-wider mb-5">
-              <span class="w-2 h-2 rounded-full" style="background-color:#59C3DB;"></span>
-              Q4 2026 Verified Index &middot; Experienced Professionals (6+ Mos)
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-22">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <!-- Left Column: High-Authority Editorial Value Proposition -->
+          <div class="lg:col-span-6">
+            <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-white border border-slate-200/90 shadow-xs text-[10px] font-mono-num font-semibold text-slate-800 uppercase tracking-wider mb-6">
+              <span class="relative flex h-2 w-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+              </span>
+              <span>Q4 2026 Index Live &middot; 6+ Mos Experience</span>
             </div>
 
-            <h1 class="font-display text-[28px] sm:text-[46px] font-extrabold tracking-tight text-slate-950 leading-[1.08] mb-5">
-              Stop negotiating blind.<br />
-              <span class="text-blue-600">Know your exact market worth.</span>
+            <h1 class="font-display text-[32px] sm:text-[48px] font-extrabold tracking-tight text-slate-950 leading-[1.06] mb-5">
+              Compensation,<br />
+              <span class="bg-gradient-to-r from-blue-600 via-blue-700 to-cyan-600 bg-clip-text text-transparent">forensically decoded.</span>
             </h1>
 
-            <p class="text-[14px] sm:text-[16px] text-slate-600 leading-relaxed mb-7 max-w-2xl">
-              Indian CTC letters routinely hide phantom components, inflated variable pay, and illiquid ESOPs. NesaDiv strips away the noise with deterministic 2026–27 tax math and verified P25–P90 market percentiles across Indian metros.
+            <p class="text-[14px] sm:text-[16px] text-slate-600 leading-relaxed mb-8 max-w-xl">
+              Indian offer letters inflate headline CTC with phantom variables, illiquid ESOPs, and employer-side deductions. NesaDiv isolates your <strong>True Net Monthly In-Hand</strong> under FY 2026–27 tax rules and benchmarks you against verified P25–P90 metro bands.
             </p>
 
-            <div class="flex flex-wrap items-center gap-3">
-              <a href="/ctc-decompiler.html" class="nd-btn-primary px-5 py-3 text-[12px]">
-                Decompile Your CTC (Free)
+            <!-- Primary Action Cluster -->
+            <div class="flex flex-wrap items-center gap-3 mb-8">
+              <a href="/ctc-decompiler.html" class="nd-btn-primary px-5 py-3 text-[13px] shadow-sm shadow-blue-600/20 inline-flex items-center gap-2">
+                <span>Decompile Your CTC</span>
+                <span class="text-[10px] font-mono-num uppercase px-1.5 py-0.5 rounded bg-white/15">Free</span>
               </a>
-              <a href="/salary-dossier.html" class="nd-btn-accent px-5 py-3 text-[12px] inline-flex items-center gap-2">
+              <a href="/salary-dossier.html" class="nd-btn-accent px-5 py-3 text-[13px] inline-flex items-center gap-2">
                 <span>Get Pro Se PSWR</span>
-                <span class="font-mono-num text-[10px] bg-white/20 px-1.5 py-0.5 rounded">₹299</span>
+                <span class="font-mono-num text-[11px] bg-white/20 px-1.5 py-0.5 rounded">₹299</span>
               </a>
-              <a href="/dashboard/login.html" data-no-pjax="true" class="px-5 py-3 text-[12px] font-semibold text-slate-800 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 transition">
-                Member Dashboard &rarr;
+              <a href="/dashboard/login.html" data-no-pjax="true" class="px-4 py-3 text-[13px] font-semibold text-slate-700 hover:text-slate-950 transition inline-flex items-center gap-1">
+                <span>Member Portal</span>
+                <span>&rarr;</span>
               </a>
             </div>
 
-            <div class="mt-6 pt-5 border-t border-slate-200/80 flex flex-wrap items-center gap-x-6 gap-y-2 text-[10px] text-slate-500">
-              <span class="inline-flex items-center gap-1.5"><strong class="text-slate-800">Zero-BGV Policy:</strong> We never contact your employers</span>
-              <span>&middot;</span>
-              <span>Under 6 months exp? <a href="https://www.competence.co.in" target="_blank" rel="noopener" class="font-semibold text-blue-600 hover:underline">Visit Competence.co.in &nearr;</a></span>
+            <!-- Trust & Routing Bar -->
+            <div class="pt-5 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-[11px] text-slate-500">
+              <div class="flex items-center gap-2">
+                <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+                <span><strong class="text-slate-800">Zero-BGV Policy:</strong> 100% private. Employers never contacted.</span>
+              </div>
+              <span class="hidden sm:inline text-slate-300">|</span>
+              <div>
+                Under 6 mos exp? <a href="https://www.competence.co.in" target="_blank" rel="noopener" class="font-semibold text-blue-600 hover:underline">Competence.co.in &nearr;</a>
+              </div>
             </div>
           </div>
 
-          <!-- Right: Live Institutional Benchmark Snapshot Card -->
-          <div class="lg:col-span-5">
-            <div class="nd-card p-6 bg-white border-slate-200 shadow-sm">
-              <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-slate-100">
-                <div>
-                  <span class="block font-mono-num text-[8px] font-bold uppercase tracking-wider text-blue-600">Live Forensic Snapshot</span>
-                  <h2 class="font-display text-[12px] font-bold text-slate-950">Bengaluru &middot; Backend Engineer (3–5 Yrs)</h2>
+          <!-- Right Column: Interactive Live CTC X-Ray Terminal -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl bg-slate-950 text-white border border-slate-800 shadow-2xl shadow-slate-950/20 overflow-hidden nd-dark-grid">
+              <!-- Terminal Header -->
+              <div class="px-5 py-3.5 bg-slate-900/90 border-b border-slate-800 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                  <span class="ml-2 font-mono-num text-[10px] uppercase tracking-widest text-slate-400">Live CTC X-Ray &middot; FY 2026–27</span>
                 </div>
-                <span class="font-mono-num text-[8px] font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Q4 2026</span>
+                <span class="font-mono-num text-[9px] font-bold px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">INTERACTIVE</span>
               </div>
 
-              <div class="space-y-3 mb-5">
-                <div class="flex items-center justify-between text-[10px]">
-                  <span class="text-slate-500">P25 (Entry Band)</span>
-                  <span class="font-mono-num font-semibold text-slate-800">₹24.0 LPA Fixed</span>
+              <!-- Interactive Slider Control -->
+              <div class="p-6">
+                <div class="flex items-baseline justify-between mb-2">
+                  <label for="nd-hero-ctc-slider" class="text-[11px] font-mono-num uppercase tracking-wider text-slate-400">Drag Headline Offer CTC</label>
+                  <span id="nd-hero-ctc-val" class="font-mono-num text-[24px] font-extrabold text-white">₹28.0 LPA</span>
                 </div>
-                <div class="flex items-center justify-between text-[10px] py-2 px-3 rounded bg-slate-50 border border-slate-200/80">
-                  <span class="font-semibold text-slate-900">P50 (Market Median)</span>
-                  <span class="font-mono-num font-bold text-blue-600">₹32.0 LPA Fixed</span>
+                <input id="nd-hero-ctc-slider" type="range" min="12" max="80" step="1" value="28" class="w-full nd-slider mb-2" />
+                <div class="flex justify-between font-mono-num text-[9px] text-slate-500 mb-6">
+                  <span>₹12 LPA</span>
+                  <span>₹35 LPA</span>
+                  <span>₹60 LPA</span>
+                  <span>₹80 LPA</span>
                 </div>
-                <div class="flex items-center justify-between text-[10px] py-2 px-3 rounded bg-blue-50/70 border border-blue-200">
-                  <span class="font-semibold text-blue-950">P75 (Target Ask)</span>
-                  <span class="font-mono-num font-bold text-blue-700">₹42.0 LPA Fixed</span>
-                </div>
-                <div class="flex items-center justify-between text-[10px]">
-                  <span class="text-slate-500">P90 (Top Decile)</span>
-                  <span class="font-mono-num font-semibold text-slate-800">₹52.0 LPA Fixed</span>
-                </div>
-              </div>
 
-              <div class="p-3.5 rounded-lg bg-slate-950 text-white flex items-center justify-between">
-                <div>
-                  <span class="block text-[8px] font-mono-num uppercase tracking-wider" style="color:#59C3DB;">Phantom CTC Alert</span>
-                  <span class="text-[10px] text-slate-300">Avg. non-cash inflation in Indian offers</span>
+                <!-- Visual Decomposition Bar -->
+                <div class="mb-6">
+                  <div class="flex justify-between text-[10px] font-mono-num mb-1.5">
+                    <span class="text-emerald-400">True Net In-Hand (<span id="nd-inhand-pct">66%</span>)</span>
+                    <span class="text-amber-400">Tax &amp; EPF (<span id="nd-tax-pct">16%</span>)</span>
+                    <span class="text-rose-400">Phantom CTC (<span id="nd-phantom-pct">18%</span>)</span>
+                  </div>
+                  <div class="w-full h-3 rounded-full bg-slate-900 overflow-hidden flex gap-0.5 p-0.5 border border-slate-800">
+                    <div id="nd-bar-inhand" class="h-full bg-emerald-400 rounded-l-full transition-all duration-200" style="width: 66%;"></div>
+                    <div id="nd-bar-tax" class="h-full bg-amber-400 transition-all duration-200" style="width: 16%;"></div>
+                    <div id="nd-bar-phantom" class="h-full bg-rose-500 rounded-r-full transition-all duration-200" style="width: 18%;"></div>
+                  </div>
                 </div>
-                <span class="font-mono-num text-[16px] font-bold text-rose-400">18.6%</span>
+
+                <!-- Output Readout Grid -->
+                <div class="grid grid-cols-2 gap-3 mb-5">
+                  <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800">
+                    <span class="block font-mono-num text-[9px] uppercase tracking-wider text-slate-400 mb-1">True Monthly In-Hand</span>
+                    <span id="nd-monthly-inhand" class="font-mono-num text-[20px] font-bold text-emerald-400">₹1,54,200</span>
+                    <span class="block text-[9px] text-slate-500 mt-0.5">Post New Regime Tax &amp; PF</span>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800">
+                    <span class="block font-mono-num text-[9px] uppercase tracking-wider text-slate-400 mb-1">Phantom Non-Cash</span>
+                    <span id="nd-phantom-amt" class="font-mono-num text-[20px] font-bold text-rose-400">₹5.04 LPA</span>
+                    <span class="block text-[9px] text-slate-500 mt-0.5">Variable, Gratuity &amp; Retirals</span>
+                  </div>
+                </div>
+
+                <!-- Market Benchmark Context Footer -->
+                <div class="p-3.5 rounded-xl bg-blue-950/60 border border-blue-800/60 flex items-center justify-between gap-3">
+                  <div>
+                    <span class="block font-mono-num text-[9px] uppercase tracking-wider text-cyan-300">Bengaluru P50–P75 Benchmark</span>
+                    <span class="text-[11px] text-slate-300">SDE-2 / Backend (3–5 Yrs): <strong class="text-white font-mono-num">₹32.0L – ₹42.0L</strong></span>
+                  </div>
+                  <a href="/ctc-decompiler.html" class="shrink-0 font-mono-num text-[10px] font-bold px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition">
+                    Full Audit &rarr;
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -250,253 +339,334 @@
       </div>
     </section>
 
-    <!-- 2. INSTITUTIONAL TRUST & METRICS STRIP -->
-    <section class="border-b border-slate-200 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
-          <div class="border-l-2 border-blue-600 pl-4">
-            <p class="font-mono-num text-[22px] sm:text-[28px] font-bold text-slate-950">480,000+</p>
-            <p class="text-[10px] text-slate-600 mt-1">Calibrated Indian compensation profiles across 6+ metro hubs</p>
+    <!-- 2. INSTITUTIONAL TELEMETRY STRIP -->
+    <section class="border-b border-slate-200 bg-slate-950 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <div class="flex flex-col">
+            <span class="font-mono-num text-[9px] uppercase tracking-widest text-cyan-400 mb-1">Verified Dataset</span>
+            <p class="font-mono-num text-[22px] sm:text-[26px] font-bold text-white">480,000+</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">Calibrated Indian profiles across 6+ metros</p>
           </div>
-          <div class="border-l-2 border-emerald-600 pl-4">
-            <p class="font-mono-num text-[22px] sm:text-[28px] font-bold text-slate-950">FY 2026–27</p>
-            <p class="text-[10px] text-slate-600 mt-1">Deterministic New Tax Regime engine with ₹75k std deduction</p>
+          <div class="flex flex-col lg:border-l lg:border-slate-800 lg:pl-8">
+            <span class="font-mono-num text-[9px] uppercase tracking-widest text-emerald-400 mb-1">Tax Engine</span>
+            <p class="font-mono-num text-[22px] sm:text-[26px] font-bold text-white">FY 2026–27</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">New Regime slabs + ₹75k std deduction</p>
           </div>
-          <div class="border-l-2 border-indigo-600 pl-4">
-            <p class="font-mono-num text-[22px] sm:text-[28px] font-bold text-slate-950">P25 &ndash; P90</p>
-            <p class="text-[10px] text-slate-600 mt-1">Segmented by IT Services, Startups, and Global Capability Centers</p>
+          <div class="flex flex-col lg:border-l lg:border-slate-800 lg:pl-8">
+            <span class="font-mono-num text-[9px] uppercase tracking-widest text-blue-400 mb-1">Cohort Granularity</span>
+            <p class="font-mono-num text-[22px] sm:text-[26px] font-bold text-white">P25 &ndash; P90</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">IT Services, Funded Startups &amp; GCCs</p>
           </div>
-          <div class="border-l-2 border-slate-900 pl-4">
-            <p class="font-mono-num text-[22px] sm:text-[28px] font-bold text-slate-950">100% Private</p>
-            <p class="text-[10px] text-slate-600 mt-1">Zero-BGV guarantee—we never contact your current or past employers</p>
+          <div class="flex flex-col lg:border-l lg:border-slate-800 lg:pl-8">
+            <span class="font-mono-num text-[9px] uppercase tracking-widest text-amber-400 mb-1">Privacy Guarantee</span>
+            <p class="font-mono-num text-[22px] sm:text-[26px] font-bold text-white">Zero-BGV</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">Strict non-contact with past/current HR</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. PUBLIC NO-LOGIN TOOLS -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-3">
+    <!-- 3. BENTO INTELLIGENCE SUITE: PUBLIC NO-LOGIN TOOLS -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
         <div>
-          <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Public Tools &middot; No Account Required</p>
-          <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight text-slate-950">Instant Forensic Clarity</h2>
+          <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Instant Utility &middot; Zero Account Friction</p>
+          <h2 class="font-display text-[24px] sm:text-[32px] font-extrabold tracking-tight text-slate-950">Two Forensic Instruments. Immediate Leverage.</h2>
         </div>
-        <a href="/methodology.html" class="text-[10px] font-semibold text-blue-600 hover:underline">Read our forensic methodology &rarr;</a>
+        <a href="/methodology.html" class="inline-flex items-center gap-1.5 text-[12px] font-semibold text-slate-700 hover:text-blue-600 transition">
+          <span>Inspect our actuarial methodology</span>
+          <span>&rarr;</span>
+        </a>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <!-- Tool 1: CTC Decompiler -->
-        <div class="nd-card p-7 flex flex-col justify-between hover:border-blue-300 transition">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Bento Card 1: Forensic CTC Decompiler (7 cols) -->
+        <div class="lg:col-span-7 nd-card p-7 sm:p-8 bg-white border-slate-200 hover:border-blue-400 transition flex flex-col justify-between relative overflow-hidden">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[9px] font-mono-num font-bold uppercase px-2.5 py-1 rounded bg-slate-100 text-slate-800 border border-slate-200">100% Free</span>
-              <span class="text-[10px] text-slate-500">Tax Year 2026–27 New Regime</span>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="font-mono-num text-[10px] font-bold uppercase px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">100% Free Public Utility</span>
+              <span class="font-mono-num text-[10px] text-slate-500">FY 2026–27 Tax Engine</span>
             </div>
-            <h3 class="font-display text-[18px] font-bold text-slate-950 mb-2">Forensic CTC Decompiler</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed mb-5">
-              Enter your headline CTC, variable bonus, PF, gratuity, and ESOP grant. See your exact <strong>True Net Monthly In-Hand</strong> pay and expose the Phantom CTC gap immediately.
+
+            <h3 class="font-display text-[20px] sm:text-[22px] font-bold text-slate-950 mb-2.5">Forensic CTC Decompiler</h3>
+            <p class="text-[13px] text-slate-600 leading-relaxed mb-6 max-w-xl">
+              Paste or enter your offer breakup—headline CTC, variable pay, employer PF, gratuity, and ESOPs. Expose your exact <strong>Liquidity Ratio</strong> and <strong>True Net Monthly In-Hand</strong> before signing.
             </p>
-            <ul class="space-y-2 text-[10px] text-slate-600 mb-6">
-              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Isolates Fixed Gross from employer PF, gratuity &amp; variable pay</li>
-              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Exact Section 87A rebate, marginal relief &amp; 4% cess math</li>
-              <li class="flex items-center gap-2"><span class="text-emerald-600 font-bold">&#10003;</span> Computes your Liquidity Ratio vs. Phantom CTC Ratio</li>
-            </ul>
+
+            <!-- Mini Visual Breakdown Preview -->
+            <div class="grid grid-cols-3 gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80 mb-6">
+              <div>
+                <span class="block font-mono-num text-[9px] uppercase text-slate-500">Fixed Gross</span>
+                <span class="font-mono-num text-[13px] font-bold text-slate-900">Isolated</span>
+              </div>
+              <div class="border-x border-slate-200 px-3">
+                <span class="block font-mono-num text-[9px] uppercase text-slate-500">87A &amp; Cess</span>
+                <span class="font-mono-num text-[13px] font-bold text-blue-600">Deterministic</span>
+              </div>
+              <div>
+                <span class="block font-mono-num text-[9px] uppercase text-slate-500">Phantom Gap</span>
+                <span class="font-mono-num text-[13px] font-bold text-rose-600">Quantified</span>
+              </div>
+            </div>
           </div>
-          <a href="/ctc-decompiler.html" class="inline-flex items-center text-[12px] font-semibold text-blue-600 hover:text-blue-800">
-            Launch CTC Decompiler &rarr;
-          </a>
+
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+            <span class="text-[11px] text-slate-500">Unlimited runs &middot; No email required</span>
+            <a href="/ctc-decompiler.html" class="nd-btn-primary px-4 py-2.5 text-[12px]">
+              Launch CTC Decompiler &rarr;
+            </a>
+          </div>
         </div>
 
-        <!-- Tool 2: Pro Se PSWR -->
-        <div class="nd-card p-7 border-blue-200 bg-blue-50/25 flex flex-col justify-between hover:border-blue-400 transition">
+        <!-- Bento Card 2: Pro Se PSWR (5 cols) -->
+        <div class="lg:col-span-5 nd-card p-7 sm:p-8 border-blue-200 bg-gradient-to-b from-blue-50/60 to-white hover:border-blue-500 transition flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[9px] font-mono-num font-bold uppercase px-2.5 py-1 rounded bg-blue-100 text-blue-800 border border-blue-200">₹299 One-Time</span>
-              <span class="text-[10px] text-slate-500">Zero Login &middot; Instant PDF</span>
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <span class="font-mono-num text-[10px] font-bold uppercase px-2.5 py-1 rounded-md bg-blue-600 text-white">₹299 One-Time</span>
+              <span class="font-mono-num text-[10px] font-semibold text-blue-800">Instant PDF Dossier</span>
             </div>
-            <h3 class="font-display text-[18px] font-bold text-slate-950 mb-2">Pro Se PSWR (Personal Salary Worthiness Report)</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed mb-5">
-              Need verified proof of your market value before an HR screening call? Enter your role, city, and experience band—get your exact P25–P90 standing and counter-offer script in minutes.
+
+            <h3 class="font-display text-[20px] sm:text-[22px] font-bold text-slate-950 mb-2.5">Pro Se PSWR</h3>
+            <p class="text-[13px] text-slate-600 leading-relaxed mb-5">
+              Personal Salary Worthiness Report engineered for live HR screening calls. Know your exact P25–P90 percentile and counter-offer anchor in 2 minutes.
             </p>
-            <ul class="space-y-2 text-[10px] text-slate-700 mb-6">
-              <li class="flex items-center gap-2"><span class="text-blue-600 font-bold">&#10003;</span> Verified Q4 2026 P25, P50, P75 &amp; P90 market bands for your city</li>
-              <li class="flex items-center gap-2"><span class="text-blue-600 font-bold">&#10003;</span> Exact Underpayment / Market Correction gap in ₹ LPA</li>
-              <li class="flex items-center gap-2"><span class="text-blue-600 font-bold">&#10003;</span> Ready-to-send HR counter-offer email &amp; phone script</li>
+
+            <ul class="space-y-2.5 text-[12px] text-slate-700 mb-6">
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono-num text-blue-600 font-bold mt-0.5">&#10003;</span>
+                <span>City &amp; experience-calibrated P25, P50, P75 &amp; P90 fixed bands</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono-num text-blue-600 font-bold mt-0.5">&#10003;</span>
+                <span>Exact underpayment &amp; market correction gap in ₹ LPA</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="font-mono-num text-blue-600 font-bold mt-0.5">&#10003;</span>
+                <span>Word-for-word HR email &amp; phone negotiation script</span>
+              </li>
             </ul>
           </div>
-          <a href="/salary-dossier.html" class="inline-flex items-center text-[12px] font-semibold text-blue-700 hover:text-blue-900">
+
+          <a href="/salary-dossier.html" class="nd-btn-accent w-full text-center py-3 px-4 text-[12px]">
             Generate Pro Se PSWR (₹299) &rarr;
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 4. HOW IT WORKS: 3-STEP FORENSIC WORKFLOW -->
-    <section class="bg-slate-50 border-y border-slate-200 py-16">
+    <!-- 4. INTERACTIVE Q4 2026 INDIAN METRO SALARY MATRIX -->
+    <section class="bg-slate-50 border-y border-slate-200 py-18">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl mb-10">
-          <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Deterministic Workflow</p>
-          <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight text-slate-950">How NesaDiv Replaces Guesswork With Audit-Grade Math</h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="nd-card p-6 bg-white">
-            <span class="font-mono-num text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2 py-0.5 rounded">STEP 01</span>
-            <h3 class="font-display text-[14px] font-bold text-slate-950 mt-4 mb-2">Strip Phantom CTC</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed">
-              We separate guaranteed monthly fixed cash from employer PF, gratuity, insurance, joining bonuses, and conditional variable pay so you know your real baseline.
-            </p>
-          </div>
-          <div class="nd-card p-6 bg-white">
-            <span class="font-mono-num text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2 py-0.5 rounded">STEP 02</span>
-            <h3 class="font-display text-[14px] font-bold text-slate-950 mt-4 mb-2">Calibrate Against Live Bands</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed">
-              Your role, years of experience, and city are benchmarked against Q4 2026 P25–P90 bands across IT Services, Funded Startups, and Global Capability Centers (GCCs).
-            </p>
-          </div>
-          <div class="nd-card p-6 bg-white">
-            <span class="font-mono-num text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2 py-0.5 rounded">STEP 03</span>
-            <h3 class="font-display text-[14px] font-bold text-slate-950 mt-4 mb-2">Negotiate With a Printable Dossier</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed">
-              Walk into HR calls or annual appraisals with a structured PDF dossier and word-for-word counter-offer scripts that anchor the conversation to verified market medians.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. LIVE Q4 2026 INDIAN METRO SALARY BENCHMARKS PREVIEW -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
-        <div>
-          <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Q4 2026 Index Preview</p>
-          <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight text-slate-950">Verified Fixed Salary Bands Across Indian Metros</h2>
-        </div>
-        <a href="/salary-dossier.html" class="text-[10px] font-semibold text-blue-600 hover:underline">Benchmark your exact role &amp; city &rarr;</a>
-      </div>
-
-      <div class="nd-card overflow-hidden">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-[10px] sm:text-[12px]">
-            <thead>
-              <tr class="bg-slate-50 border-b border-slate-200 text-slate-600 font-mono-num text-[9px] uppercase tracking-wider">
-                <th class="py-3.5 px-4 font-semibold">Role &amp; Experience</th>
-                <th class="py-3.5 px-4 font-semibold">Metro Hub</th>
-                <th class="py-3.5 px-4 font-semibold text-right">P25 (Entry)</th>
-                <th class="py-3.5 px-4 font-semibold text-right">P50 (Median)</th>
-                <th class="py-3.5 px-4 font-semibold text-right">P75 (Target)</th>
-                <th class="py-3.5 px-4 font-semibold text-right">P90 (Top 10%)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-100">
-              <tr class="hover:bg-slate-50/70 transition">
-                <td class="py-3.5 px-4 font-semibold text-slate-900">Backend Software Engineer (3–5 Yrs)</td>
-                <td class="py-3.5 px-4 text-slate-600">Bengaluru</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹24.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-bold text-blue-600">₹32.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-semibold text-slate-900">₹42.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹52.0L</td>
-              </tr>
-              <tr class="hover:bg-slate-50/70 transition">
-                <td class="py-3.5 px-4 font-semibold text-slate-900">Data Engineer / Analytics (3–5 Yrs)</td>
-                <td class="py-3.5 px-4 text-slate-600">Hyderabad</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹16.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-bold text-blue-600">₹21.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-semibold text-slate-900">₹28.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹36.0L</td>
-              </tr>
-              <tr class="hover:bg-slate-50/70 transition">
-                <td class="py-3.5 px-4 font-semibold text-slate-900">Product Manager (4–6 Yrs)</td>
-                <td class="py-3.5 px-4 text-slate-600">Bengaluru / NCR</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹26.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-bold text-blue-600">₹35.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-semibold text-slate-900">₹46.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹58.0L</td>
-              </tr>
-              <tr class="hover:bg-slate-50/70 transition">
-                <td class="py-3.5 px-4 font-semibold text-slate-900">Cloud / DevOps Architect (6–8 Yrs)</td>
-                <td class="py-3.5 px-4 text-slate-600">Bengaluru (GCC)</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹31.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-bold text-blue-600">₹38.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-semibold text-slate-900">₹46.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹56.0L</td>
-              </tr>
-              <tr class="hover:bg-slate-50/70 transition">
-                <td class="py-3.5 px-4 font-semibold text-slate-900">Fullstack Developer (2–4 Yrs)</td>
-                <td class="py-3.5 px-4 text-slate-600">Pune / Mumbai</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹13.0L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-bold text-blue-600">₹17.2L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num font-semibold text-slate-900">₹23.5L</td>
-                <td class="py-3.5 px-4 text-right font-mono-num text-slate-700">₹30.0L</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="bg-slate-50 border-t border-slate-200 px-4 py-3 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[10px] text-slate-500">
-          <span>Figures reflect guaranteed annual Fixed Cash (excluding ESOPs &amp; variable bonuses).</span>
-          <a href="/employers.html#comp-bands" class="font-semibold text-blue-600 hover:underline">Need full HR salary bands? Explore Employer Suite &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. AUTHENTICATED MEMBER DASHBOARD -->
-    <section class="bg-slate-50 border-y border-slate-200 py-16">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 gap-5">
           <div>
-            <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Member Dashboard &middot; Login Required</p>
-            <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight text-slate-950">Deep Intelligence for Switches &amp; Appraisals</h2>
+            <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Q4 2026 Index Preview</p>
+            <h2 class="font-display text-[24px] sm:text-[32px] font-extrabold tracking-tight text-slate-950">Verified Fixed Salary Bands Across Indian Metros</h2>
           </div>
-          <a href="/dashboard/login.html" data-no-pjax="true" class="nd-btn-primary px-5 py-2.5 text-[12px] self-start md:self-auto">
-            Create Free Account / Sign In
+
+          <!-- Interactive Track Filter Pills -->
+          <div class="inline-flex flex-wrap gap-1.5 p-1 rounded-xl bg-white border border-slate-200 shadow-2xs" role="tablist">
+            <button type="button" data-filter="all" class="nd-band-filter active px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-slate-950 text-white transition">All Tracks</button>
+            <button type="button" data-filter="eng" class="nd-band-filter px-3 py-1.5 rounded-lg text-[11px] font-semibold text-slate-600 hover:text-slate-950 transition">Engineering &amp; Cloud</button>
+            <button type="button" data-filter="data" class="nd-band-filter px-3 py-1.5 rounded-lg text-[11px] font-semibold text-slate-600 hover:text-slate-950 transition">Data &amp; AI</button>
+            <button type="button" data-filter="product" class="nd-band-filter px-3 py-1.5 rounded-lg text-[11px] font-semibold text-slate-600 hover:text-slate-950 transition">Product</button>
+          </div>
+        </div>
+
+        <div class="nd-card bg-white overflow-hidden shadow-xs">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-[12px]">
+              <thead>
+                <tr class="bg-slate-950 text-slate-300 font-mono-num text-[10px] uppercase tracking-wider">
+                  <th class="py-3.5 px-5 font-semibold">Role &amp; Experience Cohort</th>
+                  <th class="py-3.5 px-4 font-semibold">Metro Hub</th>
+                  <th class="py-3.5 px-4 font-semibold text-right">P25 (Entry)</th>
+                  <th class="py-3.5 px-4 font-semibold text-right text-cyan-300">P50 (Median)</th>
+                  <th class="py-3.5 px-4 font-semibold text-right">P75 (Target)</th>
+                  <th class="py-3.5 px-4 font-semibold text-right">P90 (Top 10%)</th>
+                  <th class="py-3.5 px-5 font-semibold hidden md:table-cell">Band Spread</th>
+                </tr>
+              </thead>
+              <tbody id="nd-benchmark-tbody" class="divide-y divide-slate-100">
+                <tr data-track="eng" class="hover:bg-blue-50/40 transition">
+                  <td class="py-4 px-5 font-semibold text-slate-950">Backend Software Engineer (3–5 Yrs)</td>
+                  <td class="py-4 px-4 text-slate-600">Bengaluru</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-600">₹24.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-bold text-blue-600">₹32.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-semibold text-slate-900">₹42.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-700">₹52.0L</td>
+                  <td class="py-4 px-5 hidden md:table-cell w-40">
+                    <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex items-center">
+                      <div class="h-full bg-blue-600 rounded-full ml-[25%]" style="width: 55%;"></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-track="data" class="hover:bg-blue-50/40 transition">
+                  <td class="py-4 px-5 font-semibold text-slate-950">Data Engineer / Analytics (3–5 Yrs)</td>
+                  <td class="py-4 px-4 text-slate-600">Hyderabad</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-600">₹16.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-bold text-blue-600">₹21.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-semibold text-slate-900">₹28.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-700">₹36.0L</td>
+                  <td class="py-4 px-5 hidden md:table-cell w-40">
+                    <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex items-center">
+                      <div class="h-full bg-blue-600 rounded-full ml-[15%]" style="width: 45%;"></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-track="product" class="hover:bg-blue-50/40 transition">
+                  <td class="py-4 px-5 font-semibold text-slate-950">Product Manager (4–6 Yrs)</td>
+                  <td class="py-4 px-4 text-slate-600">Bengaluru / NCR</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-600">₹26.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-bold text-blue-600">₹35.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-semibold text-slate-900">₹46.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-700">₹58.0L</td>
+                  <td class="py-4 px-5 hidden md:table-cell w-40">
+                    <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex items-center">
+                      <div class="h-full bg-blue-600 rounded-full ml-[28%]" style="width: 60%;"></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-track="eng" class="hover:bg-blue-50/40 transition">
+                  <td class="py-4 px-5 font-semibold text-slate-950">Cloud / DevOps Architect (6–8 Yrs)</td>
+                  <td class="py-4 px-4 text-slate-600">Bengaluru (GCC)</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-600">₹31.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-bold text-blue-600">₹38.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-semibold text-slate-900">₹46.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-700">₹56.0L</td>
+                  <td class="py-4 px-5 hidden md:table-cell w-40">
+                    <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex items-center">
+                      <div class="h-full bg-blue-600 rounded-full ml-[32%]" style="width: 52%;"></div>
+                    </div>
+                  </td>
+                </tr>
+                <tr data-track="eng" class="hover:bg-blue-50/40 transition">
+                  <td class="py-4 px-5 font-semibold text-slate-950">Fullstack Developer (2–4 Yrs)</td>
+                  <td class="py-4 px-4 text-slate-600">Pune / Mumbai</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-600">₹13.0L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-bold text-blue-600">₹17.2L</td>
+                  <td class="py-4 px-4 text-right font-mono-num font-semibold text-slate-900">₹23.5L</td>
+                  <td class="py-4 px-4 text-right font-mono-num text-slate-700">₹30.0L</td>
+                  <td class="py-4 px-5 hidden md:table-cell w-40">
+                    <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex items-center">
+                      <div class="h-full bg-blue-600 rounded-full ml-[10%]" style="width: 40%;"></div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bg-slate-50 border-t border-slate-200 px-5 py-3.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[11px] text-slate-500">
+            <span>All figures denote guaranteed annual Fixed Cash (excluding ESOPs &amp; performance bonuses).</span>
+            <a href="/salary-dossier.html" class="font-semibold text-blue-600 hover:underline">Benchmark your exact role &amp; city &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW IT WORKS: 3-STEP AUDIT PIPELINE -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18">
+      <div class="max-w-2xl mb-12">
+        <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Deterministic Workflow</p>
+        <h2 class="font-display text-[24px] sm:text-[32px] font-extrabold tracking-tight text-slate-950">How NesaDiv Replaces Guesswork With Audit-Grade Math</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        <div class="nd-card p-6 bg-white relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono-num text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded">01 / DECOMPILE</span>
+            <span class="font-mono-num text-[10px] text-slate-400">Cash Isolation</span>
+          </div>
+          <h3 class="font-display text-[16px] font-bold text-slate-950 mb-2">Strip Phantom CTC</h3>
+          <p class="text-[12px] text-slate-600 leading-relaxed">
+            Separate guaranteed monthly fixed cash from employer PF, gratuity, insurance, joining bonuses, and conditional variable pay to reveal your true baseline.
+          </p>
+        </div>
+
+        <div class="nd-card p-6 bg-white relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono-num text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded">02 / CALIBRATE</span>
+            <span class="font-mono-num text-[10px] text-slate-400">Cohort Indexing</span>
+          </div>
+          <h3 class="font-display text-[16px] font-bold text-slate-950 mb-2">Benchmark Against Live Bands</h3>
+          <p class="text-[12px] text-slate-600 leading-relaxed">
+            Your role, tenure, and metro hub are indexed against Q4 2026 P25–P90 bands segmented across IT Services, Funded Startups, and Global Capability Centers (GCCs).
+          </p>
+        </div>
+
+        <div class="nd-card p-6 bg-white relative">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono-num text-[10px] font-bold text-blue-600 bg-blue-50 border border-blue-200 px-2.5 py-0.5 rounded">03 / ANCHOR</span>
+            <span class="font-mono-num text-[10px] text-slate-400">PDF + Scripts</span>
+          </div>
+          <h3 class="font-display text-[16px] font-bold text-slate-950 mb-2">Negotiate With Printable Proof</h3>
+          <p class="text-[12px] text-slate-600 leading-relaxed">
+            Enter HR negotiations or annual appraisal reviews armed with a structured PDF dossier and word-for-word scripts anchored to verified market medians.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. AUTHENTICATED MEMBER DASHBOARD SUITE -->
+    <section class="bg-slate-950 text-white py-18 nd-dark-grid">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest text-cyan-400 mb-1.5">Authenticated Workspace &middot; Member Dashboard</p>
+            <h2 class="font-display text-[24px] sm:text-[32px] font-extrabold tracking-tight text-white">Deep Intelligence for Switches, Appraisals &amp; Equity</h2>
+          </div>
+          <a href="/dashboard/login.html" data-no-pjax="true" class="bg-white text-slate-950 hover:bg-slate-100 font-semibold px-5 py-2.5 rounded-lg text-[12px] self-start md:self-auto transition">
+            Create Free Account / Sign In &rarr;
           </a>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="nd-card p-6 bg-white">
-            <span class="inline-block font-mono-num text-[8px] font-bold uppercase px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200 mb-3">Job Switches</span>
-            <h3 class="font-display text-[14px] font-bold text-slate-950 mb-2">Premium PSWR</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed">
-              Full institutional job-switch dossier comparing IT Services, High-Growth Startups, and GCCs with tailored negotiation playbooks and competing-offer leverage.
+          <div class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-blue-500/60 transition">
+            <span class="inline-block font-mono-num text-[9px] font-bold uppercase px-2.5 py-0.5 rounded bg-blue-500/15 text-blue-300 border border-blue-500/30 mb-4">Job Switches</span>
+            <h3 class="font-display text-[16px] font-bold text-white mb-2">Premium PSWR</h3>
+            <p class="text-[12px] text-slate-400 leading-relaxed">
+              Institutional job-switch dossier comparing IT Services, High-Growth Startups, and GCCs with competing-offer leverage and negotiation playbooks.
             </p>
           </div>
-          <div class="nd-card p-6 bg-white">
-            <span class="inline-block font-mono-num text-[8px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 mb-3">Raises &amp; Promotions</span>
-            <h3 class="font-display text-[14px] font-bold text-slate-950 mb-2">Appraisal Worthiness Report (AWR)</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed">
-              Built for internal performance reviews. Quantifies your pay-compression gap so you can defend your appraisal with hard market data instead of vague asks.
+
+          <div class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-emerald-500/60 transition">
+            <span class="inline-block font-mono-num text-[9px] font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 mb-4">Raises &amp; Promotions</span>
+            <h3 class="font-display text-[16px] font-bold text-white mb-2">Appraisal Worthiness Report (AWR)</h3>
+            <p class="text-[12px] text-slate-400 leading-relaxed">
+              Built for internal review cycles. Quantifies your pay-compression gap so you can defend your hike with objective market benchmarks instead of vague asks.
             </p>
           </div>
-          <div class="nd-card p-6 bg-white">
-            <span class="inline-block font-mono-num text-[8px] font-bold uppercase px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200 mb-3">Equity &amp; Gifting</span>
-            <h3 class="font-display text-[14px] font-bold text-slate-950 mb-2">ESOP Visualizer &amp; Report Sponsoring</h3>
-            <p class="text-[12px] text-slate-600 leading-relaxed">
-              Model 4-year vesting cliffs, exercise costs, and exit scenarios, or sponsor a Premium PSWR / AWR voucher for a colleague or mentee.
+
+          <div class="p-6 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/60 transition">
+            <span class="inline-block font-mono-num text-[9px] font-bold uppercase px-2.5 py-0.5 rounded bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 mb-4">Equity &amp; Gifting</span>
+            <h3 class="font-display text-[16px] font-bold text-white mb-2">ESOP Visualizer &amp; Report Sponsoring</h3>
+            <p class="text-[12px] text-slate-400 leading-relaxed">
+              Model 4-year vesting cliffs, strike-price tax outlays, and exit multiples—or sponsor a Premium PSWR / AWR voucher for a colleague or mentee.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. TRANSPARENT PRICING IN INR (RAZORPAY-COMPLIANT) -->
-    <section id="pricing" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <!-- 7. TRANSPARENT INR PRICING ARCHITECTURE -->
+    <section id="pricing" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-18">
       <div class="text-center max-w-2xl mx-auto mb-12">
-        <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Transparent INR Pricing &middot; Instant Digital Delivery</p>
-        <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight text-slate-950 mb-3">Pay Only for the Depth You Need</h2>
-        <p class="text-[12px] text-slate-600">No hidden recurring traps. All reports are generated and delivered digitally in minutes.</p>
+        <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Transparent INR Pricing &middot; Instant Digital Delivery</p>
+        <h2 class="font-display text-[24px] sm:text-[32px] font-extrabold tracking-tight text-slate-950 mb-3">Pay Only for the Depth You Need</h2>
+        <p class="text-[13px] text-slate-600">Zero recurring subscription traps. Every report is generated and delivered digitally within minutes.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
         <!-- Tier 1: Free -->
-        <div class="nd-card p-7 flex flex-col justify-between">
+        <div class="nd-card p-7 flex flex-col justify-between bg-white">
           <div>
-            <span class="font-mono-num text-[8px] font-bold uppercase tracking-wider text-slate-500">Public Utility</span>
-            <h3 class="font-display text-[16px] font-bold text-slate-950 mt-1">Forensic CTC Decompiler</h3>
-            <div class="mt-4 mb-5 flex items-baseline gap-1">
-              <span class="font-mono-num text-[28px] font-extrabold text-slate-950">₹0</span>
-              <span class="text-[10px] text-slate-500">/ forever free</span>
+            <span class="font-mono-num text-[9px] font-bold uppercase tracking-wider text-slate-500">Public Utility</span>
+            <h3 class="font-display text-[18px] font-bold text-slate-950 mt-1">Forensic CTC Decompiler</h3>
+            <div class="mt-4 mb-5 flex items-baseline gap-1.5">
+              <span class="font-mono-num text-[32px] font-extrabold text-slate-950">₹0</span>
+              <span class="text-[11px] text-slate-500">/ forever free</span>
             </div>
-            <ul class="space-y-2.5 text-[10px] text-slate-600 mb-7">
+            <ul class="space-y-2.5 text-[12px] text-slate-600 mb-7">
               <li>&#10003; Unlimited CTC-to-In-Hand calculations</li>
               <li>&#10003; FY 2026–27 New Tax Regime slab math</li>
               <li>&#10003; Phantom CTC &amp; Liquidity Ratio exposure</li>
@@ -509,16 +679,16 @@
         </div>
 
         <!-- Tier 2: Pro Se PSWR -->
-        <div class="nd-card p-7 border-2 border-blue-600 bg-blue-50/15 flex flex-col justify-between relative">
-          <span class="absolute -top-3 right-5 font-mono-num text-[8px] font-bold uppercase px-2.5 py-0.5 rounded bg-blue-600 text-white">Most Popular</span>
+        <div class="nd-card p-7 border-2 border-blue-600 bg-blue-50/20 flex flex-col justify-between relative shadow-lg shadow-blue-600/5">
+          <span class="absolute -top-3 right-5 font-mono-num text-[9px] font-bold uppercase px-2.5 py-0.5 rounded-full bg-blue-600 text-white shadow-xs">Most Popular</span>
           <div>
-            <span class="font-mono-num text-[8px] font-bold uppercase tracking-wider text-blue-600">Instant Dossier</span>
-            <h3 class="font-display text-[16px] font-bold text-slate-950 mt-1">Pro Se PSWR</h3>
-            <div class="mt-4 mb-5 flex items-baseline gap-1">
-              <span class="font-mono-num text-[28px] font-extrabold text-slate-950">₹299</span>
-              <span class="text-[10px] text-slate-500">/ one-time report</span>
+            <span class="font-mono-num text-[9px] font-bold uppercase tracking-wider text-blue-600">Instant Dossier</span>
+            <h3 class="font-display text-[18px] font-bold text-slate-950 mt-1">Pro Se PSWR</h3>
+            <div class="mt-4 mb-5 flex items-baseline gap-1.5">
+              <span class="font-mono-num text-[32px] font-extrabold text-slate-950">₹299</span>
+              <span class="text-[11px] text-slate-500">/ one-time report</span>
             </div>
-            <ul class="space-y-2.5 text-[10px] text-slate-700 mb-7">
+            <ul class="space-y-2.5 text-[12px] text-slate-700 mb-7">
               <li>&#10003; Personal Salary Worthiness Report (PDF)</li>
               <li>&#10003; Live P25–P90 bands for your role &amp; city</li>
               <li>&#10003; Market correction gap calculation</li>
@@ -526,21 +696,21 @@
               <li>&#10003; Zero login &middot; Instant email delivery</li>
             </ul>
           </div>
-          <a href="/salary-dossier.html" class="nd-btn-accent block text-center py-2.5 px-4 text-[12px]">
+          <a href="/salary-dossier.html" class="nd-btn-accent block text-center py-3 px-4 text-[12px]">
             Generate Pro Se PSWR (₹299)
           </a>
         </div>
 
         <!-- Tier 3: Member & Employer -->
-        <div class="nd-card p-7 flex flex-col justify-between">
+        <div class="nd-card p-7 flex flex-col justify-between bg-white">
           <div>
-            <span class="font-mono-num text-[8px] font-bold uppercase tracking-wider text-emerald-700">Authenticated Suite</span>
-            <h3 class="font-display text-[16px] font-bold text-slate-950 mt-1">Dashboard &amp; Employer HR</h3>
-            <div class="mt-4 mb-5 flex items-baseline gap-1">
-              <span class="font-mono-num text-[28px] font-extrabold text-slate-950">₹999+</span>
-              <span class="text-[10px] text-slate-500">/ dossier or HR plan</span>
+            <span class="font-mono-num text-[9px] font-bold uppercase tracking-wider text-emerald-700">Authenticated Suite</span>
+            <h3 class="font-display text-[18px] font-bold text-slate-950 mt-1">Dashboard &amp; Employer HR</h3>
+            <div class="mt-4 mb-5 flex items-baseline gap-1.5">
+              <span class="font-mono-num text-[32px] font-extrabold text-slate-950">₹999+</span>
+              <span class="text-[11px] text-slate-500">/ dossier or HR plan</span>
             </div>
-            <ul class="space-y-2.5 text-[10px] text-slate-600 mb-7">
+            <ul class="space-y-2.5 text-[12px] text-slate-600 mb-7">
               <li>&#10003; Premium PSWR &amp; Appraisal Report (AWR)</li>
               <li>&#10003; 4-Year ESOP &amp; Vesting Visualizer</li>
               <li>&#10003; Honest CTC Offer Studio (for HR)</li>
@@ -548,10 +718,10 @@
             </ul>
           </div>
           <div class="grid grid-cols-2 gap-2">
-            <a href="/dashboard/login.html" data-no-pjax="true" class="block text-center py-2.5 px-3 text-[10px] font-semibold text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-lg transition">
+            <a href="/dashboard/login.html" data-no-pjax="true" class="block text-center py-2.5 px-3 text-[11px] font-semibold text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-lg transition">
               Member Login
             </a>
-            <a href="/employers.html" class="block text-center py-2.5 px-3 text-[10px] font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-lg transition">
+            <a href="/employers.html" class="block text-center py-2.5 px-3 text-[11px] font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-lg transition">
               Employer Suite
             </a>
           </div>
@@ -559,17 +729,17 @@
       </div>
     </section>
 
-    <!-- 8. EMPLOYER SUITE CALLOUT -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-      <div class="rounded-2xl p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 text-white" style="background: linear-gradient(135deg, #020617 0%, #0B3D91 100%);">
-        <div class="max-w-2xl">
-          <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest mb-2" style="color:#59C3DB;">NesaDiv for Employers &amp; HR Teams</p>
-          <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight mb-3">Stop losing top candidates to opaque offer letters.</h2>
-          <p class="text-[12px] sm:text-[14px] text-slate-200 leading-relaxed">
+    <!-- 8. EMPLOYER SUITE CALLOUT BANNER -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-18">
+      <div class="rounded-2xl p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 text-white relative overflow-hidden" style="background: linear-gradient(135deg, #020617 0%, #0B3D91 100%);">
+        <div class="max-w-2xl relative z-10">
+          <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest mb-2" style="color:#59C3DB;">NesaDiv for Employers &amp; Talent Teams</p>
+          <h2 class="font-display text-[22px] sm:text-[30px] font-bold tracking-tight mb-3">Stop losing top candidates to opaque offer letters.</h2>
+          <p class="text-[13px] sm:text-[14px] text-slate-200 leading-relaxed">
             Access Live Salary Bands (P25–P90), generate transparent <strong>Honest CTC Offers</strong> candidates actually trust, and run instant CSV <strong>Pay Equity &amp; Retention Audits</strong>.
           </p>
         </div>
-        <div class="flex flex-wrap gap-3 shrink-0">
+        <div class="flex flex-wrap gap-3 shrink-0 relative z-10">
           <a href="/employers.html" class="bg-white text-slate-950 font-semibold text-[12px] px-5 py-3 rounded-lg hover:bg-slate-100 transition">
             Explore Employer Suite
           </a>
@@ -581,18 +751,18 @@
     </section>
 
     <!-- 9. INSTITUTIONAL FAQ SECTION (AEO & SEO MATCHED) -->
-    <section class="bg-slate-50 border-t border-slate-200 py-16">
+    <section class="bg-slate-50 border-t border-slate-200 py-18">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10">
-          <p class="font-mono-num text-[9px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Frequently Asked Questions</p>
-          <h2 class="font-display text-[22px] sm:text-[28px] font-bold tracking-tight text-slate-950">Clarity Before You Benchmark</h2>
+          <p class="font-mono-num text-[10px] font-bold uppercase tracking-widest text-blue-600 mb-1.5">Frequently Asked Questions</p>
+          <h2 class="font-display text-[24px] sm:text-[30px] font-extrabold tracking-tight text-slate-950">Clarity Before You Benchmark</h2>
         </div>
 
         <div class="space-y-3">
           <details class="nd-card p-5 bg-white group" open>
-            <summary class="font-display text-[12px] sm:text-[14px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
+            <summary class="font-display text-[13px] sm:text-[15px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
               <span>What is the difference between the Pro Se PSWR (₹299) and the Member Dashboard Premium PSWR?</span>
-              <span class="text-blue-600 font-mono-num text-[16px] group-open:rotate-45 transition-transform">+</span>
+              <span class="text-blue-600 font-mono-num text-[18px] group-open:rotate-45 transition-transform">+</span>
             </summary>
             <p class="text-[12px] text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
               The <strong>Pro Se PSWR (₹299)</strong> is a zero-login, email-delivered Personal Salary Worthiness Report designed for fast HR screening calls and quick market checks. The <strong>Member Dashboard Premium PSWR</strong> and <strong>Appraisal Worthiness Report (AWR)</strong> are authenticated, multi-tier dossiers comparing IT Services, Startups, and GCCs alongside ESOP modeling and saved history.
@@ -600,9 +770,9 @@
           </details>
 
           <details class="nd-card p-5 bg-white group">
-            <summary class="font-display text-[12px] sm:text-[14px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
+            <summary class="font-display text-[13px] sm:text-[15px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
               <span>Who is NesaDiv built for?</span>
-              <span class="text-blue-600 font-mono-num text-[16px] group-open:rotate-45 transition-transform">+</span>
+              <span class="text-blue-600 font-mono-num text-[18px] group-open:rotate-45 transition-transform">+</span>
             </summary>
             <p class="text-[12px] text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
               NesaDiv is built exclusively for experienced Indian professionals with <strong>6+ months of work experience</strong> and corporate HR/Talent teams. Freshers with under 6 months of experience are served by our sister platform, <a href="https://www.competence.co.in" target="_blank" rel="noopener" class="text-blue-600 font-semibold hover:underline">Competence.co.in</a>.
@@ -610,9 +780,9 @@
           </details>
 
           <details class="nd-card p-5 bg-white group">
-            <summary class="font-display text-[12px] sm:text-[14px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
+            <summary class="font-display text-[13px] sm:text-[15px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
               <span>Does NesaDiv ever contact my current or former employer?</span>
-              <span class="text-blue-600 font-mono-num text-[16px] group-open:rotate-45 transition-transform">+</span>
+              <span class="text-blue-600 font-mono-num text-[18px] group-open:rotate-45 transition-transform">+</span>
             </summary>
             <p class="text-[12px] text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
               Never. We operate under a strict <strong>Zero-BGV Policy</strong>. Your compensation inputs are used strictly to compute your report and are never shared with your current employer, past employers, or third-party recruiters.
@@ -620,9 +790,9 @@
           </details>
 
           <details class="nd-card p-5 bg-white group">
-            <summary class="font-display text-[12px] sm:text-[14px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
+            <summary class="font-display text-[13px] sm:text-[15px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
               <span>How is True Net Monthly In-Hand calculated?</span>
-              <span class="text-blue-600 font-mono-num text-[16px] group-open:rotate-45 transition-transform">+</span>
+              <span class="text-blue-600 font-mono-num text-[18px] group-open:rotate-45 transition-transform">+</span>
             </summary>
             <p class="text-[12px] text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
               Our Forensic CTC Decompiler strips out non-monthly-cash items (variable bonus, ESOPs, joining bonus, employer PF, gratuity, and insurance) to isolate Fixed Gross Salary, then applies India's deterministic FY 2026–27 New Tax Regime slabs, ₹75,000 standard deduction, Section 87A rebate, surcharge, 4% cess, employee PF, and professional tax.
@@ -630,9 +800,9 @@
           </details>
 
           <details class="nd-card p-5 bg-white group">
-            <summary class="font-display text-[12px] sm:text-[14px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
+            <summary class="font-display text-[13px] sm:text-[15px] font-bold text-slate-950 cursor-pointer list-none flex items-center justify-between gap-4">
               <span>How quickly are reports delivered after payment?</span>
-              <span class="text-blue-600 font-mono-num text-[16px] group-open:rotate-45 transition-transform">+</span>
+              <span class="text-blue-600 font-mono-num text-[18px] group-open:rotate-45 transition-transform">+</span>
             </summary>
             <p class="text-[12px] text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
               All reports are delivered digitally and instantaneously. As soon as your payment clears, your print-ready PDF dossier unlocks on-screen and is dispatched to your email address.
@@ -648,5 +818,110 @@
   <div id="nd-footer"></div>
 
   <script src="/assets/js/layout.js"></script>
+  <script>
+    (function () {
+      // 1. Live Interactive Hero CTC X-Ray Simulator
+      const slider = document.getElementById('nd-hero-ctc-slider');
+      const ctcValEl = document.getElementById('nd-hero-ctc-val');
+      const monthlyEl = document.getElementById('nd-monthly-inhand');
+      const phantomAmtEl = document.getElementById('nd-phantom-amt');
+      const inhandPctEl = document.getElementById('nd-inhand-pct');
+      const taxPctEl = document.getElementById('nd-tax-pct');
+      const phantomPctEl = document.getElementById('nd-phantom-pct');
+      const barInhand = document.getElementById('nd-bar-inhand');
+      const barTax = document.getElementById('nd-bar-tax');
+      const barPhantom = document.getElementById('nd-bar-phantom');
+
+      function formatINR(num) {
+        return '₹' + Math.round(num).toLocaleString('en-IN');
+      }
+
+      function computeFY26NewRegimeTax(taxableIncome) {
+        if (taxableIncome <= 1200000) return 0; // Section 87A zero-tax threshold up to ₹12L taxable
+        let tax = 0;
+        const slabs = [
+          [400000, 0.00],
+          [800000, 0.05],
+          [1200000, 0.10],
+          [1600000, 0.15],
+          [2000000, 0.20],
+          [2400000, 0.25],
+          [Infinity, 0.30]
+        ];
+        let prev = 0;
+        for (const [limit, rate] of slabs) {
+          if (taxableIncome > prev) {
+            tax += (Math.min(taxableIncome, limit) - prev) * rate;
+            prev = limit;
+          } else {
+            break;
+          }
+        }
+        return tax * 1.04; // 4% Health & Education Cess
+      }
+
+      function updateXRay() {
+        if (!slider) return;
+        const ctcLPA = parseFloat(slider.value);
+        const ctcAnnual = ctcLPA * 100000;
+
+        // Typical 18% Phantom CTC (12% variable + 6% employer PF/gratuity/insurance)
+        const phantomAnnual = ctcAnnual * 0.18;
+        const fixedGross = ctcAnnual - phantomAnnual;
+        const empPF = Math.min(fixedGross * 0.5 * 0.12, 21600 * 2); // Capped statutory or standard PF estimate
+        const profTax = 2400;
+        const taxableIncome = Math.max(0, fixedGross - 75000); // ₹75,000 standard deduction
+        const annualTax = computeFY26NewRegimeTax(taxableIncome);
+
+        const netAnnualInHand = Math.max(0, fixedGross - annualTax - empPF - profTax);
+        const monthlyInHand = netAnnualInHand / 12;
+
+        const inhandPct = Math.round((netAnnualInHand / ctcAnnual) * 100);
+        const phantomPct = 18;
+        const taxPct = Math.max(1, 100 - inhandPct - phantomPct);
+
+        ctcValEl.textContent = '₹' + ctcLPA.toFixed(1) + ' LPA';
+        monthlyEl.textContent = formatINR(monthlyInHand);
+        phantomAmtEl.textContent = '₹' + (phantomAnnual / 100000).toFixed(2) + ' LPA';
+
+        inhandPctEl.textContent = inhandPct + '%';
+        taxPctEl.textContent = taxPct + '%';
+        phantomPctEl.textContent = phantomPct + '%';
+
+        barInhand.style.width = inhandPct + '%';
+        barTax.style.width = taxPct + '%';
+        barPhantom.style.width = phantomPct + '%';
+      }
+
+      if (slider) {
+        slider.addEventListener('input', updateXRay);
+        updateXRay();
+      }
+
+      // 2. Interactive Salary Matrix Track Filter
+      const filterBtns = document.querySelectorAll('.nd-band-filter');
+      const tableRows = document.querySelectorAll('#nd-benchmark-tbody tr');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const track = btn.getAttribute('data-filter');
+          filterBtns.forEach(b => {
+            b.classList.remove('bg-slate-950', 'text-white');
+            b.classList.add('text-slate-600');
+          });
+          btn.classList.add('bg-slate-950', 'text-white');
+          btn.classList.remove('text-slate-600');
+
+          tableRows.forEach(row => {
+            if (track === 'all' || row.getAttribute('data-track') === track) {
+              row.style.display = '';
+            } else {
+              row.style.display = 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
 </body>
-</html>
+  </html>
