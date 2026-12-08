@@ -6,6 +6,64 @@
   'use strict';
 
   const headerHTML = `
+    <style id="nd-header-scale-override">
+      /* Scoped -1px Institutional Font Scale Reduction Across Header, Ribbon & Mega-Menu */
+      .nd-top-ribbon,
+      .nd-ribbon-left,
+      .nd-ribbon-right,
+      .nd-ribbon-stat,
+      .nd-ticker-node,
+      .nd-competence-pill { font-size: 10px !important; }
+      .nd-live-indicator,
+      .nd-ticker-badge-up,
+      .nd-ticker-badge-alert { font-size: 9px !important; }
+
+      .nd-logo-text { font-size: 16px !important; }
+      .nd-lateral-tag { font-size: 10px !important; }
+      .nd-nav-item { font-size: 12px !important; }
+      .nd-nav-chip { font-size: 8.5px !important; }
+      .nd-install-btn,
+      .nd-vault-link,
+      .nd-pswr-cta,
+      .nd-menu-trigger-btn { font-size: 11px !important; }
+      .nd-pswr-price { font-size: 10px !important; }
+
+      .nd-search-input { font-size: 12px !important; }
+      .nd-utility-QuickLinks a { font-size: 11px !important; }
+      .nd-pillar-heading { font-size: 9px !important; }
+      .nd-pillar-index { font-size: 9px !important; }
+      .nd-pillar-name { font-size: 13px !important; }
+      .nd-pillar-caption { font-size: 10px !important; }
+
+      .nd-competence-eyebrow { font-size: 8.5px !important; }
+      .nd-competence-box h5 { font-size: 12px !important; }
+      .nd-competence-box p { font-size: 10.5px !important; }
+      .nd-competence-cta { font-size: 10.5px !important; }
+
+      .nd-pane-kicker { font-size: 9.5px !important; }
+      .nd-pane-title { font-size: 17px !important; }
+      .nd-pane-action { font-size: 11px !important; }
+
+      .nd-card-title { font-size: 12.5px !important; }
+      .nd-card-pill { font-size: 8.5px !important; }
+      .nd-card-desc { font-size: 11px !important; }
+      .nd-card-foot { font-size: 9px !important; }
+
+      .nd-roles-bar-head { font-size: 10px !important; }
+      .nd-role-tag { font-size: 10.5px !important; }
+
+      .nd-right-heading { font-size: 9.5px !important; }
+      .nd-spotlight-badge { font-size: 8.5px !important; }
+      .nd-spotlight-card h4 { font-size: 12.5px !important; }
+      .nd-spotlight-card p { font-size: 11px !important; }
+      .nd-tier-row { font-size: 10.5px !important; }
+      .nd-spotlight-link { font-size: 10.5px !important; }
+      .nd-social-btn { font-size: 11px !important; }
+
+      .nd-fullmenu-footer-inner,
+      .nd-footer-quicklinks a { font-size: 10px !important; }
+    </style>
+
     <div id="nd-route-progress" class="no-print"></div>
     <a href="#nd-main-content" class="nd-skip-nav">Skip to main content</a>
 
@@ -16,12 +74,17 @@
           <span class="nd-live-dot"></span>
           MARKET PULSE LIVE
         </span>
-        <span class="nd-ribbon-stat">Calibrated across <strong>480,000+ Indian Profiles</strong></span>
+        <span class="nd-ribbon-stat">Trusted by <strong>280+ Startups &amp; SMBs</strong> &bull; <strong>480,000+ Profiles</strong></span>
       </div>
 
       <div class="nd-ticker-window" aria-hidden="true">
         <div class="nd-ticker-rail">
           <!-- Set 1 -->
+          <div class="nd-ticker-node">
+            <strong>Managed Negotiation Desk:</strong>
+            <span class="nd-ticker-median">Final Interview Salary Rounds Conducted by NesaDiv</span>
+            <span class="nd-ticker-badge-up">280+ ACTIVE ORGS</span>
+          </div>
           <div class="nd-ticker-node">
             <strong>Bengaluru &bull; Backend Engineer (4 Yrs):</strong>
             <span class="nd-ticker-median">₹24.8L Verified Median</span>
@@ -36,11 +99,6 @@
             <strong>Bengaluru &bull; Cloud Architect (GCC):</strong>
             <span class="nd-ticker-median">₹42.0L P75 Band</span>
             <span class="nd-ticker-badge-up">+6.9% QoQ</span>
-          </div>
-          <div class="nd-ticker-node">
-            <strong>Pune &bull; Fullstack Developer:</strong>
-            <span class="nd-ticker-median">₹17.2L Verified Median</span>
-            <span class="nd-ticker-badge-up">+5.1% QoQ</span>
           </div>
           <div class="nd-ticker-node">
             <strong>Avg. Offer Phantom CTC Inflation:</strong>
@@ -48,6 +106,11 @@
           </div>
           <!-- Set 2 (Seamless Loop) -->
           <div class="nd-ticker-node">
+            <strong>Managed Negotiation Desk:</strong>
+            <span class="nd-ticker-median">Final Interview Salary Rounds Conducted by NesaDiv</span>
+            <span class="nd-ticker-badge-up">280+ ACTIVE ORGS</span>
+          </div>
+          <div class="nd-ticker-node">
             <strong>Bengaluru &bull; Backend Engineer (4 Yrs):</strong>
             <span class="nd-ticker-median">₹24.8L Verified Median</span>
             <span class="nd-ticker-badge-up">+8.4% QoQ</span>
@@ -61,11 +124,6 @@
             <strong>Bengaluru &bull; Cloud Architect (GCC):</strong>
             <span class="nd-ticker-median">₹42.0L P75 Band</span>
             <span class="nd-ticker-badge-up">+6.9% QoQ</span>
-          </div>
-          <div class="nd-ticker-node">
-            <strong>Pune &bull; Fullstack Developer:</strong>
-            <span class="nd-ticker-median">₹17.2L Verified Median</span>
-            <span class="nd-ticker-badge-up">+5.1% QoQ</span>
           </div>
           <div class="nd-ticker-node">
             <strong>Avg. Offer Phantom CTC Inflation:</strong>
@@ -89,11 +147,11 @@
         <!-- Left: Brand Logo & Experience Gate Badge -->
         <div class="nd-brand-wrap">
           <a href="/" class="nd-logo-anchor" aria-label="NesaDiv Home">
-            <img src="/logo.png" alt="NesaDiv Logo" width="28" height="28" onerror="this.style.display='none'">
+            <img src="/logo.png" alt="NesaDiv Logo" width="26" height="26" onerror="this.style.display='none'">
             <span class="nd-logo-text">NESA<span>DIV</span></span>
           </a>
           <span class="nd-v-divider"></span>
-          <span class="nd-lateral-tag" title="Calibrated exclusively for experienced professionals with 6+ months of work experience">Experienced (6+ Mos)</span>
+          <span class="nd-lateral-tag" title="Compensation Management for Startups & SMBs · Experienced Professionals (6+ Mos)">Experienced (6+ Mos)</span>
         </div>
 
         <!-- Center: Direct Pillar Triggers -->
@@ -106,13 +164,13 @@
             <span>Solutions</span>
             <svg class="nd-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
-          <button type="button" class="nd-nav-item" data-trigger-pillar="pane-professionals">
-            <span>For Professionals</span>
-            <span class="nd-nav-chip blue">PSWR</span>
-          </button>
           <button type="button" class="nd-nav-item" data-trigger-pillar="pane-employers">
-            <span>For Employers</span>
-            <span class="nd-nav-chip emerald">HR SUITE</span>
+            <span>For Companies</span>
+            <span class="nd-nav-chip emerald">280+ ORGS</span>
+          </button>
+          <button type="button" class="nd-nav-item" data-trigger-pillar="pane-professionals">
+            <span>For Candidates</span>
+            <span class="nd-nav-chip blue">CERTIFIED</span>
           </button>
           <button type="button" class="nd-nav-item" data-trigger-pillar="pane-company">
             <span>Company</span>
@@ -123,14 +181,14 @@
         <!-- Right: PWA Install, Member Dashboard, Pro Se PSWR CTA, Full-Page Menu Toggle -->
         <div class="nd-header-actions">
           <button type="button" id="ndPwaInstallBtn" class="nd-install-btn" title="Install NesaDiv App">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             <span>Install App</span>
           </button>
 
           <a href="/dashboard/login.html" class="nd-vault-link" data-no-pjax="true">Member Dashboard</a>
 
           <a href="/salary-dossier.html" class="nd-pswr-cta">
-            <span class="nd-cta-full">Get Pro Se PSWR</span>
+            <span class="nd-cta-full">PSWR + Certificate</span>
             <span class="nd-cta-short">PSWR</span>
             <span class="nd-pswr-price">₹299</span>
           </a>
@@ -156,12 +214,12 @@
         <div class="nd-utilitybar-inner">
           <div class="nd-search-box">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" id="ndMenuFilterInput" class="nd-search-input" placeholder="Search tools, reports, or pages (e.g., Pro Se PSWR, AWR, CTC Decompiler, Honest CTC)..." autocomplete="off">
+            <input type="text" id="ndMenuFilterInput" class="nd-search-input" placeholder="Search tools, negotiation desk, certificates, or pages (e.g., Negotiation Round, PSWR, CTC Decompiler)..." autocomplete="off">
           </div>
           <div class="nd-utility-QuickLinks">
-            <a href="/salary-dossier.html">Pro Se PSWR (₹299) &rarr;</a>
+            <a href="/employers.html">Company Workspace &rarr;</a>
+            <a href="/salary-dossier.html">Pro Se PSWR + Cert (₹299) &rarr;</a>
             <a href="/dashboard/login.html" data-no-pjax="true">Member Dashboard &rarr;</a>
-            <a href="/employers.html">Employer Suite &rarr;</a>
           </div>
         </div>
       </div>
@@ -179,7 +237,7 @@
                   <span class="nd-pillar-index">01</span>
                   <div class="nd-pillar-label-group">
                     <span class="nd-pillar-name">Products</span>
-                    <span class="nd-pillar-caption">PSWR, AWR, CTC Decompiler &amp; Salary Bands</span>
+                    <span class="nd-pillar-caption">Negotiation Desk, Bands, PSWR &amp; Certificates</span>
                   </div>
                 </div>
                 <svg class="nd-pillar-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
@@ -190,18 +248,7 @@
                   <span class="nd-pillar-index">02</span>
                   <div class="nd-pillar-label-group">
                     <span class="nd-pillar-name">Solutions</span>
-                    <span class="nd-pillar-caption">Salary Correction, Buyouts &amp; Retention</span>
-                  </div>
-                </div>
-                <svg class="nd-pillar-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
-              </button>
-
-              <button type="button" class="nd-pillar-tab" role="tab" aria-selected="false" data-target="pane-professionals" data-accent="emerald">
-                <div class="nd-pillar-tab-inner">
-                  <span class="nd-pillar-index">03</span>
-                  <div class="nd-pillar-label-group">
-                    <span class="nd-pillar-name">For Professionals</span>
-                    <span class="nd-pillar-caption">Instant Reports, Appraisals &amp; HR Scripts</span>
+                    <span class="nd-pillar-caption">Interview Negotiations, Audits &amp; Corrections</span>
                   </div>
                 </div>
                 <svg class="nd-pillar-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
@@ -209,10 +256,21 @@
 
               <button type="button" class="nd-pillar-tab" role="tab" aria-selected="false" data-target="pane-employers" data-accent="amber">
                 <div class="nd-pillar-tab-inner">
+                  <span class="nd-pillar-index">03</span>
+                  <div class="nd-pillar-label-group">
+                    <span class="nd-pillar-name">For Companies</span>
+                    <span class="nd-pillar-caption">Startups &amp; SMBs: Band Fixing &amp; Offers</span>
+                  </div>
+                </div>
+                <svg class="nd-pillar-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+
+              <button type="button" class="nd-pillar-tab" role="tab" aria-selected="false" data-target="pane-professionals" data-accent="emerald">
+                <div class="nd-pillar-tab-inner">
                   <span class="nd-pillar-index">04</span>
                   <div class="nd-pillar-label-group">
-                    <span class="nd-pillar-name">For Employers</span>
-                    <span class="nd-pillar-caption">Live Benchmarks, Honest CTC &amp; Pay Equity</span>
+                    <span class="nd-pillar-name">For Candidates</span>
+                    <span class="nd-pillar-caption">Verified Certificates, Reports &amp; Scripts</span>
                   </div>
                 </div>
                 <svg class="nd-pillar-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
@@ -234,10 +292,10 @@
           <div class="nd-competence-box">
             <span class="nd-competence-eyebrow">Sister Brand &bull; 0–6 Months Exp</span>
             <h5>Competence.co.in</h5>
-            <p>NesaDiv is built for experienced professionals (6+ mos). Freshers benchmark salary worthiness based on skill competence.</p>
+            <p>NesaDiv is built for companies and experienced professionals (6+ mos). Freshers benchmark salary worthiness based on skill competence.</p>
             <a href="https://www.competence.co.in" target="_blank" rel="noopener" class="nd-competence-cta">
               <span>Visit Competence.co.in</span>
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
             </a>
           </div>
         </div>
@@ -249,24 +307,80 @@
           <div class="nd-center-pane is-active" id="pane-products" role="tabpanel">
             <div class="nd-pane-header">
               <div>
-                <span class="nd-pane-kicker">01 // Core Products</span>
-                <h2 class="nd-pane-title">Compensation Intelligence Suite</h2>
+                <span class="nd-pane-kicker">01 // Core Platform Products</span>
+                <h2 class="nd-pane-title">Compensation Management &amp; Intelligence Products</h2>
               </div>
-              <a href="/salary-dossier.html" class="nd-pane-action">Compare Report Tiers &rarr;</a>
+              <a href="/employers.html" class="nd-pane-action">Explore Company Platform &rarr;</a>
             </div>
 
             <div class="nd-cards-grid">
-              <a href="/salary-dossier.html" class="nd-nav-card" data-keywords="pro se pswr personal salary worthiness report 299 instant pdf">
+              <a href="/employers.html#negotiation-desk" class="nd-nav-card" data-keywords="managed salary negotiation round interview handoff startup smb band placement">
+                <div class="nd-card-icon blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a2 2 0 0 1-1.41-.59L11 14h4a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2v4l.59-.59"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Managed Salary Negotiation Round</span>
+                    <span class="nd-card-pill blue">SIGNATURE DESK</span>
+                  </div>
+                  <p class="nd-card-desc">NesaDiv conducts the final interview salary negotiation round for startups &amp; SMBs and delivers the exact band &amp; offer breakup to your team.</p>
+                  <div class="nd-card-foot">DELIVERABLE: <span>BAND + HONEST CTC CLOSURE</span></div>
+                </div>
+              </a>
+
+              <a href="/employers.html#comp-bands" class="nd-nav-card" data-keywords="live salary bands comp bands compensation benchmarks p25 p50 p90 fixing">
+                <div class="nd-card-icon amber">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Live Salary Bands &amp; Leveling</span>
+                    <span class="nd-card-pill amber">P25 / P50 / P90</span>
+                  </div>
+                  <p class="nd-card-desc">Fix employee salary bands across roles, cities, and company stages using calibrated Q4 2026 market percentiles.</p>
+                  <div class="nd-card-foot">AUDIENCE: <span>STARTUPS &amp; GROWING SMBS</span></div>
+                </div>
+              </a>
+
+              <a href="/employers.html#honest-ctc" class="nd-nav-card" data-keywords="honest ctc offer generator studio transparent offer letter template">
+                <div class="nd-card-icon emerald">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Honest CTC Offer Studio</span>
+                    <span class="nd-card-pill emerald">STATUTORY ANNEXURE</span>
+                  </div>
+                  <p class="nd-card-desc">Creates transparent, candidate-friendly offer letters with clear fixed-to-variable splits and net in-hand visibility.</p>
+                  <div class="nd-card-foot">IMPACT: <span>HIGHER OFFER ACCEPTANCE</span></div>
+                </div>
+              </a>
+
+              <a href="/salary-dossier.html" class="nd-nav-card" data-keywords="pro se pswr personal salary worthiness report certificate 299 instant pdf">
                 <div class="nd-card-icon blue">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
-                    <span class="nd-card-title">Pro Se PSWR (Instant Report)</span>
-                    <span class="nd-card-pill blue">₹299 NO-LOGIN</span>
+                    <span class="nd-card-title">Pro Se PSWR + Verified Certificate</span>
+                    <span class="nd-card-pill blue">₹299 INSTANT</span>
                   </div>
-                  <p class="nd-card-desc">Zero-login Personal Salary Worthiness Report PDF with Q4 2026 market medians, percentile standing, and counter-offer scripts.</p>
-                  <div class="nd-card-foot">DELIVERY: <span>INSTANT EMAIL + PRINT PDF</span></div>
+                  <p class="nd-card-desc">Instant Personal Salary Worthiness Report PDF with a tamper-evident NesaDiv Certificate ID attesting your market percentile.</p>
+                  <div class="nd-card-foot">DELIVERY: <span>PDF + VERIFIED CERT ID</span></div>
+                </div>
+              </a>
+
+              <a href="/ctc-decompiler.html" class="nd-nav-card" data-keywords="forensic ctc decompiler phantom ctc pf gratuity in hand salary calculator">
+                <div class="nd-card-icon emerald">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Forensic CTC Decompiler</span>
+                    <span class="nd-card-pill emerald">100% FREE</span>
+                  </div>
+                  <p class="nd-card-desc">Strips out Phantom CTC, variable pay, and PF &amp; Gratuity deductions to show exact monthly take-home under 2026–27 tax slabs.</p>
+                  <div class="nd-card-foot">OUTPUT: <span>TRUE NET MONTHLY IN-HAND</span></div>
                 </div>
               </a>
 
@@ -279,91 +393,35 @@
                     <span class="nd-card-title">Premium PSWR (Job Switch)</span>
                     <span class="nd-card-pill indigo">DASHBOARD</span>
                   </div>
-                  <p class="nd-card-desc">Full institutional job-switch dossier comparing IT Services, Startups, and GCCs with multi-offer negotiation playbooks.</p>
+                  <p class="nd-card-desc">Full institutional job-switch dossier comparing IT Services, Startups, and GCCs with verified worthiness credentials.</p>
                   <div class="nd-card-foot">POLICY: <span>ZERO-BGV · STRICT PRIVACY</span></div>
                 </div>
               </a>
 
               <a href="/dashboard/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="awr appraisal worthiness report internal raise promotion">
-                <div class="nd-card-icon emerald">
+                <div class="nd-card-icon indigo">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
                     <span class="nd-card-title">Appraisal Worthiness Report (AWR)</span>
-                    <span class="nd-card-pill emerald">RAISES &amp; PROMOS</span>
+                    <span class="nd-card-pill indigo">RAISES &amp; PROMOS</span>
                   </div>
-                  <p class="nd-card-desc">Built for internal performance reviews. Quantifies your pay-compression gap so you can defend your raise with market data.</p>
+                  <p class="nd-card-desc">Quantifies your internal pay-compression gap with a verifiable appraisal certificate to defend your raise.</p>
                   <div class="nd-card-foot">ACCESS: <span>MEMBER DASHBOARD</span></div>
                 </div>
               </a>
 
-              <a href="/ctc-decompiler.html" class="nd-nav-card" data-keywords="forensic ctc decompiler phantom ctc pf gratuity in hand salary calculator">
-                <div class="nd-card-icon blue">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Forensic CTC Decompiler</span>
-                    <span class="nd-card-pill blue">100% FREE</span>
-                  </div>
-                  <p class="nd-card-desc">Strips out Phantom CTC, variable pay, and PF &amp; Gratuity deductions to show your exact monthly take-home under 2026–27 tax slabs.</p>
-                  <div class="nd-card-foot">OUTPUT: <span>TRUE NET MONTHLY IN-HAND</span></div>
-                </div>
-              </a>
-
-              <a href="/employers.html#comp-bands" class="nd-nav-card" data-keywords="live salary bands comp bands compensation benchmarks p25 p50 p90">
-                <div class="nd-card-icon amber">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Live Salary Bands</span>
-                    <span class="nd-card-pill amber">P25 / P50 / P90</span>
-                  </div>
-                  <p class="nd-card-desc">Real-time percentile compensation benchmarks across roles, experience bands, cities, and employer tiers.</p>
-                  <div class="nd-card-foot">AUDIENCE: <span>HR &amp; TALENT TEAMS</span></div>
-                </div>
-              </a>
-
-              <a href="/employers.html#honest-ctc" class="nd-nav-card" data-keywords="honest ctc offer generator transparent offer letter template">
-                <div class="nd-card-icon emerald">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Honest CTC Offer Generator</span>
-                    <span class="nd-card-pill emerald">TRUST STANDARD</span>
-                  </div>
-                  <p class="nd-card-desc">Creates transparent, candidate-friendly offer letters with clear fixed-to-variable splits that reduce offer drop-offs.</p>
-                  <div class="nd-card-foot">IMPACT: <span>HIGHER OFFER ACCEPTANCE</span></div>
-                </div>
-              </a>
-
-              <a href="/dashboard/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="esop equity visualizer strike price vesting cliff exit liquidity">
-                <div class="nd-card-icon indigo">
+              <a href="/dashboard/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="esop equity visualizer sponsor gift voucher">
+                <div class="nd-card-icon rose">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
-                    <span class="nd-card-title">ESOP &amp; Equity Visualizer</span>
-                    <span class="nd-card-pill indigo">DASHBOARD</span>
+                    <span class="nd-card-title">ESOP Visualizer &amp; Vouchers</span>
+                    <span class="nd-card-pill rose">EQUITY &amp; GIFTING</span>
                   </div>
-                  <p class="nd-card-desc">Model 4-year vesting cliffs, exercise prices, and realistic 2x/5x/10x startup exit scenarios before accepting equity-heavy offers.</p>
-                  <div class="nd-card-foot">CLARITY: <span>TANGIBLE EQUITY VALUATION</span></div>
-                </div>
-              </a>
-
-              <a href="/dashboard/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="sponsor gift report voucher colleague friend">
-                <div class="nd-card-icon rose">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Sponsor / Gift a Report</span>
-                    <span class="nd-card-pill rose">VOUCHERS</span>
-                  </div>
-                  <p class="nd-card-desc">Sponsor a Premium PSWR or Appraisal Report (AWR) for a colleague, mentee, or friend preparing for a career move.</p>
+                  <p class="nd-card-desc">Model 4-year vesting cliffs and exit multiples, or sponsor a PSWR/AWR certificate for a colleague.</p>
                   <div class="nd-card-foot">ACCESS: <span>MEMBER DASHBOARD</span></div>
                 </div>
               </a>
@@ -374,52 +432,24 @@
           <div class="nd-center-pane" id="pane-solutions" role="tabpanel">
             <div class="nd-pane-header">
               <div>
-                <span class="nd-pane-kicker">02 // By Career &amp; HR Scenario</span>
-                <h2 class="nd-pane-title">Strategic Compensation &amp; Retention Solutions</h2>
+                <span class="nd-pane-kicker">02 // By Company &amp; Career Scenario</span>
+                <h2 class="nd-pane-title">Strategic Negotiation, Retention &amp; Pay Solutions</h2>
               </div>
               <a href="/case-studies.html" class="nd-pane-action">Explore Case Studies &rarr;</a>
             </div>
 
             <div class="nd-cards-grid">
-              <a href="/salary-dossier.html?scenario=market-correction" class="nd-nav-card" data-keywords="market correction legacy pay services witch to gcc">
-                <div class="nd-card-icon indigo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Salary Market Correction</span>
-                    <span class="nd-card-pill indigo">JOB SWITCH</span>
-                  </div>
-                  <p class="nd-card-desc">For professionals moving from IT Services to Product companies or GCCs who need hard data to move past the standard 30% hike cap.</p>
-                  <div class="nd-card-foot">ANCHOR: <span>VERIFIED MARKET MEDIAN</span></div>
-                </div>
-              </a>
-
-              <a href="/salary-dossier.html?scenario=buyout" class="nd-nav-card" data-keywords="notice period buyout strategy 60 day 90 day counter offer">
-                <div class="nd-card-icon emerald">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Notice Period Buyout Strategy</span>
-                    <span class="nd-card-pill emerald">OFFER IN HAND</span>
-                  </div>
-                  <p class="nd-card-desc">Use verified percentile benchmarks and competing offers to negotiate 60-day or 90-day notice buyouts and joining bonuses.</p>
-                  <div class="nd-card-foot">LEVERAGE: <span>EARLY JOINING BONUS</span></div>
-                </div>
-              </a>
-
-              <a href="/salary-dossier.html?scenario=equity-split" class="nd-nav-card" data-keywords="base vs equity restructuring fixed cash esops seed series a">
+              <a href="/employers.html#negotiation-desk" class="nd-nav-card" data-keywords="outsourced interview salary negotiation round startup smb final round">
                 <div class="nd-card-icon blue">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a2 2 0 0 1-1.41-.59L11 14h4a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2v4l.59-.59"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
-                    <span class="nd-card-title">Fixed Pay vs. ESOP Structuring</span>
-                    <span class="nd-card-pill blue">CASH + EQUITY</span>
+                    <span class="nd-card-title">Outsourced Interview Salary Negotiation</span>
+                    <span class="nd-card-pill blue">STARTUPS &amp; SMBS</span>
                   </div>
-                  <p class="nd-card-desc">Helps startup candidates balance guaranteed monthly cash against long-term ESOP upside without getting underpaid.</p>
-                  <div class="nd-card-foot">BALANCE: <span>LIQUIDITY PROTECTION</span></div>
+                  <p class="nd-card-desc">Hand off final-round candidates to NesaDiv. We negotiate objectively against market bands and send the closed figure &amp; band back to your team.</p>
+                  <div class="nd-card-foot">OUTCOME: <span>BAND-ALIGNED OFFER CLOSURE</span></div>
                 </div>
               </a>
 
@@ -430,65 +460,162 @@
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
                     <span class="nd-card-title">Pay Equity &amp; Retention Audit</span>
-                    <span class="nd-card-pill amber">FOR HR TEAMS</span>
+                    <span class="nd-card-pill amber">FOR COMPANIES</span>
                   </div>
                   <p class="nd-card-desc">Benchmark internal team salaries against live market medians to spot underpaid performers before they resign.</p>
                   <div class="nd-card-foot">PREVENTION: <span>ATTRITION DEFENSE</span></div>
+                </div>
+              </a>
+
+              <a href="/salary-dossier.html?scenario=market-correction" class="nd-nav-card" data-keywords="market correction legacy pay services witch to gcc">
+                <div class="nd-card-icon indigo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Salary Market Correction</span>
+                    <span class="nd-card-pill indigo">JOB SWITCH</span>
+                  </div>
+                  <p class="nd-card-desc">For professionals moving from IT Services to Product companies or GCCs who need verified proof to move past the 30% hike cap.</p>
+                  <div class="nd-card-foot">ANCHOR: <span>VERIFIED MARKET MEDIAN</span></div>
+                </div>
+              </a>
+
+              <a href="/salary-dossier.html?scenario=buyout" class="nd-nav-card" data-keywords="notice period buyout strategy base vs equity restructuring">
+                <div class="nd-card-icon emerald">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Notice Buyout &amp; Cash-ESOP Split</span>
+                    <span class="nd-card-pill emerald">OFFER STRUCTURING</span>
+                  </div>
+                  <p class="nd-card-desc">Balance guaranteed monthly fixed cash against ESOP upside and structure 60- or 90-day notice buyouts cleanly.</p>
+                  <div class="nd-card-foot">BALANCE: <span>LIQUIDITY PROTECTION</span></div>
                 </div>
               </a>
             </div>
 
             <div class="nd-roles-bar">
               <div class="nd-roles-bar-head">
-                <span>High-Demand Role Benchmarks (Direct PSWR Calibration)</span>
-                <span>Minimum 6 Months Experience</span>
+                <span>High-Demand Role Benchmarks (Company Band Fixing &amp; Candidate Calibration)</span>
+                <span>Q4 2026 Live Index</span>
               </div>
               <div class="nd-role-tags">
-                <a href="/salary-dossier.html" class="nd-role-tag">Software Engineer (Backend)</a>
-                <a href="/salary-dossier.html" class="nd-role-tag">Data Scientist / ML Engineer</a>
-                <a href="/salary-dossier.html" class="nd-role-tag">Product Manager</a>
-                <a href="/salary-dossier.html" class="nd-role-tag">DevOps &amp; Cloud Engineer</a>
-                <a href="/salary-dossier.html" class="nd-role-tag">UI / UX Designer</a>
-                <a href="/salary-dossier.html" class="nd-role-tag">Engineering Manager</a>
+                <a href="/employers.html#comp-bands" class="nd-role-tag">Software Engineer (Backend)</a>
+                <a href="/employers.html#comp-bands" class="nd-role-tag">Data Scientist / ML Engineer</a>
+                <a href="/employers.html#comp-bands" class="nd-role-tag">Product Manager</a>
+                <a href="/employers.html#comp-bands" class="nd-role-tag">DevOps &amp; Cloud Engineer</a>
+                <a href="/employers.html#comp-bands" class="nd-role-tag">UI / UX Designer</a>
+                <a href="/employers.html#comp-bands" class="nd-role-tag">Engineering Manager</a>
               </div>
             </div>
           </div>
 
-          <!-- PANE 03: FOR PROFESSIONALS -->
-          <div class="nd-center-pane" id="pane-professionals" role="tabpanel">
+          <!-- PANE 03: FOR COMPANIES (STARTUPS & SMBS) -->
+          <div class="nd-center-pane" id="pane-employers" role="tabpanel">
             <div class="nd-pane-header">
               <div>
-                <span class="nd-pane-kicker">03 // For Experienced Professionals (6+ Mos)</span>
-                <h2 class="nd-pane-title">Walk Into Every Negotiation Armed With Verified Data</h2>
+                <span class="nd-pane-kicker">03 // Trusted by 280+ Indian Startups &amp; SMBs</span>
+                <h2 class="nd-pane-title">Company Compensation Management &amp; Negotiation Desk</h2>
               </div>
-              <a href="/salary-dossier.html" class="nd-pane-action">Generate Pro Se PSWR (₹299) &rarr;</a>
+              <a href="/employers.html" class="nd-pane-action">Open Company Workspace &rarr;</a>
             </div>
 
             <div class="nd-cards-grid">
-              <a href="/salary-dossier.html" class="nd-nav-card" data-keywords="generate pro se pswr 299 instant salary dossier">
+              <a href="/employers.html#negotiation-desk" class="nd-nav-card" data-keywords="nesadiv conducted negotiation round interview salary closing">
+                <div class="nd-card-icon blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a2 2 0 0 1-1.41-.59L11 14h4a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2v4l.59-.59"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">NesaDiv-Conducted Negotiation Rounds</span>
+                    <span class="nd-card-pill blue">MANAGED DESK</span>
+                  </div>
+                  <p class="nd-card-desc">Once your candidate passes interviews, NesaDiv conducts the salary negotiation round and delivers the exact band &amp; offer structure to your team.</p>
+                  <div class="nd-card-foot">RESULT: <span>FAIR, DATA-BACKED CLOSURES</span></div>
+                </div>
+              </a>
+
+              <a href="/employers.html#comp-bands" class="nd-nav-card" data-keywords="real time salary benchmarks p25 p50 p90 bands fixing">
+                <div class="nd-card-icon amber">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Role &amp; Band Fixing (L1–L6)</span>
+                    <span class="nd-card-pill amber">LIVE PERCENTILES</span>
+                  </div>
+                  <p class="nd-card-desc">Set disciplined P25, P50, and P75 pay bands filtered by metro hub, role, and company stage so you never overpay or underbid.</p>
+                  <div class="nd-card-foot">DATA SOURCE: <span>Q4 2026 MARKET INDEX</span></div>
+                </div>
+              </a>
+
+              <a href="/employers.html#honest-ctc" class="nd-nav-card" data-keywords="standardized offer generation honest ctc pdf">
+                <div class="nd-card-icon emerald">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M9 15l2 2 4-4"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Honest CTC Offer Studio</span>
+                    <span class="nd-card-pill emerald">HONEST CTC</span>
+                  </div>
+                  <p class="nd-card-desc">Generate statutory-compliant CTC annexures showing exact monthly in-hand pay, PF, gratuity, and ESOP valuation.</p>
+                  <div class="nd-card-foot">OUTCOME: <span>HIGHER OFFER ACCEPTANCE</span></div>
+                </div>
+              </a>
+
+              <a href="/employer-app/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="company portal login workspace retention pay equity audit">
+                <div class="nd-card-icon rose">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <div class="nd-card-content">
+                  <div class="nd-card-title-row">
+                    <span class="nd-card-title">Company Workspace Login &amp; Audits</span>
+                    <span class="nd-card-pill rose">COMPANY LOGIN</span>
+                  </div>
+                  <p class="nd-card-desc">Sign in to manage salary bands, submit candidates for negotiation rounds, run appraisal budgets, and audit team pay equity.</p>
+                  <div class="nd-card-foot">ACCESS: <span>COMPANY WORKSPACE</span></div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- PANE 04: FOR CANDIDATES -->
+          <div class="nd-center-pane" id="pane-professionals" role="tabpanel">
+            <div class="nd-pane-header">
+              <div>
+                <span class="nd-pane-kicker">04 // For Experienced Professionals (6+ Mos)</span>
+                <h2 class="nd-pane-title">Verified Salary Worthiness Certificates &amp; Offer Intelligence</h2>
+              </div>
+              <a href="/salary-dossier.html" class="nd-pane-action">Get PSWR + Certificate (₹299) &rarr;</a>
+            </div>
+
+            <div class="nd-cards-grid">
+              <a href="/salary-dossier.html" class="nd-nav-card" data-keywords="generate pro se pswr certificate 299 instant salary dossier">
                 <div class="nd-card-icon blue">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
-                    <span class="nd-card-title">Generate Pro Se PSWR</span>
+                    <span class="nd-card-title">Pro Se PSWR + Worthiness Certificate</span>
                     <span class="nd-card-pill blue">₹299 INSTANT</span>
                   </div>
-                  <p class="nd-card-desc">No account needed. Enter your role, city, and current fixed pay to receive your printable PDF salary dossier by email.</p>
-                  <div class="nd-card-foot">USE CASE: <span>FAST HR SCREENING PROOF</span></div>
+                  <p class="nd-card-desc">Receive your printable PDF salary dossier plus a digitally verifiable NesaDiv Certificate ID proving your market percentile.</p>
+                  <div class="nd-card-foot">CREDENTIAL: <span>VERIFIED CERTIFICATE ID</span></div>
                 </div>
               </a>
 
-              <a href="/dashboard/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="member dashboard login premium pswr awr appraisal">
+              <a href="/dashboard/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="member dashboard login premium pswr awr appraisal certificate">
                 <div class="nd-card-icon emerald">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
-                    <span class="nd-card-title">Member Dashboard Login</span>
+                    <span class="nd-card-title">Member Workspace Login</span>
                     <span class="nd-card-pill emerald">AUTHENTICATED</span>
                   </div>
-                  <p class="nd-card-desc">Access Premium PSWR, Appraisal Worthiness Reports (AWR), ESOP Visualizer, and your permanently saved dossiers.</p>
+                  <p class="nd-card-desc">Access Premium PSWR, Appraisal Worthiness Reports (AWR), ESOP Visualizer, and your verified certificate vault.</p>
                   <div class="nd-card-foot">ZERO-BGV: <span>WE NEVER CONTACT EMPLOYERS</span></div>
                 </div>
               </a>
@@ -523,75 +650,6 @@
             </div>
           </div>
 
-          <!-- PANE 04: FOR EMPLOYERS -->
-          <div class="nd-center-pane" id="pane-employers" role="tabpanel">
-            <div class="nd-pane-header">
-              <div>
-                <span class="nd-pane-kicker">04 // Employer &amp; HR Compensation Suite</span>
-                <h2 class="nd-pane-title">Hire Transparently &amp; Retain Critical Talent</h2>
-              </div>
-              <a href="/employers.html" class="nd-pane-action">Explore Employer Suite &rarr;</a>
-            </div>
-
-            <div class="nd-cards-grid">
-              <a href="/employers.html#comp-bands" class="nd-nav-card" data-keywords="real time salary benchmarks p25 p50 p90 bands">
-                <div class="nd-card-icon amber">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Live Salary Benchmarks</span>
-                    <span class="nd-card-pill amber">LIVE PERCENTILES</span>
-                  </div>
-                  <p class="nd-card-desc">Replace outdated annual surveys with live P25, P50, P75, and P90 salary bands filtered by city, role, and employer tier.</p>
-                  <div class="nd-card-foot">DATA SOURCE: <span>Q4 2026 MARKET INDEX</span></div>
-                </div>
-              </a>
-
-              <a href="/employers.html#honest-ctc" class="nd-nav-card" data-keywords="standardized offer generation honest ctc pdf">
-                <div class="nd-card-icon emerald">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M9 15l2 2 4-4"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Honest CTC Offer Studio</span>
-                    <span class="nd-card-pill emerald">HONEST CTC</span>
-                  </div>
-                  <p class="nd-card-desc">Generate clear, verified offer breakdowns showing exact monthly in-hand pay and realistic ESOP value.</p>
-                  <div class="nd-card-foot">OUTCOME: <span>HIGHER OFFER ACCEPTANCE</span></div>
-                </div>
-              </a>
-
-              <a href="/employers.html#retention-audit" class="nd-nav-card" data-keywords="retention payroll audit underpaid employees flight risk">
-                <div class="nd-card-icon rose">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Retention &amp; Pay Equity Audit</span>
-                    <span class="nd-card-pill rose">FLIGHT RISK</span>
-                  </div>
-                  <p class="nd-card-desc">Upload your team roster CSV to spot employees whose pay has drifted below market medians before they start interviewing.</p>
-                  <div class="nd-card-foot">STRATEGY: <span>PROACTIVE RETENTION</span></div>
-                </div>
-              </a>
-
-              <a href="/employer-app/login.html" data-no-pjax="true" class="nd-nav-card" data-keywords="employer portal login hr dashboard">
-                <div class="nd-card-icon blue">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                </div>
-                <div class="nd-card-content">
-                  <div class="nd-card-title-row">
-                    <span class="nd-card-title">Employer Portal Login</span>
-                    <span class="nd-card-pill blue">HR WORKSPACE</span>
-                  </div>
-                  <p class="nd-card-desc">Sign in to your corporate HR workspace to manage Honest CTC offers, salary bands, and retention reports.</p>
-                  <div class="nd-card-foot">ACCESS: <span>EMPLOYER DASHBOARD</span></div>
-                </div>
-              </a>
-            </div>
-          </div>
-
           <!-- PANE 05: COMPANY -->
           <div class="nd-center-pane" id="pane-company" role="tabpanel">
             <div class="nd-pane-header">
@@ -612,8 +670,8 @@
                     <span class="nd-card-title">About NesaDiv</span>
                     <span class="nd-card-pill blue">OUR MISSION</span>
                   </div>
-                  <p class="nd-card-desc">Headquartered in Bengaluru, building India's definitive standard for transparent salary intelligence.</p>
-                  <div class="nd-card-foot">FOCUS: <span>INDIA'S EXPERIENCED WORKFORCE</span></div>
+                  <p class="nd-card-desc">Headquartered in Bengaluru, building India's institutional standard for compensation governance and salary verification.</p>
+                  <div class="nd-card-foot">SCALE: <span>280+ ACTIVE COMPANIES</span></div>
                 </div>
               </a>
 
@@ -626,7 +684,7 @@
                     <span class="nd-card-title">Forensic Methodology</span>
                     <span class="nd-card-pill indigo">DATA INTEGRITY</span>
                   </div>
-                  <p class="nd-card-desc">How our deterministic tax math, city cost indices, and percentile models maintain benchmark accuracy.</p>
+                  <p class="nd-card-desc">How our deterministic FY 2026–27 tax math, city cost indices, and percentile models maintain audit-grade accuracy.</p>
                   <div class="nd-card-foot">STANDARD: <span>AUDIT-GRADE PRECISION</span></div>
                 </div>
               </a>
@@ -640,7 +698,7 @@
                     <span class="nd-card-title">Verified Case Studies</span>
                     <span class="nd-card-pill emerald">PROVEN IMPACT</span>
                   </div>
-                  <p class="nd-card-desc">Real-world breakdowns of engineering retention turnarounds and lateral candidate salary corrections.</p>
+                  <p class="nd-card-desc">Real-world breakdowns of startup offer negotiations, engineering retention turnarounds, and candidate salary corrections.</p>
                   <div class="nd-card-foot">RESULTS: <span>DOCUMENTED BENCHMARKS</span></div>
                 </div>
               </a>
@@ -659,16 +717,16 @@
                 </div>
               </a>
 
-              <a href="/contact.html" class="nd-nav-card" data-keywords="enterprise desk contact support inquiries">
+              <a href="/contact.html" class="nd-nav-card" data-keywords="enterprise desk contact support inquiries negotiation booking">
                 <div class="nd-card-icon blue">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                 </div>
                 <div class="nd-card-content">
                   <div class="nd-card-title-row">
-                    <span class="nd-card-title">Enterprise Desk (Contact)</span>
+                    <span class="nd-card-title">Compensation Desk (Contact)</span>
                     <span class="nd-card-pill blue">DIRECT DESK</span>
                   </div>
-                  <p class="nd-card-desc">Reach our Bengaluru team for HR onboarding, custom pay equity audits, or institutional partnerships.</p>
+                  <p class="nd-card-desc">Reach our Bengaluru desk to book managed negotiation rounds, onboard your company, or request pay equity audits.</p>
                   <div class="nd-card-foot">SUPPORT: <span>PRIORITY RESPONSE</span></div>
                 </div>
               </a>
@@ -696,90 +754,90 @@
 
           <div class="nd-right-pane is-active" id="ctx-pane-products">
             <div class="nd-right-heading">
-              <span>Report Comparison</span>
-              <span>Choose Format</span>
+              <span>Platform Architecture</span>
+              <span>Companies &amp; Candidates</span>
             </div>
             <div class="nd-spotlight-card">
-              <span class="nd-spotlight-badge blue">Three Distinct Reports</span>
-              <h4>Pro Se PSWR vs. Dashboard Suite</h4>
-              <p>Use the instant ₹299 PDF for fast screening calls, or unlock the Member Dashboard for deep switches and appraisals.</p>
+              <span class="nd-spotlight-badge blue">Core Offerings</span>
+              <h4>Company Desk vs. Candidate Certificates</h4>
+              <p>Startups &amp; SMBs use NesaDiv to fix bands and conduct negotiation rounds; professionals get verified worthiness certificates.</p>
               <div class="nd-tier-compare">
                 <div class="nd-tier-row">
-                  <span>1. Pro Se PSWR (No Login, Email PDF)</span>
+                  <span>1. Company Plan + Negotiation Desk</span>
+                  <strong>₹999+</strong>
+                </div>
+                <div class="nd-tier-row">
+                  <span>2. Pro Se PSWR + Verified Cert</span>
                   <strong>₹299</strong>
                 </div>
                 <div class="nd-tier-row">
-                  <span>2. Premium PSWR (Job Switch Dossier)</span>
-                  <strong>Dashboard</strong>
-                </div>
-                <div class="nd-tier-row">
-                  <span>3. Appraisal Report (AWR)</span>
-                  <strong>Dashboard</strong>
+                  <span>3. Forensic CTC Decompiler</span>
+                  <strong>Free</strong>
                 </div>
               </div>
             </div>
-            <a href="/ctc-decompiler.html" class="nd-spotlight-card">
-              <span class="nd-spotlight-badge emerald">100% Free Tool</span>
-              <h4>Forensic CTC Decompiler</h4>
-              <p>Expose Phantom CTC and compute your exact monthly take-home under India's 2026–27 New Tax Regime.</p>
-              <span class="nd-spotlight-link">Launch Free Calculator &rarr;</span>
+            <a href="/employers.html#negotiation-desk" class="nd-spotlight-card">
+              <span class="nd-spotlight-badge emerald">Signature Solution</span>
+              <h4>NesaDiv-Conducted Negotiation Rounds</h4>
+              <p>Hand off post-interview candidates to NesaDiv and receive a closed, band-calibrated offer structure for your hiring team.</p>
+              <span class="nd-spotlight-link">See How It Works &rarr;</span>
             </a>
           </div>
 
           <div class="nd-right-pane" id="ctx-pane-solutions">
             <div class="nd-right-heading">
-              <span>Featured Case Study</span>
-              <span>Verified Outcome</span>
+              <span>Featured Outcome</span>
+              <span>Verified Case Study</span>
             </div>
+            <a href="/case-studies.html" class="nd-spotlight-card">
+              <span class="nd-spotlight-badge blue">Managed Negotiation Round</span>
+              <h4>How a 45-Person SaaS Startup Closed 6 Senior Hires Within Band</h4>
+              <p>By routing final salary discussions through NesaDiv's negotiation desk, the founders eliminated over-budget counteroffers.</p>
+              <span class="nd-spotlight-link">Read Full Breakdown &rarr;</span>
+            </a>
             <a href="/case-studies.html" class="nd-spotlight-card">
               <span class="nd-spotlight-badge indigo">Salary Market Correction</span>
               <h4>From ₹12.0L Legacy Pay to ₹18.5L Fixed at a Bengaluru Series-B</h4>
-              <p>How a 4-year Data Engineer used a NesaDiv PSWR to move past the 30% hike cap and secure a 54% market correction.</p>
-              <span class="nd-spotlight-link">Read Full Breakdown &rarr;</span>
-            </a>
-            <a href="/market-pulse.html" class="nd-spotlight-card">
-              <span class="nd-spotlight-badge amber">Market Pulse Guide</span>
-              <h4>Navigating the 90-Day Notice Buyout</h4>
-              <p>How to structure buyout conversations when holding a competing offer.</p>
-              <span class="nd-spotlight-link">Read Briefing &rarr;</span>
-            </a>
-          </div>
-
-          <div class="nd-right-pane" id="ctx-pane-professionals">
-            <div class="nd-right-heading">
-              <span>Professional Insights</span>
-              <span>Guides</span>
-            </div>
-            <a href="/ctc-decompiler.html" class="nd-spotlight-card">
-              <span class="nd-spotlight-badge emerald">CTC Breakdown</span>
-              <h4>Why Your ₹24L Offer Only Pays ₹1.28L Monthly In-Hand</h4>
-              <p>Exposing how Phantom CTC, variable targets, and PF &amp; Gratuity deductions reduce your monthly liquidity.</p>
-              <span class="nd-spotlight-link">Check Your CTC &rarr;</span>
-            </a>
-            <a href="/salary-dossier.html" class="nd-spotlight-card">
-              <span class="nd-spotlight-badge blue">Negotiation Playbook</span>
-              <h4>How to Answer "What Is Your Expected CTC?"</h4>
-              <p>Why quoting a random percentage loses leverage—and how citing Verified Market Medians shifts the conversation.</p>
-              <span class="nd-spotlight-link">Get Pro Se PSWR &rarr;</span>
+              <p>How a 4-year Data Engineer used a verified NesaDiv PSWR to secure a 54% market correction.</p>
+              <span class="nd-spotlight-link">Read Case Study &rarr;</span>
             </a>
           </div>
 
           <div class="nd-right-pane" id="ctx-pane-employers">
             <div class="nd-right-heading">
-              <span>Employer Case Study</span>
-              <span>Retention</span>
+              <span>For Startups &amp; SMBs</span>
+              <span>280+ Active Companies</span>
             </div>
+            <a href="/employers.html#negotiation-desk" class="nd-spotlight-card">
+              <span class="nd-spotlight-badge blue">Outsourced Negotiation Round</span>
+              <h4>Zero Awkward Founder Haggling</h4>
+              <p>Candidate cleared technical rounds? NesaDiv leads the salary negotiation call and delivers the exact band &amp; Honest CTC breakup.</p>
+              <span class="nd-spotlight-link">Explore Company Workspace &rarr;</span>
+            </a>
             <a href="/case-studies.html" class="nd-spotlight-card">
               <span class="nd-spotlight-badge amber">Pay Equity &amp; Retention Audit</span>
-              <h4>How a Bengaluru Fintech Prevented 4 Senior Engineering Resignations</h4>
-              <p>Proactive payroll benchmarking identified backend engineers sitting 16% below live market medians before GCCs poached them.</p>
-              <span class="nd-spotlight-link">Read Case Study &rarr;</span>
+              <h4>How a Bengaluru Fintech Prevented 4 Senior Resignations</h4>
+              <p>Proactive band benchmarking identified backend engineers sitting 16% below live market medians.</p>
+              <span class="nd-spotlight-link">Read Retention Case &rarr;</span>
             </a>
-            <a href="/employers.html#honest-ctc" class="nd-spotlight-card">
-              <span class="nd-spotlight-badge emerald">Offer Conversion</span>
-              <h4>The Honest CTC Standard</h4>
-              <p>See how transparent monthly take-home breakdowns increase candidate offer acceptance.</p>
-              <span class="nd-spotlight-link">Explore Employer Suite &rarr;</span>
+          </div>
+
+          <div class="nd-right-pane" id="ctx-pane-professionals">
+            <div class="nd-right-heading">
+              <span>Verified Credentials</span>
+              <span>For Candidates</span>
+            </div>
+            <a href="/salary-dossier.html" class="nd-spotlight-card">
+              <span class="nd-spotlight-badge blue">Tamper-Evident Credential</span>
+              <h4>NesaDiv Salary Worthiness Certificate</h4>
+              <p>Every PSWR and AWR issues a unique verification ID attesting your calibrated Q4 2026 market standing.</p>
+              <span class="nd-spotlight-link">Claim PSWR + Certificate &rarr;</span>
+            </a>
+            <a href="/ctc-decompiler.html" class="nd-spotlight-card">
+              <span class="nd-spotlight-badge emerald">Free Calculator</span>
+              <h4>Why Your ₹24L Offer Only Pays ₹1.28L Monthly In-Hand</h4>
+              <p>Expose Phantom CTC, variable targets, and PF &amp; Gratuity deductions before signing.</p>
+              <span class="nd-spotlight-link">Launch CTC Decompiler &rarr;</span>
             </a>
           </div>
 
@@ -789,11 +847,11 @@
               <span>Bengaluru, India</span>
             </div>
             <div class="nd-spotlight-card">
-              <span class="nd-spotlight-badge blue">Zero-BGV Policy</span>
-              <h4>Strict Candidate Privacy</h4>
-              <p>We never contact your current or former employers. Built exclusively for experienced Indian professionals (6+ mos) and transparent HR teams.</p>
+              <span class="nd-spotlight-badge blue">280+ Active Companies &bull; Zero-BGV</span>
+              <h4>Strict Data Isolation &amp; Privacy</h4>
+              <p>Company workspaces and candidate profiles are strictly isolated. We never contact current or former employers.</p>
             </div>
-            <div class="nd-right-heading" style="margin-top: 16px;">
+            <div class="nd-right-heading" style="margin-top: 14px;">
               <span>Official Channels</span>
             </div>
             <div class="nd-social-grid">
@@ -822,7 +880,7 @@
       <!-- Bottom Status Footer inside Full Menu -->
       <div class="nd-fullmenu-footer">
         <div class="nd-fullmenu-footer-inner">
-          <div>&copy; 2026 NesaDiv Compensation Intelligence. All Rights Reserved.</div>
+          <div>&copy; 2026 NesaDiv Compensation Management. Trusted by 280+ Startups &amp; SMBs.</div>
           <div class="nd-footer-quicklinks">
             <a href="/about.html">About NesaDiv</a>
             <a href="/methodology.html">Methodology</a>
@@ -843,41 +901,43 @@
 
           <div class="md:col-span-1">
             <div class="flex items-center gap-2.5 mb-3">
-              <img src="/logo.png" alt="NesaDiv Logo" width="28" height="28" class="w-7 h-7 object-contain" onerror="this.style.display='none'">
-              <span class="text-white font-display font-bold tracking-tight text-base">NESA<span style="color:#6C8EE8;">DIV</span></span>
+              <img src="/logo.png" alt="NesaDiv Logo" width="26" height="26" class="w-6 h-6 object-contain" onerror="this.style.display='none'">
+              <span class="text-white font-display font-bold tracking-tight text-[15px]">NESA<span style="color:#59C3DB;">DIV</span></span>
             </div>
-            <p class="text-xs leading-relaxed text-slate-400 mb-4">
-              Institutional salary intelligence and forensic CTC verification for experienced Indian professionals (6+ months experience) and HR teams.
+            <p class="text-[11px] leading-relaxed text-slate-400 mb-4">
+              Compensation management, NesaDiv-conducted interview salary negotiation rounds, and verified salary worthiness certificates for 280+ Indian startups, SMBs, and professionals (6+ mos).
             </p>
-            <p class="text-xs text-slate-500">Bengaluru, Karnataka, India</p>
+            <p class="text-[11px] text-slate-500">Bengaluru, Karnataka, India</p>
           </div>
 
           <div>
-            <h4 class="text-xs font-semibold uppercase tracking-wider text-white mb-3">Professionals</h4>
-            <ul class="space-y-2 text-xs">
-              <li><a href="/ctc-decompiler.html" class="hover:text-white transition">Forensic CTC Decompiler (Free)</a></li>
-              <li><a href="/salary-dossier.html" class="hover:text-white transition">Pro Se PSWR (₹299)</a></li>
-              <li><a href="/dashboard/login.html" data-no-pjax="true" class="hover:text-white transition">Premium PSWR &amp; AWR Dashboard</a></li>
-              <li><a href="https://www.competence.co.in" target="_blank" rel="noopener" class="text-blue-400 hover:text-white transition">Freshers (&lt;6m) &rarr; Competence.co.in</a></li>
+            <h4 class="text-[11px] font-semibold uppercase tracking-wider text-white mb-3">Startups &amp; SMBs</h4>
+            <ul class="space-y-2 text-[11px]">
+              <li><a href="/employers.html" class="hover:text-white transition">Compensation Management Overview</a></li>
+              <li><a href="/employers.html#negotiation-desk" class="hover:text-white transition">Managed Salary Negotiation Rounds</a></li>
+              <li><a href="/employers.html#comp-bands" class="hover:text-white transition">Live Salary Bands &amp; Honest CTC</a></li>
+              <li><a href="/employer-app/login.html" data-no-pjax="true" class="hover:text-white transition">Company Workspace Login</a></li>
             </ul>
           </div>
 
           <div>
-            <h4 class="text-xs font-semibold uppercase tracking-wider text-white mb-3">Employers &amp; Research</h4>
-            <ul class="space-y-2 text-xs">
-              <li><a href="/employers.html" class="hover:text-white transition">Employer Suite Overview</a></li>
-              <li><a href="/employer-app/login.html" data-no-pjax="true" class="hover:text-white transition">Employer Portal Login</a></li>
+            <h4 class="text-[11px] font-semibold uppercase tracking-wider text-white mb-3">Candidates &amp; Research</h4>
+            <ul class="space-y-2 text-[11px]">
+              <li><a href="/ctc-decompiler.html" class="hover:text-white transition">Forensic CTC Decompiler (Free)</a></li>
+              <li><a href="/salary-dossier.html" class="hover:text-white transition">Pro Se PSWR + Certificate (₹299)</a></li>
+              <li><a href="/dashboard/login.html" data-no-pjax="true" class="hover:text-white transition">Member Dashboard (AWR &amp; ESOPs)</a></li>
               <li><a href="/methodology.html" class="hover:text-white transition">Forensic Methodology</a></li>
               <li><a href="/case-studies.html" class="hover:text-white transition">Verified Case Studies</a></li>
-              <li><a href="/market-pulse.html" class="hover:text-white transition">Market Pulse</a></li>
+              <li><a href="https://www.competence.co.in" target="_blank" rel="noopener" class="text-cyan-400 hover:text-white transition">Freshers (&lt;6m) &rarr; Competence.co.in</a></li>
             </ul>
           </div>
 
           <div>
-            <h4 class="text-xs font-semibold uppercase tracking-wider text-white mb-3">Company &amp; Legal</h4>
-            <ul class="space-y-2 text-xs">
+            <h4 class="text-[11px] font-semibold uppercase tracking-wider text-white mb-3">Company &amp; Legal</h4>
+            <ul class="space-y-2 text-[11px]">
               <li><a href="/about.html" class="hover:text-white transition">About NesaDiv</a></li>
-              <li><a href="/contact.html" class="hover:text-white transition">Enterprise Desk &amp; Support</a></li>
+              <li><a href="/market-pulse.html" class="hover:text-white transition">Market Pulse</a></li>
+              <li><a href="/contact.html" class="hover:text-white transition">Compensation Desk &amp; Contact</a></li>
               <li><a href="/privacy.html" class="hover:text-white transition">Privacy Policy (DPDP Aligned)</a></li>
               <li><a href="/terms.html" class="hover:text-white transition">Terms of Service</a></li>
               <li><a href="/refund-policy.html" class="hover:text-white transition">Cancellation &amp; Refund Policy</a></li>
@@ -885,8 +945,8 @@
           </div>
         </div>
 
-        <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>&copy; 2026 NesaDiv Compensation Intelligence. All rights reserved.</p>
+        <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+          <p>&copy; 2026 NesaDiv Compensation Management. All rights reserved.</p>
           <p>Zero-BGV Policy: We never contact your current or former employers.</p>
         </div>
       </div>
