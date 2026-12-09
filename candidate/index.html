@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candidate Worthiness Dashboard — NesaDiv</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="/assets/js/supabase-client.js"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans antialiased">
+
+  <!-- Top Navigation Header -->
+  <header class="border-b border-slate-800 bg-slate-900/90 sticky top-0 z-30 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="/" class="flex items-center gap-2">
+          <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+          <span class="font-bold text-white text-lg tracking-tight">NesaDiv</span>
+        </a>
+        <span class="text-xs font-semibold uppercase tracking-wider text-sky-400 bg-sky-950 border border-sky-800 px-2.5 py-0.5 rounded">
+          Candidate Dossier
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <div class="text-right hidden sm:block">
+          <div id="nav-user-name" class="text-xs font-semibold text-white">Loading profile...</div>
+          <div id="nav-user-meta" class="text-[11px] text-slate-400">Zero-BGV Protected</div>
+        </div>
+        <button id="logout-btn" type="button"
+          class="text-xs font-semibold bg-slate-800 hover:bg-rose-950 hover:text-rose-200 hover:border-rose-800 border border-slate-700 px-3 py-1.5 rounded-lg transition cursor-pointer">
+          Sign Out
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-8">
+
+    <!-- Row 1: Salary Worthiness Score + Calibrated Market Standing -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Worthiness Score Card -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Salary Worthiness Score</span>
+            <span id="score-tier-badge" class="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800">
+              CALIBRATED
+            </span>
+          </div>
+          <div class="mt-4 flex items-baseline gap-2">
+            <span id="worthiness-score-val" class="text-5xl font-extrabold text-white tracking-tight">---</span>
+            <span class="text-sm text-slate-400 font-mono">/ 900</span>
+          </div>
+          <div class="w-full bg-slate-800 h-2 rounded-full mt-4 overflow-hidden">
+            <div id="worthiness-score-bar" class="bg-gradient-to-r from-sky-500 to-emerald-400 h-full transition-all duration-500" style="width: 0%"></div>
+          </div>
+          <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+            Your institutional credit-style compensation rating. Complete verification milestones below to strengthen your percentile leverage.
+          </p>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+          <span class="text-slate-400">Calibrated P50–P75 Band:</span>
+          <span id="calibrated-band-val" class="font-mono font-bold text-sky-400">₹--L – ₹--L</span>
+        </div>
+      </div>
+
+      <!-- Score Growth Milestones -->
+      <div class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <div class="flex items-center justify-between mb-4">
+          <div>
+            <h2 class="text-base font-bold text-white">Worthiness Score Growth Roadmap</h2>
+            <p class="text-xs text-slate-400">Complete verified milestones to increase your Salary Worthiness Score in real time.</p>
+          </div>
+          <span class="text-xs font-mono text-sky-400 bg-sky-950/60 border border-sky-800/60 px-2.5 py-1 rounded">
+            Live Supabase Sync
+          </span>
+        </div>
+
+        <div id="milestones-list" class="space-y-3">
+          <!-- Populated dynamically from candidate_worthiness.milestones -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 2: Offer Letter Worthiness Audit + Issue Worthiness Certificate -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+      <!-- Forensic Offer Letter Audit ("Is My Offer Worth It?") -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Forensic Offer Audit</span>
+        <h2 class="text-lg font-bold text-white mt-1">Is My Offer Worth It?</h2>
+        <p class="text-xs text-slate-400 mt-1 mb-5">
+          Strip out employer PF, gratuity, and variable traps to calculate true FY 2026–27 monthly net in-hand and benchmark against your calibrated standing.
+        </p>
+
+        <form id="offer-audit-form" class="space-y-3.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-slate-300 mb-1">Offer Label / Company</label>
+              <input id="audit-company" type="text" required placeholder="e.g. Series B Fintech Offer"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-sky-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-slate-300 mb-1">Headline CTC (₹ Lakhs / Yr)</label>
+              <input id="audit-ctc" type="number" step="0.1" min="3" required placeholder="24.0"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-sky-500" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs text-slate-300 mb-1">Variable / Bonus (%)</label>
+              <input id="audit-var-pct" type="number" min="0" max="50" value="15"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-sky-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-slate-300 mb-1">Joining / Retention Lock-in (₹L)</label>
+              <input id="audit-lockin" type="number" step="0.1" min="0" value="1.5"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-sky-500" />
+            </div>
+          </div>
+
+          <button type="submit"
+            class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold py-2.5 rounded-lg text-xs uppercase tracking-wider transition cursor-pointer">
+            Run Audit &amp; Save to Vault
+          </button>
+        </form>
+
+        <!-- Saved Offer Audits List -->
+        <div class="mt-6 pt-5 border-t border-slate-800">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Saved Offer Evaluations</h3>
+          <div id="saved-audits-list" class="space-y-2.5 text-xs">
+            <p class="text-slate-500">No offer audits saved yet.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Generate & Email Worthiness Certificate (Counter-Offer / Appraisal) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Verifiable Credential</span>
+          <h2 class="text-lg font-bold text-white mt-1">Issue Worthiness Certificate &amp; Dispatch via Resend</h2>
+          <p class="text-xs text-slate-400 mt-1 mb-5">
+            Generate an official Certificate ID recorded on NesaDiv's public verification ledger and email it directly to your inbox for counter-offers or internal appraisals.
+          </p>
+
+          <form id="issue-cert-form" class="space-y-3.5">
+            <div>
+              <label class="block text-xs text-slate-300 mb-1">Credential Purpose</label>
+              <select id="cert-type"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:border-emerald-500">
+                <option value="PSWR">PSWR — Counter-Offer Worthiness Certificate (Job Switch)</option>
+                <option value="AWR">AWR — Appraisal &amp; Increment Support Dossier (Current Role)</option>
+              </select>
+            </div>
+
+            <button id="issue-cert-btn" type="submit"
+              class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-2.5 rounded-lg text-xs uppercase tracking-wider transition cursor-pointer">
+              Generate Certificate ID &amp; Email Me
+            </button>
+          </form>
+
+          <div id="cert-status-msg" class="hidden mt-3 p-3 rounded-lg text-xs border bg-emerald-950/60 border-emerald-800 text-emerald-200"></div>
+        </div>
+
+        <!-- Issued Certificates Ledger -->
+        <div class="mt-6 pt-5 border-t border-slate-800">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">Your Active Worthiness Certificates</h3>
+          <div id="certificates-list" class="space-y-2.5 text-xs">
+            <p class="text-slate-500">No certificates generated yet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      let currentSession = null;
+      let currentProfile = null;
+      let currentWorthiness = null;
+
+      document.getElementById('logout-btn').addEventListener('click', () => {
+        window.NesaDivAuth.signOutAndRedirect('/candidate/login.html');
+      });
+
+      async function loadDashboard() {
+        const auth = await window.NesaDivAuth.requireRole(['candidate', 'godmode'], '/candidate/login.html');
+        if (!auth) return;
+
+        currentSession = auth.session;
+        currentProfile = auth.profile;
+
+        document.getElementById('nav-user-name').textContent = currentProfile.full_name;
+        const sb = window.NesaDivAuth.getClient();
+
+        // Load Worthiness Score & Milestones
+        const { data: worthiness } = await sb
+          .from('candidate_worthiness')
+          .select('*')
+          .eq('candidate_id', currentProfile.id)
+          .single();
+
+        if (worthiness) {
+          currentWorthiness = worthiness;
+          document.getElementById('nav-user-meta').textContent = `${worthiness.role_track} • ${worthiness.metro_hub}`;
+          renderWorthiness(worthiness);
+        }
+
+        await refreshAudits();
+        await refreshCertificates();
+      }
+
+      function renderWorthiness(w) {
+        const scoreEl = document.getElementById('worthiness-score-val');
+        const barEl = document.getElementById('worthiness-score-bar');
+        const bandEl = document.getElementById('calibrated-band-val');
+        const listEl = document.getElementById('milestones-list');
+
+        scoreEl.textContent = w.worthiness_score;
+        const pct = Math.min(100, Math.max(5, ((w.worthiness_score - 300) / 600) * 100));
+        barEl.style.width = pct + '%';
+        bandEl.textContent = `₹${w.calibrated_p50}L – ₹${w.calibrated_p75}L`;
+
+        const milestones = Array.isArray(w.milestones) ? w.milestones : [];
+        listEl.innerHTML = milestones.map((m, idx) => `
+          <div class="flex items-center justify-between p-3.5 rounded-xl border ${m.completed ? 'bg-emerald-950/25 border-emerald-800/60' : 'bg-slate-950 border-slate-800'}">
+            <div class="flex items-center gap-3">
+              <span class="h-6 w-6 rounded-full flex items-center justify-center text-xs font-bold ${m.completed ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-slate-400'}">
+                ${m.completed ? '✓' : idx + 1}
+              </span>
+              <div>
+                <div class="text-xs font-semibold text-white">${m.label}</div>
+                <div class="text-[11px] text-slate-400">+${m.pts} Worthiness Points</div>
+              </div>
+            </div>
+            ${m.completed
+              ? '<span class="text-[11px] font-semibold text-emerald-400">Verified</span>'
+              : `<button type="button" data-idx="${idx}" class="complete-milestone-btn text-xs font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 px-3 py-1.5 rounded-lg transition cursor-pointer">Complete (+${m.pts})</button>`
+            }
+          </div>
+        `).join('');
+
+        document.querySelectorAll('.complete-milestone-btn').forEach(btn => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.getAttribute('data-idx'));
+            const updatedMilestones = [...milestones];
+            const ptsToAdd = updatedMilestones[idx].pts || 50;
+            updatedMilestones[idx].completed = true;
+            const newScore = Math.min(900, w.worthiness_score + ptsToAdd);
+
+            const sb = window.NesaDivAuth.getClient();
+            const { data: updated } = await sb
+              .from('candidate_worthiness')
+              .update({
+                worthiness_score: newScore,
+                milestones: updatedMilestones,
+                updated_at: new Date().toISOString()
+              })
+              .eq('candidate_id', currentProfile.id)
+              .select()
+              .single();
+
+            if (updated) {
+              currentWorthiness = updated;
+              renderWorthiness(updated);
+            }
+          });
+        });
+      }
+
+      // Offer Audit Submission
+      document.getElementById('offer-audit-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const companyLabel = document.getElementById('audit-company').value.trim();
+        const headlineCtc = parseFloat(document.getElementById('audit-ctc').value);
+        const varPct = parseFloat(document.getElementById('audit-var-pct').value) || 0;
+        const lockin = parseFloat(document.getElementById('audit-lockin').value) || 0;
+
+        // Forensic decompilation: variable + lock-in + ~6.5% statutory employer PF/gratuity
+        const phantom = Number(((headlineCtc * (varPct / 100)) + lockin + (headlineCtc * 0.065)).toFixed(2));
+        const taxableFixed = Math.max(0, headlineCtc - phantom);
+        const estTax = taxableFixed > 12 ? (taxableFixed - 7.5) * 0.15 : 0;
+        const trueMonthly = Math.round(((taxableFixed - estTax) * 100000) / 12);
+
+        const p50 = currentWorthiness ? Number(currentWorthiness.calibrated_p50) : 20;
+        const verdict = taxableFixed >= p50
+          ? 'WORTH IT — Fixed base clears calibrated metro P50'
+          : 'UNDER-MARKET — Phantom CTC masks below-P50 fixed base';
+
+        const sb = window.NesaDivAuth.getClient();
+        await sb.from('offer_audits').insert({
+          candidate_id: currentProfile.id,
+          company_label: companyLabel,
+          headline_ctc: headlineCtc,
+          phantom_deductions: phantom,
+          true_monthly_inhand: trueMonthly,
+          verdict
+        });
+
+        e.target.reset();
+        await refreshAudits();
+      });
+
+      async function refreshAudits() {
+        const sb = window.NesaDivAuth.getClient();
+        const { data: audits } = await sb
+          .from('offer_audits')
+          .select('*')
+          .eq('candidate_id', currentProfile.id)
+          .order('created_at', { ascending: false })
+          .limit(5);
+
+        const container = document.getElementById('saved-audits-list');
+        if (!audits || audits.length === 0) {
+          container.innerHTML = '<p class="text-slate-500">No offer audits saved yet.</p>';
+          return;
+        }
+
+        container.innerHTML = audits.map(a => `
+          <div class="p-3 rounded-lg bg-slate-950 border border-slate-800 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-semibold text-white">${a.company_label} <span class="text-slate-400 font-normal">(₹${a.headline_ctc}L CTC)</span></div>
+              <div class="text-[11px] text-amber-300 mt-0.5">${a.verdict}</div>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="font-mono font-bold text-emerald-400">₹${Number(a.true_monthly_inhand).toLocaleString('en-IN')}/mo</div>
+              <div class="text-[10px] text-slate-500">True Net In-Hand</div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Generate Certificate + Send via Resend
+      document.getElementById('issue-cert-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = document.getElementById('issue-cert-btn');
+        const statusBox = document.getElementById('cert-status-msg');
+        const reportType = document.getElementById('cert-type').value;
+
+        btn.disabled = true;
+        btn.textContent = 'Recording on Ledger & Emailing...';
+
+        const cityCode = (currentWorthiness?.metro_hub || 'BLR').slice(0, 3).toUpperCase();
+        const randHex = Math.floor(10000 + Math.random() * 89999);
+        const certCode = `NDV-2026-${cityCode}-${randHex}`;
+        const bandStr = currentWorthiness
+          ? `P50–P75 (₹${currentWorthiness.calibrated_p50}L–₹${currentWorthiness.calibrated_p75}L)`
+          : 'P50–P75 Calibrated';
+        const scoreVal = currentWorthiness?.worthiness_score || 640;
+
+        const sb = window.NesaDivAuth.getClient();
+        const { error } = await sb.from('worthiness_certificates').insert({
+          certificate_code: certCode,
+          candidate_id: currentProfile.id,
+          candidate_display_name: currentProfile.full_name,
+          role_summary: currentWorthiness?.role_track || 'Technology Professional',
+          metro_hub: currentWorthiness?.metro_hub || 'Bengaluru',
+          report_type: reportType,
+          verified_band: bandStr,
+          score_snapshot: scoreVal
+        });
+
+        if (!error) {
+          await window.NesaDivAuth.sendTransactionalEmail({
+            to: currentProfile.email,
+            subject: `NesaDiv Worthiness Certificate Issued (${certCode})`,
+            templateType: 'certificate_issued',
+            payload: {
+              certificateCode: certCode,
+              verifiedBand: bandStr,
+              score: scoreVal
+            }
+          });
+
+          statusBox.textContent = `Certificate ${certCode} issued and emailed to ${currentProfile.email}.`;
+          statusBox.classList.remove('hidden');
+          await refreshCertificates();
+        }
+
+        btn.disabled = false;
+        btn.textContent = 'Generate Certificate ID & Email Me';
+      });
+
+      async function refreshCertificates() {
+        const sb = window.NesaDivAuth.getClient();
+        const { data: certs } = await sb
+          .from('worthiness_certificates')
+          .select('*')
+          .eq('candidate_id', currentProfile.id)
+          .order('issued_at', { ascending: false });
+
+        const container = document.getElementById('certificates-list');
+        if (!certs || certs.length === 0) {
+          container.innerHTML = '<p class="text-slate-500">No certificates generated yet.</p>';
+          return;
+        }
+
+        container.innerHTML = certs.map(c => `
+          <div class="p-3 rounded-lg bg-slate-950 border border-slate-800 flex items-center justify-between">
+            <div>
+              <div class="font-mono font-bold text-sky-400">${c.certificate_code}</div>
+              <div class="text-[11px] text-slate-400">${c.report_type} &bull; ${c.verified_band}</div>
+            </div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800">
+              ${c.status}
+            </span>
+          </div>
+        `).join('');
+      }
+
+      window.addEventListener('DOMContentLoaded', loadDashboard);
+    })();
+  </script>
+</body>
+</html>
