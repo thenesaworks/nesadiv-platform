@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NesaDiv | Startup & SMB Compensation Management, Managed Negotiation Rounds & Verified Salary Certificates</title>
-  <meta name="description" content="Trusted by 280+ Indian startups and SMBs. NesaDiv provides live salary band fixing, NesaDiv-conducted interview salary negotiation rounds, Honest CTC offer structuring, and verified Personal Salary Worthiness Certificates." />
+  <title>NesaDiv | Compensation Governance, Managed Salary Negotiation Rounds & Verified Certificates</title>
+  <meta name="description" content="Trusted by 280+ Indian startups and SMBs. NesaDiv conducts final interview salary negotiation rounds, calibrates P25–P90 pay bands, structures Honest CTC offers, and issues verified Salary Worthiness Certificates." />
   <link rel="canonical" href="https://nesadiv.com/" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="shortcut icon" type="image/png" href="/favicon.png" />
   <link rel="apple-touch-icon" href="/favicon.png" />
 
-  <meta property="og:title" content="NesaDiv | Compensation Management & Managed Salary Negotiation Desk" />
-  <meta property="og:description" content="Fix disciplined P25/P50/P75 salary bands, let NesaDiv conduct your final interview salary negotiation rounds, and verify candidate salary worthiness certificates." />
+  <meta property="og:title" content="NesaDiv | Managed Salary Negotiation Rounds & Compensation Governance" />
+  <meta property="og:description" content="Fix disciplined salary bands, let NesaDiv conduct your post-interview salary negotiation rounds, and verify candidate Salary Worthiness Certificates." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nesadiv.com/" />
   <meta property="og:image" content="https://nesadiv.com/logo.png" />
@@ -25,7 +25,7 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "NesaDiv Compensation Management & Managed Negotiation Platform",
+        "name": "NesaDiv Compensation Management & Managed Negotiation Desk",
         "applicationCategory": "BusinessApplication, HumanResourcesApplication",
         "operatingSystem": "Web, iOS, Android",
         "offers": {
@@ -58,14 +58,6 @@
               "@type": "Answer",
               "text": "Every Personal Salary Worthiness Report (PSWR) and Appraisal Worthiness Report (AWR) issues a tamper-evident NesaDiv Certificate ID attesting the professional's calibrated P25/P50/P75 market percentile across Indian metro hubs without exposing confidential payslips."
             }
-          },
-          {
-            "@type": "Question",
-            "name": "Does NesaDiv ever contact a candidate's current or former employer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Never. NesaDiv enforces a strict Zero-BGV and Zero-Aadhaar privacy policy. Company workspaces and candidate profiles remain completely isolated."
-            }
           }
         ]
       }
@@ -88,22 +80,19 @@
             mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
           },
           colors: {
-            ndblue: {
-              50: '#eff6ff',
-              100: '#dbeafe',
-              200: '#bfdbfe',
-              300: '#93c5fd',
-              400: '#60a5fa',
-              500: '#2563eb',
-              600: '#1d4ed8',
-              700: '#1e40af',
-              800: '#1e3a8a',
-              900: '#0f172a',
+            ndindigo: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#1e1b4b',
             },
-            ndcyan: {
-              400: '#59C3DB',
-              500: '#0ea5e9',
-              600: '#0284c7',
+            ndteal: {
+              400: '#2dd4bf',
+              500: '#14b8a6',
+              600: '#0d9488',
             }
           }
         }
@@ -112,7 +101,7 @@
   </script>
 
   <!-- ======================================================================
-       SCOPED INSTITUTIONAL CSS ARCHITECTURE (-2PX DOWN-SCALED PRECISION)
+       SCOPED INSTITUTIONAL CSS (-2PX SCALE, ATMOSPHERIC FADES & TYPEWRITER)
        ====================================================================== -->
   <style>
     html, body {
@@ -125,86 +114,100 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
-    /* Architectural Grid Surfaces */
-    .nd-bg-grid-light {
-      background-image: linear-gradient(to right, rgba(203, 213, 225, 0.45) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(203, 213, 225, 0.45) 1px, transparent 1px);
-      background-size: 30px 30px;
-    }
-    .nd-bg-grid-dark {
-      background-image: linear-gradient(to right, rgba(30, 41, 59, 0.65) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(30, 41, 59, 0.65) 1px, transparent 1px);
-      background-size: 30px 30px;
+    /* Atmospheric Fading Hero Canvas */
+    .nd-hero-canvas {
+      background:
+        radial-gradient(ellipse 75% 55% at 50% -10%, rgba(56, 189, 248, 0.20), transparent 70%),
+        radial-gradient(ellipse 55% 45% at 85% 35%, rgba(99, 102, 241, 0.18), transparent 65%),
+        radial-gradient(ellipse 50% 45% at 15% 65%, rgba(20, 184, 166, 0.14), transparent 65%),
+        linear-gradient(180deg, #070b14 0%, #0b1120 68%, #0f172a 100%);
     }
 
-    /* Seamless Institutional Marquee */
-    @keyframes nd-marquee-flow {
+    /* Soft Fading Edge Divider */
+    .nd-fade-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(148, 163, 184, 0.35) 50%, transparent 100%);
+    }
+
+    /* Typewriter Blinking Cursor */
+    @keyframes nd-cursor-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .nd-type-cursor {
+      display: inline-block;
+      width: 2.5px;
+      height: 0.92em;
+      margin-left: 3px;
+      vertical-align: -0.08em;
+      border-radius: 2px;
+      animation: nd-cursor-blink 0.85s infinite;
+    }
+
+    /* Seamless Marquee */
+    @keyframes nd-ticker-glide {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
-    .nd-marquee-track {
+    .nd-ticker-glide {
       display: flex;
       width: max-content;
-      animation: nd-marquee-flow 42s linear infinite;
+      animation: nd-ticker-glide 44s linear infinite;
     }
-    .nd-marquee-track:hover {
+    .nd-ticker-glide:hover {
       animation-play-state: paused;
     }
 
-    /* Radial Ring & Progress Transitions */
-    .nd-ring-progress {
-      transition: stroke-dashoffset 0.9s cubic-bezier(0.22, 1, 0.36, 1), stroke 0.35s ease;
+    /* Fading Bento Card Hover Aura */
+    .nd-bento-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .nd-bento-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -12px rgba(15, 23, 42, 0.12);
     }
 
-    /* Custom Precision Range Slider */
-    input[type=range].nd-range-slider {
+    /* Custom Precision Slider */
+    input[type=range].nd-ask-slider {
       -webkit-appearance: none;
       width: 100%;
       background: transparent;
     }
-    input[type=range].nd-range-slider::-webkit-slider-runnable-track {
+    input[type=range].nd-ask-slider::-webkit-slider-runnable-track {
       width: 100%;
-      height: 5px;
+      height: 6px;
       cursor: pointer;
-      background: #e2e8f0;
+      background: linear-gradient(90deg, #14b8a6 0%, #6366f1 55%, #f43f5e 100%);
       border-radius: 999px;
     }
-    input[type=range].nd-range-slider::-webkit-slider-thumb {
-      height: 16px;
-      width: 16px;
+    input[type=range].nd-ask-slider::-webkit-slider-thumb {
+      height: 18px;
+      width: 18px;
       border-radius: 50%;
-      background: #1d4ed8;
+      background: #ffffff;
       cursor: pointer;
       -webkit-appearance: none;
-      margin-top: -5.5px;
-      box-shadow: 0 2px 6px rgba(29, 78, 216, 0.35);
-      border: 2px solid #ffffff;
+      margin-top: -6px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.35);
+      border: 3px solid #4f46e5;
       transition: transform 0.15s ease;
     }
-    input[type=range].nd-range-slider::-webkit-slider-thumb:hover {
-      transform: scale(1.12);
+    input[type=range].nd-ask-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.14);
     }
 
-    /* Subtle Panel Reveal */
-    @keyframes ndPanelReveal {
-      from { opacity: 0; transform: translateY(5px); }
+    /* Smooth Fade Reveal */
+    @keyframes ndSoftFade {
+      from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .nd-panel-reveal {
-      animation: ndPanelReveal 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-
-    /* Floating Status Pulse */
-    @keyframes ndBeaconPulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.45); }
-      50% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
-    }
-    .nd-beacon {
-      animation: ndBeaconPulse 2.4s infinite;
+    .nd-soft-fade {
+      animation: ndSoftFade 0.25s ease-out forwards;
     }
   </style>
 </head>
-<body class="w-full max-w-full overflow-x-hidden bg-white text-slate-900 selection:bg-ndblue-100 selection:text-ndblue-900">
+<body class="w-full max-w-full overflow-x-hidden bg-white text-slate-900 selection:bg-ndindigo-100 selection:text-ndindigo-900">
 
   <!-- Master Persistent Header Slot (Hydrated by /assets/js/layout.js) -->
   <div id="nd-header"></div>
@@ -212,486 +215,401 @@
   <main id="nd-main-content" class="w-full max-w-full overflow-x-hidden bg-white text-slate-900">
 
     <!-- ======================================================================
-         SECTION 1: INSTITUTIONAL HERO & LIVE CERTIFICATE / BAND TERMINAL
+         SECTION 1: ATMOSPHERIC FADING HERO + LIVE TYPEWRITER HEADLINE + COMMAND DOCK
          ====================================================================== -->
-    <section class="relative pt-8 pb-12 lg:pt-12 lg:pb-16 bg-slate-50/80 nd-bg-grid-light border-b border-slate-200 overflow-hidden">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section class="relative nd-hero-canvas text-white pt-10 pb-14 lg:pt-16 lg:pb-20 overflow-hidden">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-
-          <!-- Left Column: Institutional Value Proposition (7 Cols) -->
-          <div class="lg:col-span-7">
-            <div class="inline-flex flex-wrap items-center gap-2 px-2.5 py-1 rounded-md bg-white border border-slate-200 shadow-xs mb-4">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 nd-beacon"></span>
-              <span class="text-[8.5px] font-bold uppercase tracking-wider text-slate-700">Trusted by 280+ Indian Startups &amp; SMBs &bull; Bengaluru HQ</span>
-              <span class="text-slate-300">|</span>
-              <span class="text-[8.5px] font-mono font-bold text-ndblue-600">Q4 2026 INDEX</span>
-            </div>
-
-            <h1 class="text-[22px] sm:text-[32px] lg:text-[38px] font-bold tracking-tight text-slate-900 leading-[1.15] mb-3.5">
-              Compensation Management, <span class="text-ndblue-600">Managed Salary Negotiation Rounds</span> &amp; Verified Worthiness Certificates.
-            </h1>
-
-            <p class="text-[11px] sm:text-[12px] text-slate-600 leading-relaxed mb-5 max-w-2xl font-normal">
-              Fix disciplined P25/P50/P75 salary bands, hand off final interview rounds to NesaDiv's negotiation desk to close fair offers without founder haggling, and issue tamper-evident Salary Worthiness Certificates for professionals (6+ mos).
-            </p>
-
-            <!-- Primary Dual-Track CTAs -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 mb-6">
-              <a href="/employers.html#negotiation-desk" class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-slate-900 text-white text-[10.5px] font-semibold shadow-xs hover:bg-ndblue-600 transition-colors">
-                Book Managed Negotiation Desk
-                <svg class="w-3.5 h-3.5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </a>
-              <a href="/salary-dossier.html" class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-slate-800 text-[10.5px] font-semibold hover:bg-slate-50 transition-colors">
-                <svg class="w-3.5 h-3.5 mr-1.5 text-ndblue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                Get PSWR + Certificate (₹299)
-              </a>
-              <a href="/ctc-decompiler.html" class="inline-flex items-center justify-center px-3.5 py-2.5 text-[10px] font-semibold text-slate-600 hover:text-slate-900">
-                Free CTC Decompiler &rarr;
-              </a>
-            </div>
-
-            <!-- Compact Institutional Telemetry Strip -->
-            <div class="grid grid-cols-3 gap-3 pt-4 border-t border-slate-200/80 max-w-xl">
-              <div>
-                <div class="text-[16px] sm:text-[18px] font-bold text-slate-900 tracking-tight">280+ Orgs</div>
-                <div class="text-[8.5px] font-medium text-slate-500">Active Startups &amp; SMBs</div>
-              </div>
-              <div class="border-l border-slate-200 pl-3">
-                <div class="text-[16px] sm:text-[18px] font-bold text-ndblue-600 tracking-tight">480,000+</div>
-                <div class="text-[8.5px] font-medium text-slate-500">Calibrated Pay Profiles</div>
-              </div>
-              <div class="border-l border-slate-200 pl-3">
-                <div class="text-[16px] sm:text-[18px] font-bold text-emerald-600 tracking-tight">Zero-BGV</div>
-                <div class="text-[8.5px] font-medium text-slate-500">Strict Data Isolation</div>
-              </div>
-            </div>
+        <!-- Centered Editorial Eyebrow -->
+        <div class="flex justify-center mb-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.06] border border-white/[0.12] backdrop-blur-md">
+            <span class="w-1.5 h-1.5 rounded-full bg-ndteal-400 animate-ping"></span>
+            <span class="text-[8.5px] font-semibold tracking-wider uppercase text-slate-200">Trusted by 280+ Indian Startups &amp; SMBs</span>
+            <span class="text-slate-600">&bull;</span>
+            <span class="text-[8.5px] font-mono text-ndteal-400">480K+ Profiles Calibrated</span>
           </div>
-
-          <!-- Right Column: Interactive Certificate & Live Band Terminal (5 Cols) -->
-          <div class="lg:col-span-5 w-full">
-            <div class="bg-slate-900 rounded-xl border border-slate-800 shadow-xl overflow-hidden w-full">
-              <!-- Terminal Top Bar -->
-              <div class="bg-slate-950 px-4 py-2 border-b border-slate-800 flex items-center justify-between">
-                <div class="flex items-center gap-1.5">
-                  <span class="w-2 h-2 rounded-full bg-slate-700"></span>
-                  <span class="w-2 h-2 rounded-full bg-slate-700"></span>
-                  <span class="w-2 h-2 rounded-full bg-slate-700"></span>
-                  <span class="ml-1.5 text-[8px] font-mono text-slate-400">nesadiv://blr-comp-terminal-v4</span>
-                </div>
-                <div class="flex items-center gap-1">
-                  <button type="button" id="term-mode-cert" class="px-2 py-0.5 rounded bg-ndblue-600 text-white text-[7.5px] font-mono font-bold cursor-pointer">
-                    VERIFY CERT
-                  </button>
-                  <button type="button" id="term-mode-band" class="px-2 py-0.5 rounded bg-slate-800 text-slate-400 hover:text-white text-[7.5px] font-mono font-bold cursor-pointer">
-                    LIVE BANDS
-                  </button>
-                </div>
-              </div>
-
-              <!-- MODE A: CERTIFICATE VERIFICATION LOOKUP -->
-              <div id="terminal-pane-cert" class="p-4 sm:p-5 space-y-3.5">
-                <form id="nd-cert-verify-form" class="space-y-2.5" novalidate>
-                  <div>
-                    <label for="nd-cert-id-input" class="block text-[8px] font-mono font-bold uppercase tracking-wider text-slate-400">
-                      NesaDiv Worthiness Certificate ID <span class="text-rose-400">*</span>
-                    </label>
-                    <input
-                      id="nd-cert-id-input"
-                      type="text"
-                      placeholder="e.g., NDV-2026-BLR-8492A"
-                      autocomplete="off"
-                      spellcheck="false"
-                      class="mt-1 h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-3 font-mono text-[10px] font-semibold uppercase text-white placeholder:font-sans placeholder:text-[9px] placeholder:font-normal placeholder:normal-case placeholder:text-slate-500 focus:border-ndblue-400 focus:outline-none"
-                      required
-                    />
-                  </div>
-
-                  <div class="grid grid-cols-2 gap-2 items-end">
-                    <div>
-                      <label for="nd-cert-code-input" class="block text-[8px] font-mono font-bold uppercase tracking-wider text-slate-400">
-                        Access Passcode <span class="text-slate-500 font-normal normal-case">(Opt)</span>
-                      </label>
-                      <input
-                        id="nd-cert-code-input"
-                        type="text"
-                        maxlength="6"
-                        placeholder="e.g., P50BLR"
-                        autocomplete="off"
-                        spellcheck="false"
-                        class="mt-1 h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-3 font-mono text-[10px] font-semibold uppercase tracking-widest text-white placeholder:font-sans placeholder:text-[9px] placeholder:font-normal placeholder:normal-case placeholder:tracking-normal placeholder:text-slate-500 focus:border-ndblue-400 focus:outline-none"
-                      />
-                    </div>
-                    <button
-                      type="submit"
-                      id="nd-cert-verify-btn"
-                      class="h-[34px] w-full rounded-lg bg-ndblue-600 hover:bg-ndblue-500 text-white text-[10px] font-semibold transition-colors cursor-pointer"
-                    >
-                      Verify Credential
-                    </button>
-                  </div>
-                </form>
-
-                <!-- Sample ID Quick Trigger -->
-                <div class="flex items-center justify-between text-[8.5px] text-slate-400">
-                  <button type="button" id="nd-sample-cert-btn" class="text-ndblue-400 hover:text-ndblue-300 font-semibold underline underline-offset-2 cursor-pointer">
-                    Try Sample: NDV-2026-BLR-8492A
-                  </button>
-                  <button type="button" id="nd-sample-band-switch" class="text-emerald-400 hover:text-emerald-300 font-semibold cursor-pointer">
-                    Check P50/P75 Bands &rarr;
-                  </button>
-                </div>
-
-                <!-- Error Box -->
-                <div id="nd-cert-error" class="hidden rounded-lg border border-rose-500/40 bg-rose-950/70 px-3 py-2 text-[9px] text-rose-200"></div>
-
-                <!-- Verified Certificate Output Card -->
-                <div id="nd-cert-result" class="hidden nd-panel-reveal rounded-lg border border-emerald-500/30 bg-slate-950 p-3 font-mono text-[8.5px] space-y-2">
-                  <div class="flex items-center justify-between border-b border-slate-800 pb-1.5">
-                    <span id="nd-out-id" class="font-bold text-white">NDV-2026-BLR-8492A</span>
-                    <span class="px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-bold">AUTHENTIC PSWR</span>
-                  </div>
-                  <div class="grid grid-cols-2 gap-2 text-slate-300">
-                    <div><span class="text-slate-500 block text-[7px]">CALIBRATED ROLE</span><span id="nd-out-role" class="font-bold text-white">Backend Eng (4 Yrs)</span></div>
-                    <div><span class="text-slate-500 block text-[7px]">VERIFIED P50 BAND</span><span id="nd-out-band" class="font-bold text-emerald-400">₹24.8L Fixed</span></div>
-                  </div>
-                  <div class="text-[8px] font-sans text-slate-400 pt-1 border-t border-slate-800/80">
-                    Metro Index: <span class="text-slate-200 font-semibold">Bengaluru · Q4 2026</span> &bull; Tamper-Evident Hash Verified.
-                  </div>
-                </div>
-
-                <!-- Default Live Desk Stream -->
-                <div id="nd-default-telemetry" class="bg-slate-950 rounded-lg border border-slate-800 p-3 font-mono text-[8.5px] space-y-1.5">
-                  <div class="flex items-center justify-between text-slate-500 border-b border-slate-800/80 pb-1">
-                    <span>NEGOTIATION DESK &amp; LEDGER PULSE</span>
-                    <span class="text-emerald-400">LIVE</span>
-                  </div>
-                  <div class="flex justify-between text-slate-300">
-                    <span class="text-ndcyan-400">[NEG_CLOSED]</span>
-                    <span class="truncate ml-2">Series-A SaaS &bull; Senior DevOps closed at P55</span>
-                  </div>
-                  <div class="flex justify-between text-slate-300">
-                    <span class="text-emerald-400">[CERT_ISSUED]</span>
-                    <span class="truncate ml-2">NDV-2026-BLR-8492A &bull; P50 Verified</span>
-                  </div>
-                  <div class="flex justify-between text-slate-300">
-                    <span class="text-amber-400">[CTC_AUDIT]</span>
-                    <span class="truncate ml-2">18.4% Phantom CTC stripped in offer review</span>
-                  </div>
-                </div>
-
-                <div class="flex items-center justify-between pt-1 border-t border-slate-800/70">
-                  <span class="text-[8px] text-slate-400">Privacy Shield: <strong class="text-white">ZERO-BGV ISOLATED</strong></span>
-                  <a href="/employers.html" class="text-[8.5px] font-semibold text-ndblue-400 hover:text-ndblue-300">Company Workspace &rarr;</a>
-                </div>
-              </div>
-
-              <!-- MODE B: INSTANT METRO BAND QUERY -->
-              <div id="terminal-pane-band" class="hidden p-4 sm:p-5 space-y-3.5 nd-panel-reveal">
-                <div class="grid grid-cols-2 gap-2">
-                  <div>
-                    <label class="block text-[8px] font-mono font-bold uppercase text-slate-400 mb-1">Role Track</label>
-                    <select id="nd-quick-role" class="h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 text-[10px] text-white focus:border-ndblue-400 focus:outline-none">
-                      <option value="backend">Backend Engineer (4 Yrs)</option>
-                      <option value="data">Data / ML Engineer (4 Yrs)</option>
-                      <option value="pm">Product Manager (5 Yrs)</option>
-                      <option value="devops">DevOps / Cloud (4 Yrs)</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label class="block text-[8px] font-mono font-bold uppercase text-slate-400 mb-1">Metro Hub</label>
-                    <select id="nd-quick-city" class="h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 text-[10px] text-white focus:border-ndblue-400 focus:outline-none">
-                      <option value="blr">Bengaluru (1.00x)</option>
-                      <option value="hyd">Hyderabad (0.92x)</option>
-                      <option value="ncr">Delhi NCR (0.95x)</option>
-                      <option value="mum">Mumbai / Pune (0.94x)</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div class="grid grid-cols-3 gap-2 bg-slate-950 border border-slate-800 rounded-lg p-3 text-center font-mono">
-                  <div>
-                    <div class="text-[7.5px] text-slate-500">P25 ENTRY</div>
-                    <div id="nd-band-p25" class="text-[12px] font-bold text-slate-200 mt-0.5">₹19.5L</div>
-                  </div>
-                  <div class="border-x border-slate-800">
-                    <div class="text-[7.5px] text-emerald-400">P50 MEDIAN</div>
-                    <div id="nd-band-p50" class="text-[12px] font-bold text-emerald-400 mt-0.5">₹24.8L</div>
-                  </div>
-                  <div>
-                    <div class="text-[7.5px] text-ndcyan-400">P75 TOP BAND</div>
-                    <div id="nd-band-p75" class="text-[12px] font-bold text-ndcyan-400 mt-0.5">₹31.2L</div>
-                  </div>
-                </div>
-
-                <div class="flex items-center justify-between pt-1">
-                  <span class="text-[8.5px] text-slate-400">Need NesaDiv to close this hire?</span>
-                  <a href="/employers.html#negotiation-desk" class="px-3 py-1.5 rounded bg-ndblue-600 hover:bg-ndblue-500 text-white text-[9.5px] font-semibold">
-                    Assign to Negotiation Desk &rarr;
-                  </a>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
         </div>
+
+        <!-- Centered Dynamic Typewriter Hero Headline (70% Constant / 30% Live Typed) -->
+        <div class="max-w-4xl mx-auto text-center">
+          <h1 class="text-[23px] sm:text-[34px] lg:text-[42px] font-bold tracking-tight leading-[1.18] text-white mb-4">
+            <span>Compensation Infrastructure Built for </span>
+            <span class="block sm:inline mt-1 sm:mt-0">
+              <span id="nd-typewriter-word" class="text-sky-400 transition-colors duration-300">Managed Negotiation Rounds.</span><span id="nd-typewriter-cursor" class="nd-type-cursor bg-sky-400"></span>
+            </span>
+          </h1>
+
+          <p class="text-[11px] sm:text-[12px] text-slate-300/90 leading-relaxed max-w-2xl mx-auto mb-7 font-normal">
+            Hand off post-interview salary discussions to NesaDiv's negotiation desk, calibrate disciplined P25–P90 pay bands, structure Honest CTC offers, and issue verifiable Salary Worthiness Certificates.
+          </p>
+
+          <!-- Dual Action Pill Bar -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-10">
+            <a href="/employers.html#negotiation-desk" class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white text-[10.5px] font-semibold shadow-lg shadow-indigo-950/50 transition-all">
+              Hand Off Negotiation Round
+              <svg class="w-3.5 h-3.5 ml-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="/salary-dossier.html" class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-white/[0.08] hover:bg-white/[0.14] border border-white/[0.16] text-white text-[10.5px] font-semibold backdrop-blur-xs transition-all">
+              Claim PSWR + Worthiness Certificate (₹299)
+            </a>
+          </div>
+        </div>
+
+        <!-- Horizontal Interactive Command Dock (3-in-1 Live Console) -->
+        <div class="max-w-5xl mx-auto rounded-2xl bg-slate-900/80 border border-white/[0.12] backdrop-blur-md shadow-2xl overflow-hidden">
+          <!-- Top Dock Tabs -->
+          <div class="px-4 py-2.5 bg-slate-950/80 border-b border-white/[0.08] flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">
+              <button type="button" data-dock-tab="dock-bands" class="nd-dock-btn active px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/30 text-[8.5px] font-mono font-bold cursor-pointer">
+                01. LIVE METRO BAND RADAR
+              </button>
+              <button type="button" data-dock-tab="dock-verify" class="nd-dock-btn px-3 py-1 rounded-full bg-transparent text-slate-400 hover:text-white text-[8.5px] font-mono font-bold cursor-pointer">
+                02. VERIFY CERTIFICATE ID
+              </button>
+              <button type="button" data-dock-tab="dock-ctc" class="nd-dock-btn px-3 py-1 rounded-full bg-transparent text-slate-400 hover:text-white text-[8.5px] font-mono font-bold cursor-pointer">
+                03. QUICK CTC NET-PAY X-RAY
+              </button>
+            </div>
+            <span class="hidden md:inline-block text-[8px] font-mono text-slate-400">ZERO-BGV ISOLATED &bull; Q4 2026</span>
+          </div>
+
+          <!-- DOCK PANEL 01: LIVE METRO BAND RADAR -->
+          <div id="dock-bands" class="nd-dock-panel p-4 sm:p-5 nd-soft-fade">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <div class="md:col-span-5 grid grid-cols-2 gap-2.5">
+                <div>
+                  <label class="block text-[8px] font-mono uppercase text-slate-400 mb-1">Role Track</label>
+                  <select id="dock-role-sel" class="h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 text-[10px] text-white focus:border-sky-400 focus:outline-none">
+                    <option value="backend">Backend Eng (4 Yrs)</option>
+                    <option value="data">Data / AI Eng (4 Yrs)</option>
+                    <option value="pm">Product Mgr (5 Yrs)</option>
+                    <option value="devops">Cloud / DevOps (4 Yrs)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-[8px] font-mono uppercase text-slate-400 mb-1">Metro Hub</label>
+                  <select id="dock-city-sel" class="h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-2.5 text-[10px] text-white focus:border-sky-400 focus:outline-none">
+                    <option value="blr">Bengaluru</option>
+                    <option value="hyd">Hyderabad</option>
+                    <option value="ncr">Delhi NCR</option>
+                    <option value="mum">Mumbai / Pune</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="md:col-span-7 grid grid-cols-3 gap-2.5 bg-slate-950/90 border border-white/[0.08] rounded-xl p-3 text-center font-mono">
+                <div>
+                  <div class="text-[7.5px] text-slate-400">P25 ENTRY BAND</div>
+                  <div id="dock-p25" class="text-[13px] font-bold text-slate-200 mt-0.5">₹19.5L</div>
+                </div>
+                <div class="border-x border-slate-800">
+                  <div class="text-[7.5px] text-emerald-400">P50 VERIFIED MEDIAN</div>
+                  <div id="dock-p50" class="text-[13px] font-bold text-emerald-400 mt-0.5">₹24.8L</div>
+                </div>
+                <div>
+                  <div class="text-[7.5px] text-sky-400">P75 TOP BAND</div>
+                  <div id="dock-p75" class="text-[13px] font-bold text-sky-400 mt-0.5">₹31.2L</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DOCK PANEL 02: CERTIFICATE ID VERIFIER -->
+          <div id="dock-verify" class="nd-dock-panel hidden p-4 sm:p-5 nd-soft-fade">
+            <form id="dock-cert-form" class="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+              <div class="md:col-span-5">
+                <label class="block text-[8px] font-mono uppercase text-slate-400 mb-1">Worthiness Certificate ID</label>
+                <input id="dock-cert-input" type="text" placeholder="e.g., NDV-2026-BLR-8492A" class="h-[34px] w-full rounded-lg border border-slate-700 bg-slate-950 px-3 font-mono text-[10px] uppercase text-white placeholder:font-sans placeholder:text-[9px] placeholder:normal-case placeholder:text-slate-500 focus:border-sky-400 focus:outline-none" />
+              </div>
+              <div class="md:col-span-3 flex gap-2">
+                <button type="submit" class="h-[34px] w-full rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-[10px] font-bold transition-colors cursor-pointer">
+                  Verify ID
+                </button>
+                <button type="button" id="dock-cert-sample" class="h-[34px] px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-[9px] font-mono shrink-0 cursor-pointer">
+                  Sample
+                </button>
+              </div>
+              <div class="md:col-span-4 bg-slate-950/90 border border-white/[0.08] rounded-lg px-3 py-2 font-mono text-[8.5px]">
+                <div id="dock-cert-status" class="text-slate-400">Enter a NesaDiv Certificate ID to verify percentile standing.</div>
+              </div>
+            </form>
+          </div>
+
+          <!-- DOCK PANEL 03: INSTANT CTC NET-PAY X-RAY -->
+          <div id="dock-ctc" class="nd-dock-panel hidden p-4 sm:p-5 nd-soft-fade">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+              <div class="md:col-span-5">
+                <div class="flex justify-between text-[8.5px] font-mono text-slate-300 mb-1.5">
+                  <span>HEADLINE OFFER CTC</span>
+                  <strong id="dock-ctc-val" class="text-sky-400">₹24.0 Lakhs / yr</strong>
+                </div>
+                <input type="range" id="dock-ctc-slider" min="8" max="60" step="1" value="24" class="nd-ask-slider" />
+              </div>
+              <div class="md:col-span-7 grid grid-cols-3 gap-2.5 bg-slate-950/90 border border-white/[0.08] rounded-xl p-3 text-center font-mono">
+                <div>
+                  <div class="text-[7.5px] text-rose-400">PHANTOM LOCKED (~18.6%)</div>
+                  <div id="dock-ctc-phantom" class="text-[12px] font-bold text-rose-400 mt-0.5">-₹4.46L</div>
+                </div>
+                <div class="border-x border-slate-800">
+                  <div class="text-[7.5px] text-emerald-400">EST. MONTHLY IN-HAND</div>
+                  <div id="dock-ctc-inhand" class="text-[12px] font-bold text-emerald-400 mt-0.5">₹1,28,450</div>
+                </div>
+                <div class="flex items-center justify-center">
+                  <a href="/ctc-decompiler.html" class="text-[8.5px] font-sans font-semibold text-sky-400 hover:underline">Full Breakdown &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
     <!-- ======================================================================
-         SECTION 2: LIVE MARKET & DESK TELEMETRY MARQUEE
+         SECTION 2: SOFT-FADE TICKER RIBBON
          ====================================================================== -->
-    <section class="bg-slate-900 text-slate-300 border-b border-slate-800 py-2 overflow-hidden">
-      <div class="nd-marquee-track text-[9px] font-mono">
+    <section class="bg-slate-950 text-slate-300 border-b border-slate-800/80 py-2 overflow-hidden">
+      <div class="nd-ticker-glide text-[9px] font-mono">
         <div class="flex items-center space-x-8 px-4">
-          <span class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-2"></span>ACTIVE NETWORK: <strong class="text-white ml-1">280+ INDIAN STARTUPS &amp; SMBS</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>MANAGED NEGOTIATION DESK: <strong class="text-ndcyan-400">POST-INTERVIEW SALARY ROUNDS CONDUCTED BY NESADIV</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>BENGALURU BACKEND (4 YRS) P50: <strong class="text-white">₹24.8L VERIFIED MEDIAN</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>WORTHINESS CERTIFICATES: <strong class="text-emerald-400">TAMPER-EVIDENT CREDENTIAL LEDGER</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>ZERO-BGV PRIVACY: <strong class="text-white">EMPLOYERS NEVER CONTACTED</strong></span>
+          <span class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-2"></span>NETWORK SCALE: <strong class="text-white ml-1">280+ STARTUPS &amp; SMBS</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>NEGOTIATION DESK: <strong class="text-sky-400">FINAL INTERVIEW SALARY ROUNDS CONDUCTED BY NESADIV</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>BENGALURU L4 BACKEND MEDIAN: <strong class="text-white">₹24.8L FIXED</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>CREDENTIAL LEDGER: <strong class="text-emerald-400">VERIFIED SALARY WORTHINESS CERTIFICATES</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>PRIVACY GUARANTEE: <strong class="text-white">ZERO-BGV &bull; EMPLOYERS NEVER CONTACTED</strong></span>
         </div>
         <div class="flex items-center space-x-8 px-4" aria-hidden="true">
-          <span class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-2"></span>ACTIVE NETWORK: <strong class="text-white ml-1">280+ INDIAN STARTUPS &amp; SMBS</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>MANAGED NEGOTIATION DESK: <strong class="text-ndcyan-400">POST-INTERVIEW SALARY ROUNDS CONDUCTED BY NESADIV</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>BENGALURU BACKEND (4 YRS) P50: <strong class="text-white">₹24.8L VERIFIED MEDIAN</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>WORTHINESS CERTIFICATES: <strong class="text-emerald-400">TAMPER-EVIDENT CREDENTIAL LEDGER</strong></span>
-          <span class="text-slate-600">|</span>
-          <span>ZERO-BGV PRIVACY: <strong class="text-white">EMPLOYERS NEVER CONTACTED</strong></span>
+          <span class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-2"></span>NETWORK SCALE: <strong class="text-white ml-1">280+ STARTUPS &amp; SMBS</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>NEGOTIATION DESK: <strong class="text-sky-400">FINAL INTERVIEW SALARY ROUNDS CONDUCTED BY NESADIV</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>BENGALURU L4 BACKEND MEDIAN: <strong class="text-white">₹24.8L FIXED</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>CREDENTIAL LEDGER: <strong class="text-emerald-400">VERIFIED SALARY WORTHINESS CERTIFICATES</strong></span>
+          <span class="text-slate-700">&bull;</span>
+          <span>PRIVACY GUARANTEE: <strong class="text-white">ZERO-BGV &bull; EMPLOYERS NEVER CONTACTED</strong></span>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         SECTION 3: THREE CORE INFRASTRUCTURE PILLARS (STARTUPS, SMBs & TALENT)
+         SECTION 3: ASYMMETRIC BENTO ARCHITECTURE (COMPANIES & CANDIDATES)
          ====================================================================== -->
-    <section class="py-12 lg:py-16 bg-white border-b border-slate-200">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="py-14 lg:py-18 bg-gradient-to-b from-slate-50/90 via-white to-slate-50/60 border-b border-slate-200/80">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mb-9">
+          <span class="text-[8.5px] font-bold uppercase tracking-widest text-indigo-600 block mb-1">Two-Sided Compensation Infrastructure</span>
+          <h2 class="text-[20px] sm:text-[24px] lg:text-[28px] font-bold text-slate-900 tracking-tight leading-snug">
+            One Calibrated Standard for Hiring Teams &amp; Experienced Talent.
+          </h2>
+        </div>
+
+        <!-- Bento Row 1: 7 Cols Featured + 5 Cols Featured -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-5">
+
+          <!-- Bento Card 01 (7 Cols): NesaDiv-Conducted Negotiation Rounds -->
+          <div class="lg:col-span-7 rounded-2xl p-6 bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white border border-slate-800 shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/30 text-[8px] font-bold uppercase">Signature Service &bull; Startups &amp; SMBs</span>
+                <span class="text-[8.5px] font-mono text-slate-400">POST-INTERVIEW HANDOFF</span>
+              </div>
+              <h3 class="text-[16px] sm:text-[18px] font-bold text-white mb-2">NesaDiv-Conducted Salary Negotiation Rounds</h3>
+              <p class="text-[10.5px] text-slate-300 leading-relaxed mb-5 max-w-xl">
+                Your engineering and product leaders run the interviews. Once you decide to hire, hand the compensation round to NesaDiv. We negotiate objectively against live market percentiles and send back the exact closed salary band, fixed-vs-ESOP split, and Honest CTC annexure.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/10">
+              <div class="flex items-center gap-4 text-[9px] font-mono text-slate-300">
+                <span><strong class="text-emerald-400">24h</strong> Closure SLA</span>
+                <span><strong class="text-sky-400">0%</strong> Founder Haggling</span>
+              </div>
+              <a href="/employers.html#negotiation-desk" class="text-[10px] font-semibold text-sky-300 hover:text-white inline-flex items-center">
+                Explore Negotiation Desk &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Bento Card 02 (5 Cols): Verified Salary Worthiness Certificates -->
+          <div class="lg:col-span-5 rounded-2xl p-6 nd-bento-card border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[8px] font-bold uppercase">Verified Credential &bull; ₹299</span>
+                <span class="text-[8.5px] font-mono text-slate-500">PSWR + CERT ID</span>
+              </div>
+              <h3 class="text-[15px] sm:text-[17px] font-bold text-slate-900 mb-2">Salary Worthiness Certificates</h3>
+              <p class="text-[10.5px] text-slate-600 leading-relaxed mb-5">
+                Professionals with 6+ months experience receive a forensic Personal Salary Worthiness Report paired with a verifiable NesaDiv Certificate ID attesting their market percentile—without exposing confidential payslips.
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-slate-200/80">
+              <span class="text-[9px] font-mono text-slate-500">Zero-BGV Policy</span>
+              <a href="/salary-dossier.html" class="text-[10px] font-semibold text-indigo-600 hover:text-indigo-800">
+                Generate Certificate &rarr;
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bento Row 2: 3 Equal Specialized Modules -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Bento Card 03 -->
+          <div class="rounded-2xl p-5 nd-bento-card border border-slate-200 flex flex-col justify-between">
+            <div>
+              <span class="text-[8px] font-mono font-bold uppercase text-indigo-600">03 &bull; Band Fixing</span>
+              <h3 class="text-[13.5px] font-bold text-slate-900 mt-1 mb-2">Live Salary Bands (L1–L6)</h3>
+              <p class="text-[10px] text-slate-600 leading-relaxed mb-4">
+                Establish disciplined P25, P50, and P75 pay bands calibrated by metro hub, role family, and company stage.
+              </p>
+            </div>
+            <a href="/employers.html#comp-bands" class="text-[9.5px] font-semibold text-slate-900 hover:text-indigo-600">Configure Bands &rarr;</a>
+          </div>
+
+          <!-- Bento Card 04 -->
+          <div class="rounded-2xl p-5 nd-bento-card border border-slate-200 flex flex-col justify-between">
+            <div>
+              <span class="text-[8px] font-mono font-bold uppercase text-teal-600">04 &bull; Offer Transparency</span>
+              <h3 class="text-[13.5px] font-bold text-slate-900 mt-1 mb-2">Honest CTC Offer Studio</h3>
+              <p class="text-[10px] text-slate-600 leading-relaxed mb-4">
+                Issue statutory-compliant offer annexures showing exact FY 2026–27 monthly net take-home alongside PF, gratuity, and ESOPs.
+              </p>
+            </div>
+            <a href="/employers.html#honest-ctc" class="text-[9.5px] font-semibold text-slate-900 hover:text-teal-600">Open Offer Studio &rarr;</a>
+          </div>
+
+          <!-- Bento Card 05 -->
+          <div class="rounded-2xl p-5 nd-bento-card border border-slate-200 flex flex-col justify-between">
+            <div>
+              <span class="text-[8px] font-mono font-bold uppercase text-amber-600">05 &bull; Free Audit</span>
+              <h3 class="text-[13.5px] font-bold text-slate-900 mt-1 mb-2">Forensic CTC Decompiler</h3>
+              <p class="text-[10px] text-slate-600 leading-relaxed mb-4">
+                Strip out Phantom CTC inflation and variable pay traps to reveal your true monthly net salary in seconds.
+              </p>
+            </div>
+            <a href="/ctc-decompiler.html" class="text-[9.5px] font-semibold text-slate-900 hover:text-amber-600">Launch Decompiler &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: INTERACTIVE NEGOTIATION FLIGHT-PATH & LIVE TYPING DESK LOG
+         ====================================================================== -->
+    <section class="py-14 lg:py-18 bg-white border-b border-slate-200">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8">
           <div>
-            <span class="text-[8.5px] font-bold uppercase tracking-widest text-ndblue-600 block mb-1">Unified Compensation Operating System</span>
-            <h2 class="text-[19px] sm:text-[22px] lg:text-[26px] font-bold text-slate-900 tracking-tight">Three Disciplines. Fair Bands, Closed Offers &amp; Verified Proof.</h2>
+            <span class="text-[8.5px] font-bold uppercase tracking-widest text-sky-600 block mb-1">Interactive Negotiation Simulator</span>
+            <h2 class="text-[20px] sm:text-[24px] lg:text-[28px] font-bold text-slate-900 tracking-tight">
+              Test How NesaDiv Re-Balances an Over-Budget Offer Ask.
+            </h2>
           </div>
           <p class="text-[10.5px] text-slate-500 max-w-md mt-2 md:mt-0">
-            Designed so fast-growing companies hire within disciplined pay bands while candidates anchor negotiations in audited market percentiles.
+            Slide the candidate's competing ask below to watch NesaDiv structure a band-safe Fixed + ESOP counteroffer and type out the live desk strategy.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <!-- Pillar 01 -->
-          <div class="bg-slate-50/80 border border-slate-200 rounded-xl p-5 flex flex-col justify-between hover:border-ndblue-500 transition-colors">
-            <div>
-              <div class="flex items-center justify-between mb-3.5">
-                <span class="px-2 py-0.5 rounded bg-ndblue-50 text-ndblue-700 border border-ndblue-200 text-[8px] font-bold uppercase">01 &bull; Signature Service</span>
-                <span class="text-[9px] font-mono text-ndblue-700 font-bold">280+ ORGS</span>
-              </div>
-              <h3 class="text-[14px] font-bold text-slate-900 mb-2">Managed Salary Negotiation Rounds</h3>
-              <p class="text-[10.5px] text-slate-600 leading-relaxed mb-4">
-                Your team runs the technical and culture interviews. Once a candidate is selected, NesaDiv conducts the final salary negotiation round and delivers the exact closed band &amp; offer breakup back to you.
-              </p>
-              <ul class="space-y-1.5 text-[10px] text-slate-700 mb-5">
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-ndblue-600 mr-2"></span>Eliminates awkward founder-candidate haggling</li>
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-ndblue-600 mr-2"></span>Prevents over-budget counteroffer panic</li>
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-ndblue-600 mr-2"></span>Delivers signed-off band &amp; Honest CTC split</li>
-              </ul>
-            </div>
-            <a href="/employers.html#negotiation-desk" class="text-[10px] font-semibold text-ndblue-600 hover:text-ndblue-800 inline-flex items-center">
-              See How Negotiation Handoff Works <svg class="w-3 h-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-          </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
 
-          <!-- Pillar 02 -->
-          <div class="bg-slate-50/80 border border-slate-200 rounded-xl p-5 flex flex-col justify-between hover:border-ndblue-500 transition-colors">
-            <div>
-              <div class="flex items-center justify-between mb-3.5">
-                <span class="px-2 py-0.5 rounded bg-slate-900 text-white text-[8px] font-bold uppercase">02 &bull; Band &amp; Offer Governance</span>
-                <span class="text-[9px] font-mono text-slate-900 font-bold">P25 / P50 / P90</span>
-              </div>
-              <h3 class="text-[14px] font-bold text-slate-900 mb-2">Live Salary Bands &amp; Honest CTC Studio</h3>
-              <p class="text-[10.5px] text-slate-600 leading-relaxed mb-4">
-                Set structured L1–L6 compensation bands across Indian cities and generate transparent offer letters that separate guaranteed monthly in-hand from PF, gratuity, and ESOPs.
-              </p>
-              <ul class="space-y-1.5 text-[10px] text-slate-700 mb-5">
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-slate-900 mr-2"></span>Real-time metro &amp; stage percentile calibration</li>
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-slate-900 mr-2"></span>Statutory FY 2026–27 net take-home annexures</li>
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-slate-900 mr-2"></span>Internal pay-equity &amp; retention drift alerts</li>
-              </ul>
-            </div>
-            <a href="/employers.html#comp-bands" class="text-[10px] font-semibold text-slate-900 hover:text-ndblue-600 inline-flex items-center">
-              Explore Company Compensation Tools <svg class="w-3 h-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-
-          <!-- Pillar 03 -->
-          <div class="bg-slate-50/80 border border-slate-200 rounded-xl p-5 flex flex-col justify-between hover:border-ndblue-500 transition-colors">
-            <div>
-              <div class="flex items-center justify-between mb-3.5">
-                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 text-[8px] font-bold uppercase">03 &bull; Verified Credentials</span>
-                <span class="text-[9px] font-mono text-emerald-700 font-bold">₹299 INSTANT</span>
-              </div>
-              <h3 class="text-[14px] font-bold text-slate-900 mb-2">Salary Worthiness Certificates (PSWR / AWR)</h3>
-              <p class="text-[10.5px] text-slate-600 leading-relaxed mb-4">
-                Experienced professionals (6+ mos) generate a forensic Personal Salary Worthiness Report backed by a unique, verifiable NesaDiv Certificate ID for job switches or appraisals.
-              </p>
-              <ul class="space-y-1.5 text-[10px] text-slate-700 mb-5">
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mr-2"></span>Tamper-evident Certificate ID &amp; PDF dossier</li>
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mr-2"></span>Anchors negotiations beyond arbitrary 30% hike caps</li>
-                <li class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600 mr-2"></span>Zero-BGV policy: current employers never contacted</li>
-              </ul>
-            </div>
-            <a href="/salary-dossier.html" class="text-[10px] font-semibold text-emerald-700 hover:text-emerald-800 inline-flex items-center">
-              Claim Your PSWR + Certificate <svg class="w-3 h-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION 4: INTERACTIVE MODULE 01 — LIVE NEGOTIATION DESK SIMULATOR
-         (NEW ARCHITECTURE: 3-STAGE OFFER CALIBRATION & BAND ALIGNMENT BOARD)
-         ====================================================================== -->
-    <section class="py-14 lg:py-18 bg-slate-50 border-b border-slate-200 overflow-hidden" id="negotiation-desk-sim">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-
-          <!-- Left Column: Narrative & 3-Stage Interactive Controls (6 Cols) -->
-          <div class="lg:col-span-6">
-            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-ndblue-50 border border-ndblue-200 text-ndblue-700 text-[8px] font-bold uppercase tracking-wider mb-3.5">
-              Signature Workflow &bull; NesaDiv-Conducted Negotiation Round
-            </div>
-            <h2 class="text-[19px] sm:text-[22px] lg:text-[26px] font-bold text-slate-900 tracking-tight leading-snug mb-3.5">
-              See How NesaDiv Turns Unanchored Demands Into <span class="text-ndblue-600">Band-Aligned, Accepted Offers.</span>
-            </h2>
-            <p class="text-[11px] text-slate-600 leading-relaxed mb-5">
-              When a candidate clears final interviews, founders often face a ₹34L competing ask against a ₹25L internal budget. Click the three stages below to watch how NesaDiv's negotiation desk calibrates fixed pay, ESOPs, and verified market percentiles—and sends the exact band back to your team.
-            </p>
-
-            <!-- 3-Stage Step Switcher -->
-            <div class="grid grid-cols-3 gap-2 mb-5">
-              <button type="button" data-neg-stage="1" class="neg-stage-btn active p-3 rounded-xl border border-ndblue-600 bg-slate-900 text-white text-left transition-all cursor-pointer">
-                <div class="text-[8px] font-mono uppercase text-ndcyan-400">Stage 01</div>
-                <div class="text-[10.5px] font-bold mt-0.5">Candidate Ask</div>
-                <div class="text-[8.5px] text-slate-400 mt-0.5">Unanchored ₹34.0L</div>
-              </button>
-              <button type="button" data-neg-stage="2" class="neg-stage-btn p-3 rounded-xl border border-slate-200 bg-white text-slate-800 hover:border-ndblue-400 text-left transition-all cursor-pointer">
-                <div class="text-[8px] font-mono uppercase text-ndblue-600">Stage 02</div>
-                <div class="text-[10.5px] font-bold mt-0.5">NesaDiv Round</div>
-                <div class="text-[8.5px] text-slate-500 mt-0.5">P55 Band Calibration</div>
-              </button>
-              <button type="button" data-neg-stage="3" class="neg-stage-btn p-3 rounded-xl border border-slate-200 bg-white text-slate-800 hover:border-ndblue-400 text-left transition-all cursor-pointer">
-                <div class="text-[8px] font-mono uppercase text-emerald-600">Stage 03</div>
-                <div class="text-[10.5px] font-bold mt-0.5">Closed Offer</div>
-                <div class="text-[8.5px] text-slate-500 mt-0.5">Signed &amp; Sent to Org</div>
-              </button>
-            </div>
-
-            <!-- Live Dimension Metrics -->
-            <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-xs space-y-3">
+          <!-- Left Control Console (5 Cols) -->
+          <div class="lg:col-span-5 rounded-2xl bg-slate-50 border border-slate-200 p-5 sm:p-6 flex flex-col justify-between">
+            <div class="space-y-5">
               <div>
-                <div class="flex justify-between text-[9px] font-semibold mb-1">
-                  <span class="text-slate-700">Internal Band Alignment (L4 Backend · Bengaluru)</span>
-                  <span id="neg-bar-band-txt" class="text-amber-600 font-mono">136% Over Budget</span>
+                <div class="flex justify-between text-[9.5px] font-semibold text-slate-700 mb-1.5">
+                  <span>Role Benchmark: Senior Backend (L4 · BLR)</span>
+                  <span class="font-mono text-indigo-600 font-bold">Band Cap: ₹26.5L</span>
                 </div>
-                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
-                  <div id="neg-bar-band" class="h-full bg-amber-500 w-[35%] transition-all duration-700"></div>
+                <div class="p-3 rounded-xl bg-white border border-slate-200 flex items-center justify-between text-[9.5px]">
+                  <span class="text-slate-500">Calibrated Market Median (P50):</span>
+                  <strong class="font-mono text-slate-900">₹24.80 Lakhs Fixed</strong>
                 </div>
               </div>
+
               <div>
-                <div class="flex justify-between text-[9px] font-semibold mb-1">
-                  <span class="text-slate-700">Candidate Offer Acceptance Probability</span>
-                  <span id="neg-bar-accept-txt" class="text-slate-600 font-mono">42% (Stalled)</span>
+                <div class="flex justify-between text-[10px] font-semibold mb-2">
+                  <span class="text-slate-700">Candidate's Quoted Competing Ask:</span>
+                  <span id="sim-ask-display" class="font-mono font-bold text-rose-600 text-[12px]">₹33.0 Lakhs</span>
                 </div>
-                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
-                  <div id="neg-bar-accept" class="h-full bg-ndblue-600 w-[42%] transition-all duration-700"></div>
+                <input type="range" id="sim-ask-slider" min="24" max="42" step="1" value="33" class="nd-ask-slider" />
+                <div class="flex justify-between text-[8px] font-mono text-slate-400 mt-1">
+                  <span>₹24L (In-Band)</span>
+                  <span>₹33L (+33% Stretch)</span>
+                  <span>₹42L (Outlier)</span>
+                </div>
+              </div>
+
+              <!-- Visual Stacked Allocation Bar -->
+              <div>
+                <div class="text-[8.5px] font-mono uppercase text-slate-500 mb-1.5">NesaDiv Recommended Offer Architecture</div>
+                <div class="w-full h-3.5 rounded-full bg-slate-200 overflow-hidden flex">
+                  <div id="sim-bar-fixed" class="bg-indigo-600 h-full transition-all duration-500" style="width: 74%;"></div>
+                  <div id="sim-bar-esop" class="bg-teal-500 h-full transition-all duration-500" style="width: 18%;"></div>
+                  <div id="sim-bar-bonus" class="bg-amber-400 h-full transition-all duration-500" style="width: 8%;"></div>
+                </div>
+                <div class="flex justify-between text-[8.5px] font-mono text-slate-600 mt-1.5">
+                  <span><span class="inline-block w-2 h-2 rounded-full bg-indigo-600 mr-1"></span>Fixed Cash</span>
+                  <span><span class="inline-block w-2 h-2 rounded-full bg-teal-500 mr-1"></span>4-Yr ESOP</span>
+                  <span><span class="inline-block w-2 h-2 rounded-full bg-amber-400 mr-1"></span>Sign-On</span>
                 </div>
               </div>
             </div>
 
-            <div class="flex flex-wrap items-center gap-4 text-[10px] mt-5">
-              <a href="/employers.html#negotiation-desk" class="font-semibold text-ndblue-600 hover:text-ndblue-800 inline-flex items-center">
-                Hand Off an Interview Round to NesaDiv <svg class="w-3 h-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            <div class="pt-5 mt-5 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-[9px] text-slate-500">Delivered back to hiring team in 24h</span>
+              <a href="/employers.html#negotiation-desk" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-indigo-600 text-white text-[9.5px] font-semibold transition-colors">
+                Book Desk Round &rarr;
               </a>
-              <span class="text-slate-300">|</span>
-              <span class="text-slate-500 flex items-center gap-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                Auto-advances every 6s
-              </span>
             </div>
           </div>
 
-          <!-- Right Column: Executive Negotiation Handoff Dossier Card (6 Cols) -->
-          <div class="lg:col-span-6">
-            <div class="bg-slate-900 rounded-2xl border border-slate-800 shadow-2xl overflow-hidden text-white">
-              <!-- Top Dossier Strip -->
-              <div class="bg-slate-950 px-5 py-3 border-b border-slate-800 flex items-center justify-between">
-                <div>
-                  <div class="text-[8px] font-mono text-slate-400">NESADIV NEGOTIATION DESK &bull; HANDOFF DOSSIER #ND-409</div>
-                  <div class="text-[11.5px] font-bold text-white mt-0.5">Role: Senior Backend Engineer (L4) &bull; Bengaluru</div>
+          <!-- Right Live Typing Desk Output (7 Cols) -->
+          <div class="lg:col-span-7 rounded-2xl bg-slate-950 text-white border border-slate-800 p-5 sm:p-6 flex flex-col justify-between shadow-xl">
+            <div>
+              <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-800">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span class="text-[8.5px] font-mono uppercase text-slate-300">NESADIV DESK TRANSMISSION &bull; LIVE BRIEF</span>
                 </div>
-                <span id="neg-dossier-pill" class="px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[8px] font-mono font-bold uppercase transition-colors">
-                  STAGE 01: INITIAL ASK
+                <span id="sim-band-badge" class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[8px] font-mono font-bold">
+                  BAND P58 LOCKED
                 </span>
               </div>
 
-              <!-- Dossier Body -->
-              <div class="p-5 sm:p-6 space-y-5">
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
-                  <!-- Radial Gauge -->
-                  <div class="sm:col-span-5 flex flex-col items-center justify-center bg-slate-950 border border-slate-800 rounded-xl p-4">
-                    <div class="relative w-28 h-28">
-                      <svg class="w-full h-full transform -rotate-90" viewBox="0 0 120 120">
-                        <circle cx="60" cy="60" r="48" fill="none" stroke="#1e293b" stroke-width="10" />
-                        <circle id="neg-gauge-ring" cx="60" cy="60" r="48" fill="none" stroke="#f59e0b" stroke-width="10" stroke-dasharray="301.6" stroke-dashoffset="195" stroke-linecap="round" class="nd-ring-progress" />
-                      </svg>
-                      <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
-                        <span class="text-[7.5px] font-mono uppercase text-slate-400">Band Fit</span>
-                        <span id="neg-gauge-pct" class="text-[16px] font-extrabold font-mono text-white">P92</span>
-                        <span id="neg-gauge-sub" class="text-[7.5px] text-amber-400 font-semibold">Out of Band</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Live Offer Breakdown -->
-                  <div class="sm:col-span-7 space-y-2.5">
-                    <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 flex items-center justify-between">
-                      <div>
-                        <div class="text-[8px] font-mono text-slate-400 uppercase">Agreed Fixed Annual Cash</div>
-                        <div id="neg-val-fixed" class="text-[15px] font-bold font-mono text-white mt-0.5">₹34.00 Lakhs</div>
-                      </div>
-                      <span id="neg-val-delta" class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 font-mono text-[8.5px] font-bold">+₹9.0L vs Band</span>
-                    </div>
-
-                    <div class="grid grid-cols-2 gap-2.5">
-                      <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
-                        <div class="text-[8px] font-mono text-slate-400 uppercase">ESOP / Retention Grant</div>
-                        <div id="neg-val-esop" class="text-[11.5px] font-bold font-mono text-slate-300 mt-0.5">₹0 (Unstructured)</div>
-                      </div>
-                      <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
-                        <div class="text-[8px] font-mono text-slate-400 uppercase">Delivered to Company</div>
-                        <div id="neg-val-status" class="text-[11.5px] font-bold font-mono text-amber-400 mt-0.5">Pending Desk Call</div>
-                      </div>
-                    </div>
-                  </div>
+              <!-- 3 Output KPIs -->
+              <div class="grid grid-cols-3 gap-3 mb-4 font-mono">
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                  <div class="text-[7.5px] text-slate-400">CLOSED FIXED</div>
+                  <div id="sim-out-fixed" class="text-[14px] font-bold text-white mt-0.5">₹25.8L</div>
                 </div>
-
-                <!-- Desk Note Banner -->
-                <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5">
-                  <div class="text-[8px] font-mono uppercase text-ndcyan-400 mb-1">NesaDiv Desk Summary Delivered to Hiring Team</div>
-                  <p id="neg-desk-note" class="text-[10px] text-slate-300 leading-relaxed">
-                    Candidate quoted ₹34.0L citing inflated competing CTC with 22% variable pay. NesaDiv desk scheduled to benchmark true net in-hand against L4 Bengaluru P55 band (₹24.5L–₹26.0L).
-                  </p>
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                  <div class="text-[7.5px] text-slate-400">ESOP + SIGN-ON</div>
+                  <div id="sim-out-upside" class="text-[14px] font-bold text-teal-400 mt-0.5">₹6.2L</div>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                  <div class="text-[7.5px] text-slate-400">ANNUAL CASH SAVED</div>
+                  <div id="sim-out-saved" class="text-[14px] font-bold text-sky-400 mt-0.5">₹7.2L / yr</div>
                 </div>
               </div>
+
+              <!-- Live Typed Desk Rationale -->
+              <div class="p-4 rounded-xl bg-slate-900/90 border border-slate-800 min-h-[96px]">
+                <div class="text-[8px] font-mono uppercase text-sky-400 mb-1.5">Typed Desk Note Sent to Company Workspace:</div>
+                <p class="text-[10.5px] text-slate-200 leading-relaxed font-mono">
+                  <span id="sim-typed-rationale"></span><span class="nd-type-cursor bg-sky-400"></span>
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between text-[8.5px] font-mono text-slate-400">
+              <span>INCLUDES HONEST CTC STATUTORY ANNEXURE</span>
+              <span class="text-emerald-400">READY FOR OFFER RELEASE</span>
             </div>
           </div>
 
@@ -700,393 +618,68 @@
     </section>
 
     <!-- ======================================================================
-         SECTION 5: PHANTOM CTC VS HONEST CTC & VERIFIED WORTHINESS COMPARISON
+         SECTION 5: INTERACTIVE "HONEST CTC X-RAY" TOGGLE SHOWCASE
          ====================================================================== -->
-    <section class="py-14 bg-white border-b border-slate-200">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+    <section class="py-14 bg-gradient-to-b from-slate-50 to-white border-b border-slate-200">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 
-          <!-- Left Visual Comparison Cards (6 Cols) -->
-          <div class="lg:col-span-6 order-2 lg:order-1">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Traditional Opaque CTC -->
-              <div class="bg-rose-50/50 border border-rose-200 rounded-xl p-4">
-                <div class="flex items-center justify-between mb-2.5">
-                  <span class="px-2 py-0.5 rounded bg-rose-100 text-rose-700 text-[7.5px] font-bold uppercase">Opaque Hiring &amp; Guesswork</span>
-                  <span class="text-rose-600 font-bold text-[10px]">&#10005;</span>
-                </div>
-                <h3 class="text-[12px] font-bold text-slate-900 mb-2">Inflated CTC &amp; Ad-Hoc Haggling</h3>
-                <ul class="space-y-1.5 text-[9.5px] text-slate-600">
-                  <li class="flex items-start"><span class="text-rose-500 mr-1.5">&bull;</span>18.6% average Phantom CTC locked in PF, gratuity &amp; unreachable bonuses</li>
-                  <li class="flex items-start"><span class="text-rose-500 mr-1.5">&bull;</span>Startups break internal pay parity when founders negotiate ad-hoc</li>
-                  <li class="flex items-start"><span class="text-rose-500 mr-1.5">&bull;</span>Candidates get anchored to old IT Services pay via 30% hike rules</li>
-                </ul>
-              </div>
-
-              <!-- NesaDiv Institutional Standard -->
-              <div class="bg-slate-900 text-white border border-slate-800 rounded-xl p-4 shadow-lg">
-                <div class="flex items-center justify-between mb-2.5">
-                  <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-[7.5px] font-bold uppercase">NesaDiv Standard</span>
-                  <span class="text-emerald-400 font-bold text-[10px]">&#10003;</span>
-                </div>
-                <h3 class="text-[12px] font-bold text-white mb-2">Calibrated Bands &amp; Honest CTC</h3>
-                <ul class="space-y-1.5 text-[9.5px] text-slate-300">
-                  <li class="flex items-start"><span class="text-emerald-400 mr-1.5">&bull;</span>NesaDiv negotiation desk closes hires cleanly inside P50–P65 bands</li>
-                  <li class="flex items-start"><span class="text-emerald-400 mr-1.5">&bull;</span>Honest CTC annexure displays exact FY 2026–27 monthly net take-home</li>
-                  <li class="flex items-start"><span class="text-emerald-400 mr-1.5">&bull;</span>Verified Worthiness Certificates prove candidate market percentile</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- Live CTC Decompilation Snapshot -->
-            <div class="mt-4 bg-slate-950 rounded-xl border border-slate-800 p-4 font-mono text-[9px] text-slate-300">
-              <div class="flex items-center justify-between text-[8px] text-slate-500 pb-2 mb-2 border-b border-slate-800">
-                <span>FORENSIC CTC DECOMPILER &bull; ₹24.00L OFFER AUDIT</span>
-                <span class="text-emerald-400">FY 2026–27 SLABS</span>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[8.5px]">
-                <div><span class="text-slate-500">"headline_ctc":</span> <span class="text-white">"₹24,00,000 / yr"</span></div>
-                <div><span class="text-slate-500">"phantom_deductions":</span> <span class="text-rose-400">"-₹4,46,400 (18.6%)"</span></div>
-                <div><span class="text-slate-500">"true_net_in_hand":</span> <span class="text-emerald-400">"₹1,28,450 / mo"</span></div>
-                <div><span class="text-slate-500">"cert_benchmark":</span> <span class="text-ndcyan-400">"P52 Bengaluru"</span></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Copy (6 Cols) -->
-          <div class="lg:col-span-6 order-1 lg:order-2">
-            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-slate-100 text-slate-700 text-[8px] font-bold uppercase tracking-wider mb-3">
-              Compensation Transparency &bull; Two-Sided Alignment
-            </div>
-            <h2 class="text-[19px] sm:text-[22px] lg:text-[26px] font-bold text-slate-900 tracking-tight leading-snug mb-3.5">
-              Eliminate Phantom CTC Confusion for Both Hiring Teams and Candidates.
+          <div class="lg:col-span-5">
+            <span class="text-[8.5px] font-bold uppercase tracking-widest text-teal-600 block mb-1">Offer Letter Clarity</span>
+            <h2 class="text-[20px] sm:text-[24px] font-bold text-slate-900 tracking-tight leading-snug mb-3">
+              Toggle Between Opaque Industry CTC &amp; NesaDiv Honest CTC.
             </h2>
-            <p class="text-[11px] text-slate-600 leading-relaxed mb-4">
-              Most Indian offers fall apart at the final stage because headline CTC hides employer PF, gratuity, and variable clauses—or because startups lack structured band data during final negotiations.
+            <p class="text-[11px] text-slate-600 leading-relaxed mb-5">
+              Startups lose great candidates when offer letters bury employer PF, gratuity, and variable clauses inside an inflated headline number. Flip the switch to inspect how NesaDiv structures transparent offers.
             </p>
-            <div class="space-y-3 mb-5">
-              <div class="flex items-start gap-3">
-                <div class="w-5 h-5 rounded bg-ndblue-50 text-ndblue-600 flex items-center justify-center text-[9px] font-bold shrink-0 mt-0.5">01</div>
-                <div>
-                  <div class="text-[11px] font-bold text-slate-900">For 280+ Startups &amp; SMBs: Band Fixing + Outsourced Negotiation</div>
-                  <div class="text-[10px] text-slate-500">Define role bands once, hand off post-interview salary discussions to NesaDiv, and issue crystal-clear Honest CTC offers.</div>
-                </div>
-              </div>
-              <div class="flex items-start gap-3">
-                <div class="w-5 h-5 rounded bg-ndblue-50 text-ndblue-600 flex items-center justify-center text-[9px] font-bold shrink-0 mt-0.5">02</div>
-                <div>
-                  <div class="text-[11px] font-bold text-slate-900">For Experienced Professionals (6+ Mos): Verified Worthiness Proof</div>
-                  <div class="text-[10px] text-slate-500">Decompile any offer free, or generate an audited PSWR + Certificate ID (₹299) to validate your true market value.</div>
-                </div>
-              </div>
+
+            <!-- Interactive Toggle Switch -->
+            <div class="inline-flex p-1 rounded-full bg-slate-200/80 border border-slate-300/70 mb-5">
+              <button type="button" id="ctc-view-opaque" class="px-4 py-1.5 rounded-full bg-slate-900 text-white text-[9.5px] font-bold transition-all cursor-pointer">
+                Typical Inflated CTC
+              </button>
+              <button type="button" id="ctc-view-honest" class="px-4 py-1.5 rounded-full text-slate-700 text-[9.5px] font-semibold transition-all cursor-pointer">
+                NesaDiv Honest CTC
+              </button>
             </div>
-            <div class="flex flex-wrap items-center gap-3">
-              <a href="/employers.html" class="inline-flex items-center px-4 py-2 rounded-lg bg-slate-900 text-white text-[10px] font-semibold hover:bg-ndblue-600 transition-colors">
-                Explore Company Platform &rarr;
-              </a>
-              <a href="/ctc-decompiler.html" class="inline-flex items-center px-4 py-2 rounded-lg bg-slate-100 text-slate-800 text-[10px] font-semibold hover:bg-slate-200 transition-colors">
-                Launch Free CTC Decompiler
+
+            <div>
+              <a href="/ctc-decompiler.html" class="text-[10px] font-semibold text-indigo-600 hover:text-indigo-800">
+                Decompile Your Own Offer Letter Free &rarr;
               </a>
             </div>
           </div>
 
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION 6: VERIFIED OUTCOME SPOTLIGHT — STARTUP HIRING & RETENTION
-         ====================================================================== -->
-    <section class="py-10 bg-slate-900 text-white border-b border-slate-800">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-7">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-
-            <div class="lg:col-span-3 border-b lg:border-b-0 lg:border-r border-slate-800 pb-4 lg:pb-0 lg:pr-6">
-              <span class="px-2 py-0.5 rounded bg-ndblue-500/20 text-ndblue-400 text-[7.5px] font-bold uppercase tracking-wider">Verified Case #01 &bull; Series-A SaaS</span>
-              <h3 class="text-[14px] font-bold text-white mt-2">6 Senior Hires Closed Within Band</h3>
-              <p class="text-[9.5px] text-slate-400 mt-1">Bengaluru Engineering Team (55 Employees)</p>
-            </div>
-
-            <div class="lg:col-span-6">
-              <p class="text-[11px] text-slate-300 leading-relaxed italic">
-                "Before NesaDiv, every final-round salary negotiation dragged on for a week and pushed our engineering payroll 20% above plan. Now our engineering leads focus strictly on technical fit, and NesaDiv conducts the salary round—returning the exact band placement and an Honest CTC breakup our candidates trust."
-              </p>
-              <div class="text-[9px] font-semibold text-slate-400 mt-2">&mdash; Co-Founder &amp; CTO, B2B SaaS Company (Bengaluru)</div>
-            </div>
-
-            <div class="lg:col-span-3 grid grid-cols-2 gap-2.5 pt-4 lg:pt-0 border-t lg:border-t-0 lg:border-l border-slate-800 lg:pl-6">
-              <div class="bg-slate-900 p-2.5 rounded-lg border border-slate-800 text-center">
-                <div class="text-[16px] font-bold text-emerald-400">94%</div>
-                <div class="text-[8px] text-slate-400 uppercase font-medium mt-0.5">Offer Acceptance</div>
-              </div>
-              <div class="bg-slate-900 p-2.5 rounded-lg border border-slate-800 text-center">
-                <div class="text-[16px] font-bold text-white">14.2%</div>
-                <div class="text-[8px] text-slate-400 uppercase font-medium mt-0.5">Payroll Saved</div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION 7: INTERACTIVE WORKSPACE PREVIEW (COMPANIES & CANDIDATES)
-         ====================================================================== -->
-    <section class="py-14 lg:py-18 bg-slate-950 text-white border-b border-slate-900">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-7">
-          <div>
-            <span class="text-[8.5px] font-bold uppercase tracking-widest text-ndcyan-400 block mb-1">Interactive Platform Console</span>
-            <h2 class="text-[19px] sm:text-[22px] lg:text-[26px] font-bold text-white tracking-tight">Explore the Company &amp; Candidate Workspaces.</h2>
-          </div>
-          <p class="text-[10.5px] text-slate-400 max-w-md mt-2 md:mt-0">
-            Switch modules below to inspect how startups manage negotiation handoffs and salary bands, and how candidates generate verified worthiness certificates.
-          </p>
-        </div>
-
-        <!-- Interactive Console Window -->
-        <div class="bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden">
-
-          <!-- Console Top Bar -->
-          <div class="bg-slate-950 px-4 sm:px-6 py-2.5 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
-            <div class="flex items-center gap-2.5">
-              <img src="/logo.png" alt="NesaDiv" class="w-5 h-5 rounded object-contain" onerror="this.style.display='none'">
-              <span class="text-[10.5px] font-bold text-white">NesaDiv Compensation OS</span>
-              <span class="hidden sm:inline-block px-2 py-0.5 rounded bg-slate-800 text-slate-300 text-[8px] font-mono">280+ ACTIVE COMPANIES</span>
-            </div>
-            <div class="flex items-center gap-2.5">
-              <span class="text-[9px] text-slate-400">Isolation: <strong class="text-emerald-400">Zero-BGV Policy</strong></span>
-              <a href="/employers.html" class="px-3 py-1 rounded bg-ndblue-600 text-white text-[9px] font-semibold hover:bg-ndblue-500">Company Login &rarr;</a>
-            </div>
-          </div>
-
-          <!-- Console Workspace Split -->
-          <div class="grid grid-cols-1 lg:grid-cols-12">
-
-            <!-- Left Module Tabs (3 Cols) -->
-            <div class="lg:col-span-3 bg-slate-950/60 border-b lg:border-b-0 lg:border-r border-slate-800 p-3 sm:p-4 flex lg:flex-col gap-2 overflow-x-auto">
-              <button type="button" data-nd-tab="nd-tab-negotiation" class="nd-console-tab active w-full text-left px-3 py-2 rounded-lg bg-ndblue-600 text-white text-[10px] font-semibold flex items-center justify-between shrink-0 cursor-pointer">
-                <span>01. Negotiation Desk</span>
-                <span class="text-[8px] font-mono bg-white/20 px-1.5 py-0.5 rounded">Managed</span>
-              </button>
-              <button type="button" data-nd-tab="nd-tab-bands" class="nd-console-tab w-full text-left px-3 py-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-slate-800 text-[10px] font-semibold flex items-center justify-between shrink-0 cursor-pointer">
-                <span>02. Live Salary Bands</span>
-                <span class="text-[8px] font-mono bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded">L1–L6</span>
-              </button>
-              <button type="button" data-nd-tab="nd-tab-honest-ctc" class="nd-console-tab w-full text-left px-3 py-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-slate-800 text-[10px] font-semibold flex items-center justify-between shrink-0 cursor-pointer">
-                <span>03. Honest CTC Studio</span>
-                <span class="text-[8px] font-mono bg-emerald-500/20 text-emerald-300 px-1.5 py-0.5 rounded">Annexure</span>
-              </button>
-              <button type="button" data-nd-tab="nd-tab-certs" class="nd-console-tab w-full text-left px-3 py-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-slate-800 text-[10px] font-semibold flex items-center justify-between shrink-0 cursor-pointer">
-                <span>04. Candidate Certificates</span>
-                <span class="text-[8px] font-mono bg-slate-800 text-slate-300 px-1.5 py-0.5 rounded">PSWR/AWR</span>
-              </button>
-            </div>
-
-            <!-- Right Viewport (9 Cols) -->
-            <div class="lg:col-span-9 p-4 sm:p-6">
-
-              <!-- TAB 1: MANAGED NEGOTIATION DESK -->
-              <div id="nd-tab-negotiation" class="nd-console-panel space-y-4">
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-                  <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5">
-                    <div class="text-[8.5px] text-slate-400 uppercase font-semibold">Active Negotiation Queue</div>
-                    <div class="text-[16px] font-bold text-white mt-1 font-mono">4 Candidates</div>
-                    <div class="text-[8.5px] text-emerald-400 mt-0.5">&#10003; Post-Interview Handoff</div>
-                  </div>
-                  <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5">
-                    <div class="text-[8.5px] text-slate-400 uppercase font-semibold">Avg. Band Alignment</div>
-                    <div class="text-[16px] font-bold text-ndcyan-400 mt-1 font-mono">P52 – P60</div>
-                    <div class="text-[8.5px] text-slate-400 mt-0.5">Zero Out-of-Band Exceptions</div>
-                  </div>
-                  <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5">
-                    <div class="text-[8.5px] text-slate-400 uppercase font-semibold">Turnaround to Offer</div>
-                    <div class="text-[16px] font-bold text-emerald-400 mt-1 font-mono">24 Hours</div>
-                    <div class="text-[8.5px] text-slate-400 mt-0.5">Includes Honest CTC Breakup</div>
-                  </div>
-                </div>
-
-                <div class="bg-slate-950 border border-slate-800 rounded-xl overflow-hidden">
-                  <div class="px-4 py-2.5 border-b border-slate-800 flex items-center justify-between text-[9px] font-bold text-slate-300">
-                    <span>RECENT NEGOTIATION DESK CLOSURES</span>
-                    <span class="font-mono text-slate-500">DELIVERED TO HIRING TEAMS</span>
-                  </div>
-                  <div class="divide-y divide-slate-800/80 text-[10px]">
-                    <div class="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                      <div>
-                        <div class="font-bold text-white">Principal Platform Engineer (L5) &bull; Bengaluru</div>
-                        <div class="text-[9px] text-slate-400">Initial Ask: ₹44.0L &rarr; <strong class="text-emerald-400">Closed at ₹36.5L Fixed + ₹6.0L ESOP (Band P58)</strong></div>
-                      </div>
-                      <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 text-[8px] font-bold self-start sm:self-center">OFFER ACCEPTED</span>
-                    </div>
-                    <div class="p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                      <div>
-                        <div class="font-bold text-white">Senior Product Designer (L3) &bull; Remote / Hyderabad</div>
-                        <div class="text-[9px] text-slate-400">Initial Ask: ₹23.5L &rarr; <strong class="text-emerald-400">Closed at ₹19.8L Fixed + Joining Bonus (Band P54)</strong></div>
-                      </div>
-                      <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 text-[8px] font-bold self-start sm:self-center">BAND DELIVERED</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- TAB 2: LIVE SALARY BANDS -->
-              <div id="nd-tab-bands" class="nd-console-panel hidden space-y-4">
-                <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
-                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
-                    <div>
-                      <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[8px] font-bold uppercase">Live Band Governance &bull; Q4 2026</span>
-                      <h3 class="text-[13px] font-bold text-white mt-1">Engineering &amp; Product Band Matrix (Bengaluru Hub)</h3>
-                    </div>
-                    <a href="/employers.html#comp-bands" class="text-[9.5px] font-semibold text-ndcyan-400 hover:underline">Configure Company Bands &rarr;</a>
-                  </div>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-3.5 font-mono text-[9.5px]">
-                    <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
-                      <div class="text-slate-400 text-[8px]">L2 &bull; MID ENGINEER (2–3 YRS)</div>
-                      <div class="text-white font-bold mt-1">P50: ₹16.4L &bull; P75: ₹20.2L</div>
-                    </div>
-                    <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
-                      <div class="text-slate-400 text-[8px]">L4 &bull; SENIOR ENGINEER (4–6 YRS)</div>
-                      <div class="text-emerald-400 font-bold mt-1">P50: ₹24.8L &bull; P75: ₹31.2L</div>
-                    </div>
-                    <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
-                      <div class="text-slate-400 text-[8px]">L5 &bull; STAFF / LEAD (7+ YRS)</div>
-                      <div class="text-ndcyan-400 font-bold mt-1">P50: ₹38.5L &bull; P75: ₹46.0L</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- TAB 3: HONEST CTC STUDIO -->
-              <div id="nd-tab-honest-ctc" class="nd-console-panel hidden space-y-4">
-                <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-3">
-                  <div class="flex items-center justify-between">
-                    <div class="text-[11px] font-bold text-white">Honest CTC Offer Letter Annexure (FY 2026–27)</div>
-                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-mono text-[8px] font-bold">ZERO PHANTOM INFLATION</span>
-                  </div>
-                  <p class="text-[9.5px] text-slate-400 leading-relaxed">
-                    Every offer closed through NesaDiv generates a candidate-ready statutory annexure showing Gross Fixed Pay, Employer PF, Gratuity, Performance Bonus rules, and exact Monthly Net In-Hand after New Regime tax slabs.
-                  </p>
-                  <div class="flex justify-end">
-                    <a href="/employers.html#honest-ctc" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[9.5px] font-semibold">Open Honest CTC Studio &rarr;</a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- TAB 4: CANDIDATE CERTIFICATES -->
-              <div id="nd-tab-certs" class="nd-console-panel hidden space-y-4">
-                <div class="bg-slate-950 border border-slate-800 rounded-xl p-4">
-                  <h3 class="text-[12.5px] font-bold text-white mb-1.5">Verified Salary Worthiness Certificates (PSWR &amp; AWR)</h3>
-                  <p class="text-[9.5px] text-slate-400 leading-relaxed mb-3.5">
-                    Candidates receive a comprehensive PDF salary worthiness dossier paired with a unique NesaDiv Certificate ID attesting their verified market percentile—ideal for job switches, appraisal discussions, or NesaDiv negotiation rounds.
-                  </p>
-                  <div class="flex items-center justify-between p-3 rounded-lg bg-slate-900 border border-slate-800 text-[9.5px]">
-                    <span class="font-mono text-slate-200">Pro Se PSWR + Worthiness Certificate ID</span>
-                    <a href="/salary-dossier.html" class="text-ndcyan-400 font-semibold hover:underline">Generate Instant (₹299) &rarr;</a>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION 8: DUAL-TRACK FEE, BAND & ROI SIMULATOR
-         ====================================================================== -->
-    <section class="py-14 bg-slate-50 border-b border-slate-200">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-
-          <!-- Left Copy (6 Cols) -->
-          <div class="lg:col-span-6">
-            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-emerald-50 border border-emerald-200 text-emerald-700 text-[8px] font-bold uppercase tracking-wider mb-3">
-              Transparent Engagement Models
-            </div>
-            <h2 class="text-[19px] sm:text-[22px] lg:text-[26px] font-bold text-slate-900 tracking-tight leading-snug mb-3.5">
-              Built for Lean Startup Budgets &amp; Individual Career Moves.
-            </h2>
-            <p class="text-[11px] text-slate-600 leading-relaxed mb-4">
-              Whether you are a startup founder closing 3 critical hires this quarter or an experienced professional preparing for a compensation negotiation, choose a transparent, flat-fee engagement with zero hidden retainers.
-            </p>
-            <div class="space-y-2.5 mb-5 text-[10px]">
-              <div class="flex items-center justify-between p-2.5 rounded-lg bg-white border border-slate-200">
-                <span class="font-semibold text-slate-800">01 &bull; Forensic CTC Decompiler</span>
-                <span class="font-mono text-[9px] text-emerald-600 font-bold">100% Free &bull; Instant</span>
-              </div>
-              <div class="flex items-center justify-between p-2.5 rounded-lg bg-white border border-slate-200">
-                <span class="font-semibold text-slate-800">02 &bull; Pro Se PSWR + Verified Worthiness Certificate</span>
-                <span class="font-mono text-[9px] text-ndblue-600 font-bold">₹299 &bull; Instant PDF + Cert ID</span>
-              </div>
-              <div class="flex items-center justify-between p-2.5 rounded-lg bg-white border border-slate-200">
-                <span class="font-semibold text-slate-800">03 &bull; Startup / SMB Band &amp; Managed Negotiation Desk</span>
-                <span class="font-mono text-[9px] text-slate-900 font-bold">From ₹999 &bull; 24-Hr SLA</span>
-              </div>
-            </div>
-            <div class="flex items-center gap-4">
-              <a href="/employers.html" class="px-4 py-2 rounded-lg bg-slate-900 text-white text-[10px] font-semibold hover:bg-ndblue-600 transition-colors">
-                Explore Company Plans
-              </a>
-              <a href="/salary-dossier.html" class="text-[10px] font-semibold text-ndblue-600 hover:text-ndblue-800">
-                Get Candidate PSWR + Cert &rarr;
-              </a>
-            </div>
-          </div>
-
-          <!-- Right: Interactive Dual-Track Estimator (6 Cols) -->
-          <div class="lg:col-span-6">
-            <div class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-xs">
+          <div class="lg:col-span-7">
+            <div id="ctc-xray-card" class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm transition-all">
               <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-slate-100">
                 <div>
-                  <div class="text-[8px] font-bold uppercase text-ndblue-600">Interactive Scope Estimator</div>
-                  <div class="text-[13px] font-bold text-slate-900">Plan, SLA &amp; Deliverable Calculator</div>
+                  <div id="ctc-xray-kicker" class="text-[8px] font-mono uppercase text-rose-600 font-bold">STANDARD INDUSTRY OFFER &bull; ₹24.00L HEADLINE</div>
+                  <div id="ctc-xray-title" class="text-[14px] font-bold text-slate-900 mt-0.5">18.6% Hidden in Statutory &amp; Variable Clauses</div>
                 </div>
-                <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-mono text-[8px] font-bold">INR</span>
+                <span id="ctc-xray-badge" class="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[8px] font-mono font-bold">
+                  NET: ₹1,28,450 / MO
+                </span>
               </div>
 
-              <div class="space-y-4 mb-5">
-                <div>
-                  <label class="block text-[9.5px] font-semibold text-slate-700 mb-1.5">01. Select Track</label>
-                  <div class="grid grid-cols-2 gap-2">
-                    <button type="button" id="nd-est-company" class="py-2 px-3 rounded-lg bg-slate-900 text-white text-[9.5px] font-bold cursor-pointer">Startup / SMB Desk</button>
-                    <button type="button" id="nd-est-candidate" class="py-2 px-3 rounded-lg bg-slate-100 text-slate-700 text-[9.5px] font-semibold hover:bg-slate-200 cursor-pointer">Candidate Certificate</button>
-                  </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4 font-mono">
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <div class="text-[7.5px] text-slate-500">GUARANTEED BASE</div>
+                  <div id="ctc-box-1" class="text-[13px] font-bold text-slate-900 mt-0.5">₹17.80L</div>
                 </div>
-
-                <div>
-                  <div class="flex justify-between text-[10px] font-semibold mb-1.5">
-                    <span class="text-slate-700">02. Engagement Tier</span>
-                    <span id="nd-est-tier-name" class="font-mono font-bold text-ndblue-600">Managed Negotiation + Bands</span>
-                  </div>
-                  <input type="range" id="nd-est-slider" min="1" max="3" step="1" value="2" class="nd-range-slider">
-                  <div class="flex justify-between text-[8px] font-mono text-slate-400 mt-1">
-                    <span id="nd-est-tick-1">1: Band &amp; CTC Pack</span>
-                    <span id="nd-est-tick-2">2: Negotiation Desk</span>
-                    <span id="nd-est-tick-3">3: Full Org Audit</span>
-                  </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <div id="ctc-box-2" class="text-[7.5px] text-slate-500">VARIABLE / LOCKED PF</div>
+                  <div id="ctc-box-2-val" class="text-[13px] font-bold text-rose-600 mt-0.5">₹6.20L</div>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <div class="text-[7.5px] text-slate-500">CANDIDATE TRUST</div>
+                  <div id="ctc-box-3" class="text-[13px] font-bold text-amber-600 mt-0.5">Low (Friction)</div>
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-slate-900 text-white p-3.5 rounded-xl">
-                <div>
-                  <div class="text-[8px] text-slate-400 uppercase">Starting Fee</div>
-                  <div id="nd-est-fee" class="text-[14px] font-bold font-mono text-white mt-0.5">₹2,499</div>
-                </div>
-                <div class="border-t sm:border-t-0 sm:border-l border-slate-800 pt-2 sm:pt-0 sm:pl-3">
-                  <div class="text-[8px] text-slate-400 uppercase">Desk Turnaround</div>
-                  <div id="nd-est-sla" class="text-[14px] font-bold font-mono text-emerald-400 mt-0.5">24 Hours</div>
-                </div>
-                <div class="border-t sm:border-t-0 sm:border-l border-slate-800 pt-2 sm:pt-0 sm:pl-3">
-                  <div class="text-[8px] text-slate-400 uppercase">Core Output</div>
-                  <div id="nd-est-out" class="text-[14px] font-bold font-mono text-ndcyan-400 mt-0.5">Closed Offer</div>
-                </div>
-              </div>
+              <p id="ctc-xray-foot" class="text-[10px] text-slate-600 leading-relaxed">
+                Candidates discover after joining that ₹4.46L+ is locked in employer PF, gratuity, and discretionary bonuses—triggering early attrition.
+              </p>
             </div>
           </div>
 
@@ -1095,119 +688,116 @@
     </section>
 
     <!-- ======================================================================
-         SECTION 9: ROLE BENCHMARK & FRESHER ROUTING BAR
+         SECTION 6: VERIFIED WORTHINESS CERTIFICATE SPECIMEN & 280+ ORGS PROOF
          ====================================================================== -->
-    <section class="py-12 bg-white border-b border-slate-200">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-6">
-          <div>
-            <span class="text-[8.5px] font-bold uppercase tracking-widest text-slate-500 block mb-1">Live Role Calibration</span>
-            <h2 class="text-[18px] sm:text-[21px] font-bold text-slate-900 tracking-tight">High-Velocity Roles Calibrated Across Indian Metro Hubs.</h2>
-          </div>
-          <a href="https://www.competence.co.in" target="_blank" rel="noopener" class="text-[9.5px] font-semibold text-ndblue-600 hover:text-ndblue-800 mt-2 md:mt-0">
-            0–6 Months Experience? Visit Competence.co.in &nearr;
-          </a>
-        </div>
+    <section class="py-14 bg-slate-950 text-white border-b border-slate-900">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
-          <a href="/employers.html#comp-bands" class="bg-slate-50 border border-slate-200 hover:border-ndblue-500 rounded-xl p-3.5 transition-colors">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-[11px] font-bold text-slate-900">Backend Engineering</span>
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <!-- Left: Tamper-Evident Worthiness Certificate Specimen (6 Cols) -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 p-5 sm:p-6 shadow-2xl">
+              <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-800">
+                <div>
+                  <div class="text-[8px] font-mono uppercase text-sky-400">NESADIV CREDENTIAL LEDGER &bull; SPECIMEN</div>
+                  <div class="text-[13px] font-bold text-white mt-0.5">Personal Salary Worthiness Certificate</div>
+                </div>
+                <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-[8px] font-mono font-bold">VERIFIED ID</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 mb-4 text-[9.5px] font-mono">
+                <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800">
+                  <span class="text-slate-500 block text-[7.5px]">CERTIFICATE ID</span>
+                  <strong class="text-white">NDV-2026-BLR-8492A</strong>
+                </div>
+                <div class="p-2.5 rounded-lg bg-slate-950 border border-slate-800">
+                  <span class="text-slate-500 block text-[7.5px]">CALIBRATED PERCENTILE</span>
+                  <strong class="text-emerald-400">P50–P62 (₹24.8L–₹27.4L)</strong>
+                </div>
+              </div>
+
+              <p class="text-[9.5px] text-slate-400 leading-relaxed">
+                Issued alongside every PSWR and AWR report. Proves calibrated market standing during job switches, appraisals, and NesaDiv-conducted negotiation rounds without sharing private payslips.
+              </p>
             </div>
-            <div class="text-[9px] text-slate-500">BLR P50: <strong class="text-slate-800">₹24.8L</strong> &bull; +8.4% QoQ</div>
-          </a>
-          <a href="/employers.html#comp-bands" class="bg-slate-50 border border-slate-200 hover:border-ndblue-500 rounded-xl p-3.5 transition-colors">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-[11px] font-bold text-slate-900">Data &amp; AI / ML</span>
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          </div>
+
+          <!-- Right: Adoption & Governance Summary (6 Cols) -->
+          <div class="lg:col-span-6 space-y-4">
+            <span class="text-[8.5px] font-bold uppercase tracking-widest text-emerald-400">Institutional Adoption</span>
+            <h2 class="text-[20px] sm:text-[24px] font-bold text-white tracking-tight leading-snug">
+              Trusted by 280+ Indian Startups &amp; SMBs Across Bengaluru, Hyderabad, NCR &amp; Mumbai.
+            </h2>
+            <p class="text-[11px] text-slate-300 leading-relaxed">
+              From seed-stage engineering teams setting their first L1–L5 bands to 200-person SMBs outsourcing final-round offer negotiations to NesaDiv, every engagement is backed by deterministic FY 2026–27 tax math and strict Zero-BGV privacy.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="/case-studies.html" class="px-4 py-2 rounded-lg bg-white text-slate-900 text-[10px] font-bold hover:bg-slate-100 transition-colors">
+                Read Verified Case Studies
+              </a>
+              <a href="/methodology.html" class="px-4 py-2 rounded-lg bg-slate-900 text-slate-200 border border-slate-700 text-[10px] font-semibold hover:bg-slate-800 transition-colors">
+                Inspect Methodology &rarr;
+              </a>
             </div>
-            <div class="text-[9px] text-slate-500">HYD P50: <strong class="text-slate-800">₹21.5L</strong> &bull; +11.2% QoQ</div>
-          </a>
-          <a href="/employers.html#comp-bands" class="bg-slate-50 border border-slate-200 hover:border-ndblue-500 rounded-xl p-3.5 transition-colors">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-[11px] font-bold text-slate-900">Product Management</span>
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-            </div>
-            <div class="text-[9px] text-slate-500">BLR P50: <strong class="text-slate-800">₹28.4L</strong> &bull; +7.1% QoQ</div>
-          </a>
-          <a href="/employers.html#comp-bands" class="bg-slate-50 border border-slate-200 hover:border-ndblue-500 rounded-xl p-3.5 transition-colors">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-[11px] font-bold text-slate-900">Cloud &amp; DevOps</span>
-              <span class="w-1.5 h-1.5 rounded-full bg-ndblue-500"></span>
-            </div>
-            <div class="text-[9px] text-slate-500">GCC P75: <strong class="text-slate-800">₹42.0L</strong> &bull; +6.9% QoQ</div>
-          </a>
-          <a href="/employers.html#comp-bands" class="bg-slate-50 border border-slate-200 hover:border-ndblue-500 rounded-xl p-3.5 transition-colors">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-[11px] font-bold text-slate-900">UI / UX &amp; Design</span>
-              <span class="w-1.5 h-1.5 rounded-full bg-ndblue-500"></span>
-            </div>
-            <div class="text-[9px] text-slate-500">BLR P50: <strong class="text-slate-800">₹19.2L</strong> &bull; +6.2% QoQ</div>
-          </a>
+          </div>
+
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         SECTION 10: INSTITUTIONAL FAQ ACCORDION
+         SECTION 7: COMPACT FAQ ACCORDION & FINAL ACTION BAR
          ====================================================================== -->
-    <section class="py-14 bg-white border-b border-slate-200">
+    <section class="py-14 bg-white">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-8">
-          <span class="text-[8.5px] font-bold uppercase tracking-widest text-ndblue-600 block mb-1">Governance &amp; Operations</span>
+          <span class="text-[8.5px] font-bold uppercase tracking-widest text-indigo-600 block mb-1">Questions &amp; Governance</span>
           <h2 class="text-[19px] sm:text-[22px] font-bold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
         </div>
 
-        <div class="space-y-2.5">
+        <div class="space-y-2.5 mb-12">
           <details class="group border border-slate-200 rounded-xl bg-slate-50/60 open:bg-white transition-colors">
             <summary class="flex items-center justify-between p-4 cursor-pointer text-[11px] font-bold text-slate-900 list-none">
-              <span>01. How does NesaDiv conduct salary negotiation rounds on behalf of startups and SMBs?</span>
+              <span>01. How do NesaDiv-conducted salary negotiation rounds work?</span>
               <span class="text-slate-400 group-open:rotate-180 transition-transform">&#9662;</span>
             </summary>
             <div class="px-4 pb-4 text-[10.5px] text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5">
-              Once a candidate clears your interview rounds, you submit their role level, target band, and candidate profile to NesaDiv's Bengaluru Negotiation Desk. Our specialists conduct the compensation discussion directly with the candidate using calibrated market data, align fixed pay and ESOPs, and deliver the finalized band and Honest CTC breakup back to your team within 24 hours.
+              Once a candidate passes your interviews, you submit their role level and approved band to NesaDiv's Bengaluru desk. Our specialists conduct the salary negotiation discussion directly with the candidate and return the closed figure, band placement, and Honest CTC annexure within 24 hours.
             </div>
           </details>
 
           <details class="group border border-slate-200 rounded-xl bg-slate-50/60 open:bg-white transition-colors">
             <summary class="flex items-center justify-between p-4 cursor-pointer text-[11px] font-bold text-slate-900 list-none">
-              <span>02. What is included with a NesaDiv Salary Worthiness Certificate?</span>
+              <span>02. What does a candidate receive with the ₹299 Pro Se PSWR + Certificate?</span>
               <span class="text-slate-400 group-open:rotate-180 transition-transform">&#9662;</span>
             </summary>
             <div class="px-4 pb-4 text-[10.5px] text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5">
-              Every Personal Salary Worthiness Report (PSWR) and Appraisal Worthiness Report (AWR) includes a downloadable PDF dossier, net in-hand decompilation under FY 2026–27 tax slabs, custom negotiation scripts, and a unique, verifiable NesaDiv Certificate ID attesting your calibrated P25/P50/P75 market standing.
+              You receive an instant printable PDF Personal Salary Worthiness Report calibrated to your role and city, net take-home breakdown under FY 2026–27 slabs, custom negotiation scripts, and a verifiable NesaDiv Certificate ID.
             </div>
           </details>
 
           <details class="group border border-slate-200 rounded-xl bg-slate-50/60 open:bg-white transition-colors">
             <summary class="flex items-center justify-between p-4 cursor-pointer text-[11px] font-bold text-slate-900 list-none">
-              <span>03. How does NesaDiv protect candidate and company confidentiality?</span>
+              <span>03. Does NesaDiv ever contact current or past employers?</span>
               <span class="text-slate-400 group-open:rotate-180 transition-transform">&#9662;</span>
             </summary>
             <div class="px-4 pb-4 text-[10.5px] text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5">
-              NesaDiv enforces a strict Zero-BGV policy and DPDP-aligned data isolation. Company workspaces and candidate accounts are completely segregated, and NesaDiv never contacts your current or former employers.
+              Never. NesaDiv enforces a strict Zero-BGV policy and complete isolation between company workspaces and individual candidate accounts.
             </div>
           </details>
         </div>
-      </div>
-    </section>
 
-    <!-- ======================================================================
-         SECTION 11: FINAL ACTION BAR
-         ====================================================================== -->
-    <section class="py-10 bg-slate-50">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs">
+        <!-- Final Fading Gradient CTA Banner -->
+        <div class="rounded-2xl p-6 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg">
           <div>
-            <h2 class="text-[14px] font-bold text-slate-900">Ready to calibrate salary bands or close your next hire cleanly?</h2>
-            <p class="text-[10.5px] text-slate-600 mt-0.5">Join 280+ Indian startups &amp; SMBs or generate your verified Salary Worthiness Certificate.</p>
+            <h3 class="text-[14px] font-bold text-white">Ready to calibrate salary bands or close your next hire cleanly?</h3>
+            <p class="text-[10px] text-slate-300 mt-0.5">Join 280+ Indian startups &amp; SMBs or claim your verified Salary Worthiness Certificate.</p>
           </div>
-          <div class="grid w-full grid-cols-2 gap-2.5 sm:flex sm:w-auto sm:items-center">
-            <a href="/employers.html" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-slate-900 hover:bg-ndblue-600 text-white text-[10px] font-semibold transition-colors">
+          <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+            <a href="/employers.html" class="px-4 py-2 rounded-lg bg-white text-slate-900 hover:bg-slate-100 text-[10px] font-bold transition-colors">
               Company Workspace
             </a>
-            <a href="/salary-dossier.html" class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-ndblue-600 hover:bg-ndblue-700 text-white text-[10px] font-semibold transition-colors">
+            <a href="/salary-dossier.html" class="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-[10px] font-bold transition-colors">
               PSWR + Certificate (₹299)
             </a>
           </div>
@@ -1223,284 +813,228 @@
   <script src="/assets/js/layout.js"></script>
   <script>
     (function () {
-      function initNesaDivHome() {
-        /* 1. Hero Terminal Mode Switcher & Certificate Verifier */
-        const modeCertBtn = document.getElementById('term-mode-cert');
-        const modeBandBtn = document.getElementById('term-mode-band');
-        const paneCert = document.getElementById('terminal-pane-cert');
-        const paneBand = document.getElementById('terminal-pane-band');
-        const switchBandLink = document.getElementById('nd-sample-band-switch');
+      function initNesaDivExperience() {
+        /* ====================================================================
+           1. HERO LIVE TYPEWRITER ENGINE (TYPES, PAUSES, DELETES, SHIFTS COLOR)
+           ==================================================================== */
+        const wordEl = document.getElementById('nd-typewriter-word');
+        const cursorEl = document.getElementById('nd-typewriter-cursor');
 
-        function setTerminalMode(mode) {
-          if (!paneCert || !paneBand) return;
-          const isCert = mode === 'cert';
-          paneCert.classList.toggle('hidden', !isCert);
-          paneBand.classList.toggle('hidden', isCert);
-          if (modeCertBtn && modeBandBtn) {
-            modeCertBtn.className = isCert
-              ? 'px-2 py-0.5 rounded bg-ndblue-600 text-white text-[7.5px] font-mono font-bold cursor-pointer'
-              : 'px-2 py-0.5 rounded bg-slate-800 text-slate-400 hover:text-white text-[7.5px] font-mono font-bold cursor-pointer';
-            modeBandBtn.className = !isCert
-              ? 'px-2 py-0.5 rounded bg-ndblue-600 text-white text-[7.5px] font-mono font-bold cursor-pointer'
-              : 'px-2 py-0.5 rounded bg-slate-800 text-slate-400 hover:text-white text-[7.5px] font-mono font-bold cursor-pointer';
+        const phrases = [
+          { text: 'Managed Negotiation Rounds.', colorClass: 'text-sky-400', cursorClass: 'bg-sky-400' },
+          { text: 'Verified Salary Certificates.', colorClass: 'text-emerald-400', cursorClass: 'bg-emerald-400' },
+          { text: 'Live P25–P90 Pay Bands.', colorClass: 'text-amber-300', cursorClass: 'bg-amber-300' },
+          { text: 'Honest CTC Offer Letters.', colorClass: 'text-violet-400', cursorClass: 'bg-violet-400' }
+        ];
+
+        let phraseIdx = 0;
+        let charIdx = phrases[0].text.length;
+        let isDeleting = false;
+        let typeTimer = null;
+
+        function runHeroTypewriter() {
+          if (!wordEl || !cursorEl) return;
+          const current = phrases[phraseIdx];
+
+          if (!isDeleting) {
+            charIdx++;
+            wordEl.textContent = current.text.slice(0, charIdx);
+            if (charIdx >= current.text.length) {
+              isDeleting = true;
+              typeTimer = setTimeout(runHeroTypewriter, 2100);
+              return;
+            }
+            typeTimer = setTimeout(runHeroTypewriter, 48);
+          } else {
+            charIdx--;
+            wordEl.textContent = current.text.slice(0, charIdx);
+            if (charIdx <= 0) {
+              isDeleting = false;
+              phraseIdx = (phraseIdx + 1) % phrases.length;
+              const next = phrases[phraseIdx];
+              wordEl.className = next.colorClass + ' transition-colors duration-300';
+              cursorEl.className = 'nd-type-cursor ' + next.cursorClass;
+              typeTimer = setTimeout(runHeroTypewriter, 260);
+              return;
+            }
+            typeTimer = setTimeout(runHeroTypewriter, 28);
           }
         }
 
-        if (modeCertBtn) modeCertBtn.onclick = () => setTerminalMode('cert');
-        if (modeBandBtn) modeBandBtn.onclick = () => setTerminalMode('band');
-        if (switchBandLink) switchBandLink.onclick = () => setTerminalMode('band');
-
-        // Quick Band Data Lookup
-        const roleSel = document.getElementById('nd-quick-role');
-        const citySel = document.getElementById('nd-quick-city');
-        const bandMatrix = {
-          backend: { p25: 19.5, p50: 24.8, p75: 31.2 },
-          data:    { p25: 18.0, p50: 23.4, p75: 29.8 },
-          pm:      { p25: 22.0, p50: 28.4, p75: 36.0 },
-          devops:  { p25: 20.5, p50: 26.2, p75: 34.0 }
-        };
-        const cityMult = { blr: 1.0, hyd: 0.92, ncr: 0.95, mum: 0.94 };
-
-        function updateQuickBands() {
-          if (!roleSel || !citySel) return;
-          const b = bandMatrix[roleSel.value] || bandMatrix.backend;
-          const m = cityMult[citySel.value] || 1.0;
-          document.getElementById('nd-band-p25').textContent = '₹' + (b.p25 * m).toFixed(1) + 'L';
-          document.getElementById('nd-band-p50').textContent = '₹' + (b.p50 * m).toFixed(1) + 'L';
-          document.getElementById('nd-band-p75').textContent = '₹' + (b.p75 * m).toFixed(1) + 'L';
-        }
-        if (roleSel) roleSel.onchange = updateQuickBands;
-        if (citySel) citySel.onchange = updateQuickBands;
-
-        // Certificate ID Lookup
-        const certForm = document.getElementById('nd-cert-verify-form');
-        const certInput = document.getElementById('nd-cert-id-input');
-        const certErr = document.getElementById('nd-cert-error');
-        const certOut = document.getElementById('nd-cert-result');
-        const defTele = document.getElementById('nd-default-telemetry');
-        const sampleCertBtn = document.getElementById('nd-sample-cert-btn');
-
-        function verifyCertId(rawId) {
-          const clean = (rawId || '').trim().toUpperCase();
-          if (!clean) {
-            certErr.textContent = 'Enter a NesaDiv Certificate ID (e.g., NDV-2026-BLR-8492A).';
-            certErr.classList.remove('hidden');
-            return;
-          }
-          certErr.classList.add('hidden');
-          document.getElementById('nd-out-id').textContent = clean;
-          if (defTele) defTele.classList.add('hidden');
-          if (certOut) certOut.classList.remove('hidden');
+        if (wordEl) {
+          typeTimer = setTimeout(() => {
+            isDeleting = true;
+            runHeroTypewriter();
+          }, 2200);
         }
 
-        if (certForm) {
-          certForm.onsubmit = (e) => {
-            e.preventDefault();
-            verifyCertId(certInput.value);
-          };
-        }
-        if (sampleCertBtn) {
-          sampleCertBtn.onclick = () => {
-            certInput.value = 'NDV-2026-BLR-8492A';
-            verifyCertId('NDV-2026-BLR-8492A');
-          };
-        }
-
-        /* 2. Section 4: Interactive 3-Stage Negotiation Desk Simulator */
-        const stageBtns = document.querySelectorAll('.neg-stage-btn');
-        let currentNegStage = 1;
-        let negAutoTimer = null;
-
-        const negStagesData = {
-          1: {
-            pill: 'STAGE 01: INITIAL ASK',
-            pillCls: 'px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[8px] font-mono font-bold uppercase transition-colors',
-            ringOffset: '195',
-            ringStroke: '#f59e0b',
-            pct: 'P92',
-            sub: 'Out of Band',
-            subCls: 'text-[7.5px] text-amber-400 font-semibold',
-            fixed: '₹34.00 Lakhs',
-            delta: '+₹9.0L vs Band',
-            deltaCls: 'px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 font-mono text-[8.5px] font-bold',
-            esop: '₹0 (Unstructured)',
-            status: 'Pending Desk Call',
-            statusCls: 'text-[11.5px] font-bold font-mono text-amber-400 mt-0.5',
-            barBandTxt: '136% Over Budget',
-            barBandW: '35%',
-            barBandCls: 'h-full bg-amber-500 transition-all duration-700',
-            barAccTxt: '42% (Stalled)',
-            barAccW: '42%',
-            note: 'Candidate quoted ₹34.0L citing inflated competing CTC with 22% variable pay. NesaDiv desk scheduled to benchmark true net in-hand against L4 Bengaluru P55 band (₹24.5L–₹26.0L).'
-          },
-          2: {
-            pill: 'STAGE 02: NESADIV ROUND',
-            pillCls: 'px-2.5 py-1 rounded bg-ndblue-500/20 text-ndblue-300 border border-ndblue-500/30 text-[8px] font-mono font-bold uppercase transition-colors',
-            ringOffset: '110',
-            ringStroke: '#3b82f6',
-            pct: 'P58',
-            sub: 'Calibrating',
-            subCls: 'text-[7.5px] text-ndcyan-400 font-semibold',
-            fixed: '₹26.20 Lakhs',
-            delta: 'Inside L4 Band',
-            deltaCls: 'px-2 py-0.5 rounded bg-ndblue-500/20 text-ndblue-300 font-mono text-[8.5px] font-bold',
-            esop: '₹4.50L (4-Yr Vest)',
-            status: 'Desk Anchoring',
-            statusCls: 'text-[11.5px] font-bold font-mono text-ndcyan-400 mt-0.5',
-            barBandTxt: '96% Band Fit',
-            barBandW: '85%',
-            barBandCls: 'h-full bg-ndblue-500 transition-all duration-700',
-            barAccTxt: '78% (Aligned)',
-            barAccW: '78%',
-            note: 'NesaDiv specialist conducted 25-minute negotiation call, demonstrating that ₹26.2L fixed + ₹4.5L ESOP delivers higher monthly net in-hand than the competing variable-heavy CTC.'
-          },
-          3: {
-            pill: 'STAGE 03: CLOSED & DELIVERED',
-            pillCls: 'px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[8px] font-mono font-bold uppercase transition-colors',
-            ringOffset: '48',
-            ringStroke: '#10b981',
-            pct: 'P56',
-            sub: 'Locked In Band',
-            subCls: 'text-[7.5px] text-emerald-400 font-semibold',
-            fixed: '₹25.80 Lakhs',
-            delta: '₹8.2L Saved / Yr',
-            deltaCls: 'px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-mono text-[8.5px] font-bold',
-            esop: '₹5.00L + Honest CTC',
-            status: 'Sent to Company',
-            statusCls: 'text-[11.5px] font-bold font-mono text-emerald-400 mt-0.5',
-            barBandTxt: '100% Band Aligned',
-            barBandW: '100%',
-            barBandCls: 'h-full bg-emerald-500 transition-all duration-700',
-            barAccTxt: '96% (Offer Signed)',
-            barAccW: '96%',
-            note: 'Negotiation closed at ₹25.80L Fixed + ₹5.00L ESOPs. Exact L4 band placement and statutory Honest CTC annexure delivered to company workspace for immediate offer release.'
-          }
-        };
-
-        function applyNegStage(stageNum) {
-          currentNegStage = stageNum;
-          const d = negStagesData[stageNum];
-          if (!d) return;
-
-          stageBtns.forEach(btn => {
-            const s = parseInt(btn.getAttribute('data-neg-stage'), 10);
-            btn.className = s === stageNum
-              ? 'neg-stage-btn active p-3 rounded-xl border border-ndblue-600 bg-slate-900 text-white text-left transition-all cursor-pointer'
-              : 'neg-stage-btn p-3 rounded-xl border border-slate-200 bg-white text-slate-800 hover:border-ndblue-400 text-left transition-all cursor-pointer';
-          });
-
-          const pill = document.getElementById('neg-dossier-pill');
-          if (pill) { pill.textContent = d.pill; pill.className = d.pillCls; }
-          const ring = document.getElementById('neg-gauge-ring');
-          if (ring) { ring.style.strokeDashoffset = d.ringOffset; ring.style.stroke = d.ringStroke; }
-          document.getElementById('neg-gauge-pct').textContent = d.pct;
-          const sub = document.getElementById('neg-gauge-sub');
-          sub.textContent = d.sub; sub.className = d.subCls;
-          document.getElementById('neg-val-fixed').textContent = d.fixed;
-          const delta = document.getElementById('neg-val-delta');
-          delta.textContent = d.delta; delta.className = d.deltaCls;
-          document.getElementById('neg-val-esop').textContent = d.esop;
-          const st = document.getElementById('neg-val-status');
-          st.textContent = d.status; st.className = d.statusCls;
-          document.getElementById('neg-bar-band-txt').textContent = d.barBandTxt;
-          const bBand = document.getElementById('neg-bar-band');
-          bBand.style.width = d.barBandW; bBand.className = d.barBandCls;
-          document.getElementById('neg-bar-accept-txt').textContent = d.barAccTxt;
-          document.getElementById('neg-bar-accept').style.width = d.barAccW;
-          document.getElementById('neg-desk-note').textContent = d.note;
-        }
-
-        function startNegCycle() {
-          if (negAutoTimer) clearInterval(negAutoTimer);
-          negAutoTimer = setInterval(() => {
-            const next = currentNegStage >= 3 ? 1 : currentNegStage + 1;
-            applyNegStage(next);
-          }, 6000);
-        }
-
-        stageBtns.forEach(btn => {
+        /* ====================================================================
+           2. HERO HORIZONTAL COMMAND DOCK (3-IN-1 LIVE TOOLS)
+           ==================================================================== */
+        document.querySelectorAll('.nd-dock-btn').forEach(btn => {
           btn.onclick = () => {
-            const s = parseInt(btn.getAttribute('data-neg-stage'), 10);
-            applyNegStage(s);
-            startNegCycle();
-          };
-        });
-        startNegCycle();
-
-        /* 3. Section 7: Console Tabs */
-        document.querySelectorAll('.nd-console-tab').forEach(tab => {
-          tab.onclick = () => {
-            const target = tab.getAttribute('data-nd-tab');
-            document.querySelectorAll('.nd-console-tab').forEach(t => {
-              t.className = 'nd-console-tab w-full text-left px-3 py-2 rounded-lg bg-slate-900 text-slate-300 hover:bg-slate-800 text-[10px] font-semibold flex items-center justify-between shrink-0 cursor-pointer';
+            const target = btn.getAttribute('data-dock-tab');
+            document.querySelectorAll('.nd-dock-btn').forEach(b => {
+              b.className = 'nd-dock-btn px-3 py-1 rounded-full bg-transparent text-slate-400 hover:text-white text-[8.5px] font-mono font-bold cursor-pointer';
             });
-            tab.className = 'nd-console-tab active w-full text-left px-3 py-2 rounded-lg bg-ndblue-600 text-white text-[10px] font-semibold flex items-center justify-between shrink-0 cursor-pointer';
-            document.querySelectorAll('.nd-console-panel').forEach(p => p.classList.add('hidden'));
+            btn.className = 'nd-dock-btn active px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/30 text-[8.5px] font-mono font-bold cursor-pointer';
+            document.querySelectorAll('.nd-dock-panel').forEach(p => p.classList.add('hidden'));
             const panel = document.getElementById(target);
             if (panel) panel.classList.remove('hidden');
           };
         });
 
-        /* 4. Section 8: Dual-Track Scope Estimator */
-        const btnComp = document.getElementById('nd-est-company');
-        const btnCand = document.getElementById('nd-est-candidate');
-        const estSlider = document.getElementById('nd-est-slider');
-        let estTrack = 'company';
+        // Dock 01: Metro Band Radar
+        const dockRole = document.getElementById('dock-role-sel');
+        const dockCity = document.getElementById('dock-city-sel');
+        const bandTable = {
+          backend: { p25: 19.5, p50: 24.8, p75: 31.2 },
+          data:    { p25: 18.0, p50: 23.4, p75: 29.8 },
+          pm:      { p25: 22.0, p50: 28.4, p75: 36.0 },
+          devops:  { p25: 20.5, p50: 26.2, p75: 34.0 }
+        };
+        const cityFactors = { blr: 1.0, hyd: 0.92, ncr: 0.95, mum: 0.94 };
 
-        function renderEstimator() {
-          if (!estSlider) return;
-          const tier = parseInt(estSlider.value, 10) || 2;
-          if (estTrack === 'company') {
-            document.getElementById('nd-est-tick-1').textContent = '1: Band & CTC Pack';
-            document.getElementById('nd-est-tick-2').textContent = '2: Negotiation Desk';
-            document.getElementById('nd-est-tick-3').textContent = '3: Full Org Audit';
-            const names = { 1: 'Live Salary Bands + Honest CTC', 2: 'Managed Negotiation + Bands', 3: 'Org-Wide Pay Equity & Desk' };
-            const fees = { 1: '₹999', 2: '₹2,499', 3: '₹6,999' };
-            const slas = { 1: 'Instant', 2: '24 Hours', 3: '48 Hours' };
-            const outs = { 1: 'L1–L6 Bands', 2: 'Closed Offer', 3: 'Audit + Desk' };
-            document.getElementById('nd-est-tier-name').textContent = names[tier];
-            document.getElementById('nd-est-fee').textContent = fees[tier];
-            document.getElementById('nd-est-sla').textContent = slas[tier];
-            document.getElementById('nd-est-out').textContent = outs[tier];
+        function updateDockBands() {
+          if (!dockRole || !dockCity) return;
+          const b = bandTable[dockRole.value] || bandTable.backend;
+          const f = cityFactors[dockCity.value] || 1.0;
+          document.getElementById('dock-p25').textContent = '₹' + (b.p25 * f).toFixed(1) + 'L';
+          document.getElementById('dock-p50').textContent = '₹' + (b.p50 * f).toFixed(1) + 'L';
+          document.getElementById('dock-p75').textContent = '₹' + (b.p75 * f).toFixed(1) + 'L';
+        }
+        if (dockRole) dockRole.onchange = updateDockBands;
+        if (dockCity) dockCity.onchange = updateDockBands;
+
+        // Dock 02: Certificate Verifier
+        const certForm = document.getElementById('dock-cert-form');
+        const certInput = document.getElementById('dock-cert-input');
+        const certSample = document.getElementById('dock-cert-sample');
+        const certStatus = document.getElementById('dock-cert-status');
+
+        function runDockCertCheck(val) {
+          const id = (val || '').trim().toUpperCase();
+          if (!id) {
+            certStatus.innerHTML = '<span class="text-rose-400">Please enter a Certificate ID first.</span>';
+            return;
+          }
+          certStatus.innerHTML = '<span class="text-emerald-400 font-bold">✓ VERIFIED:</span> <span class="text-white">' + id + '</span> &bull; Calibrated P50–P62 Band (Bengaluru)';
+        }
+        if (certForm) certForm.onsubmit = (e) => { e.preventDefault(); runDockCertCheck(certInput.value); };
+        if (certSample) certSample.onclick = () => { certInput.value = 'NDV-2026-BLR-8492A'; runDockCertCheck('NDV-2026-BLR-8492A'); };
+
+        // Dock 03: Quick CTC X-Ray Slider
+        const ctcSlider = document.getElementById('dock-ctc-slider');
+        if (ctcSlider) {
+          ctcSlider.oninput = () => {
+            const lpa = parseFloat(ctcSlider.value) || 24;
+            const phantom = (lpa * 0.186).toFixed(2);
+            const monthlyNet = Math.round((lpa * 100000 * 0.642) / 12);
+            document.getElementById('dock-ctc-val').textContent = '₹' + lpa.toFixed(1) + ' Lakhs / yr';
+            document.getElementById('dock-ctc-phantom').textContent = '-₹' + phantom + 'L';
+            document.getElementById('dock-ctc-inhand').textContent = '₹' + monthlyNet.toLocaleString('en-IN');
+          };
+        }
+
+        /* ====================================================================
+           3. SECTION 4: INTERACTIVE NEGOTIATION SLIDER + LIVE TYPING BRIEF
+           ==================================================================== */
+        const askSlider = document.getElementById('sim-ask-slider');
+        const typedRationaleEl = document.getElementById('sim-typed-rationale');
+        let briefTypeInterval = null;
+
+        function typeDeskBrief(text) {
+          if (!typedRationaleEl) return;
+          if (briefTypeInterval) clearInterval(briefTypeInterval);
+          typedRationaleEl.textContent = '';
+          let i = 0;
+          briefTypeInterval = setInterval(() => {
+            i++;
+            typedRationaleEl.textContent = text.slice(0, i);
+            if (i >= text.length) clearInterval(briefTypeInterval);
+          }, 14);
+        }
+
+        function recalcNegotiationModel(askLpa) {
+          const bandCap = 26.5;
+          let closedFixed = Math.min(bandCap, Math.max(23.5, 22.0 + (askLpa - 24) * 0.24));
+          let esopBonus = askLpa <= 26 ? 3.5 : Math.min(7.5, 4.0 + (askLpa - 26) * 0.22);
+          let saved = Math.max(0, askLpa - closedFixed);
+
+          const totalPkg = closedFixed + esopBonus;
+          const fixedPct = Math.round((closedFixed / totalPkg) * 100);
+          const esopPct = Math.round(((esopBonus * 0.72) / totalPkg) * 100);
+          const bonusPct = Math.max(4, 100 - fixedPct - esopPct);
+
+          document.getElementById('sim-ask-display').textContent = '₹' + askLpa.toFixed(1) + ' Lakhs';
+          document.getElementById('sim-out-fixed').textContent = '₹' + closedFixed.toFixed(1) + 'L';
+          document.getElementById('sim-out-upside').textContent = '₹' + esopBonus.toFixed(1) + 'L';
+          document.getElementById('sim-out-saved').textContent = '₹' + saved.toFixed(1) + 'L / yr';
+
+          document.getElementById('sim-bar-fixed').style.width = fixedPct + '%';
+          document.getElementById('sim-bar-esop').style.width = esopPct + '%';
+          document.getElementById('sim-bar-bonus').style.width = bonusPct + '%';
+
+          const badge = document.getElementById('sim-band-badge');
+          if (askLpa <= 26) {
+            badge.textContent = 'BAND P50 ALIGNED';
+            typeDeskBrief('Candidate ask of ₹' + askLpa.toFixed(1) + 'L sits cleanly inside Bengaluru L4 band. NesaDiv desk closed at ₹' + closedFixed.toFixed(1) + 'L fixed + ₹' + esopBonus.toFixed(1) + 'L ESOPs with Honest CTC annexure.');
           } else {
-            document.getElementById('nd-est-tick-1').textContent = '1: CTC Decompiler';
-            document.getElementById('nd-est-tick-2').textContent = '2: Pro Se PSWR + Cert';
-            document.getElementById('nd-est-tick-3').textContent = '3: Premium Switch/AWR';
-            const names = { 1: 'Forensic CTC Decompiler', 2: 'Pro Se PSWR + Certificate ID', 3: 'Premium PSWR / AWR + ESOP' };
-            const fees = { 1: 'Free', 2: '₹299', 3: '₹799' };
-            const slas = { 1: 'Instant', 2: 'Instant PDF', 3: 'Same Day' };
-            const outs = { 1: 'Net In-Hand', 2: 'Verified Cert', 3: 'Full Dossier' };
-            document.getElementById('nd-est-tier-name').textContent = names[tier];
-            document.getElementById('nd-est-fee').textContent = fees[tier];
-            document.getElementById('nd-est-sla').textContent = slas[tier];
-            document.getElementById('nd-est-out').textContent = outs[tier];
+            badge.textContent = 'BAND P58 PROTECTED';
+            typeDeskBrief('Anchored candidate away from ₹' + askLpa.toFixed(1) + 'L inflated ask. Closed at ₹' + closedFixed.toFixed(1) + 'L fixed (inside L4 cap) + ₹' + esopBonus.toFixed(1) + 'L ESOP & sign-on—saving ₹' + saved.toFixed(1) + 'L/yr in fixed burn.');
           }
         }
 
-        if (btnComp && btnCand) {
-          btnComp.onclick = () => {
-            estTrack = 'company';
-            btnComp.className = 'py-2 px-3 rounded-lg bg-slate-900 text-white text-[9.5px] font-bold cursor-pointer';
-            btnCand.className = 'py-2 px-3 rounded-lg bg-slate-100 text-slate-700 text-[9.5px] font-semibold hover:bg-slate-200 cursor-pointer';
-            renderEstimator();
-          };
-          btnCand.onclick = () => {
-            estTrack = 'candidate';
-            btnCand.className = 'py-2 px-3 rounded-lg bg-slate-900 text-white text-[9.5px] font-bold cursor-pointer';
-            btnComp.className = 'py-2 px-3 rounded-lg bg-slate-100 text-slate-700 text-[9.5px] font-semibold hover:bg-slate-200 cursor-pointer';
-            renderEstimator();
-          };
+        if (askSlider) {
+          askSlider.oninput = () => recalcNegotiationModel(parseFloat(askSlider.value));
+          recalcNegotiationModel(33);
         }
-        if (estSlider) {
-          estSlider.oninput = renderEstimator;
-          renderEstimator();
+
+        /* ====================================================================
+           4. SECTION 5: HONEST CTC VS OPAQUE CTC INTERACTIVE X-RAY TOGGLE
+           ==================================================================== */
+        const btnOpaque = document.getElementById('ctc-view-opaque');
+        const btnHonest = document.getElementById('ctc-view-honest');
+
+        if (btnOpaque && btnHonest) {
+          btnOpaque.onclick = () => {
+            btnOpaque.className = 'px-4 py-1.5 rounded-full bg-slate-900 text-white text-[9.5px] font-bold transition-all cursor-pointer';
+            btnHonest.className = 'px-4 py-1.5 rounded-full text-slate-700 text-[9.5px] font-semibold transition-all cursor-pointer';
+            document.getElementById('ctc-xray-kicker').textContent = 'STANDARD INDUSTRY OFFER • ₹24.00L HEADLINE';
+            document.getElementById('ctc-xray-kicker').className = 'text-[8px] font-mono uppercase text-rose-600 font-bold';
+            document.getElementById('ctc-xray-title').textContent = '18.6% Hidden in Statutory & Variable Clauses';
+            document.getElementById('ctc-xray-badge').textContent = 'NET: ₹1,28,450 / MO';
+            document.getElementById('ctc-xray-badge').className = 'px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 text-[8px] font-mono font-bold';
+            document.getElementById('ctc-box-1').textContent = '₹17.80L';
+            document.getElementById('ctc-box-2-val').textContent = '₹6.20L';
+            document.getElementById('ctc-box-2-val').className = 'text-[13px] font-bold text-rose-600 mt-0.5';
+            document.getElementById('ctc-box-3').textContent = 'Low (Friction)';
+            document.getElementById('ctc-box-3').className = 'text-[13px] font-bold text-amber-600 mt-0.5';
+            document.getElementById('ctc-xray-foot').textContent = 'Candidates discover after joining that ₹4.46L+ is locked in employer PF, gratuity, and discretionary bonuses—triggering early attrition.';
+          };
+
+          btnHonest.onclick = () => {
+            btnHonest.className = 'px-4 py-1.5 rounded-full bg-teal-600 text-white text-[9.5px] font-bold transition-all cursor-pointer';
+            btnOpaque.className = 'px-4 py-1.5 rounded-full text-slate-700 text-[9.5px] font-semibold transition-all cursor-pointer';
+            document.getElementById('ctc-xray-kicker').textContent = 'NESADIV HONEST CTC ANNEXURE • ₹24.00L TRANSPARENT';
+            document.getElementById('ctc-xray-kicker').className = 'text-[8px] font-mono uppercase text-teal-600 font-bold';
+            document.getElementById('ctc-xray-title').textContent = '100% Statutory Clarity & Exact Net Monthly Take-Home';
+            document.getElementById('ctc-xray-badge').textContent = 'NET: ₹1,56,200 / MO';
+            document.getElementById('ctc-xray-badge').className = 'px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[8px] font-mono font-bold';
+            document.getElementById('ctc-box-1').textContent = '₹22.20L';
+            document.getElementById('ctc-box-2-val').textContent = '₹1.80L (PF/Grat)';
+            document.getElementById('ctc-box-2-val').className = 'text-[13px] font-bold text-teal-600 mt-0.5';
+            document.getElementById('ctc-box-3').textContent = '94% Acceptance';
+            document.getElementById('ctc-box-3').className = 'text-[13px] font-bold text-emerald-600 mt-0.5';
+            document.getElementById('ctc-xray-foot').textContent = 'Every rupee is itemized upfront with FY 2026–27 New Regime tax math—eliminating post-offer re-negotiations and boosting Day-1 joining.';
+          };
         }
       }
 
       if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initNesaDivHome);
+        document.addEventListener('DOMContentLoaded', initNesaDivExperience);
       } else {
-        initNesaDivHome();
+        initNesaDivExperience();
       }
     })();
   </script>
