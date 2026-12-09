@@ -1,73 +1,84 @@
 /* ==========================================================================
-   NESADIV — SUPABASE CLIENT, SESSION GUARD & GLOBAL LOGOUT
+   NESADIV — SHARED SUPABASE AUTH, ROLE GUARD, LOGOUT & RESEND DISPATCHER
    ========================================================================== */
 
-const ND_SUPABASE_URL = 'https://olyzmkbhbxfydenosjjn.supabase.co';
-const ND_SUPABASE_KEY = 'sb_publishable_4oHv_WTEx2_1doyXfyVEGg_oJ5ZMppd';
+(function () {
+  'use strict';
 
-// Initialize Supabase client (requires @supabase/supabase-js@2 CDN in <head>)
-window.ndSupabase = window.supabase
-  ? window.supabase.createClient(ND_SUPABASE_URL, ND_SUPABASE_KEY)
-  : null;
+  const SUPABASE_URL = window.NESADIV_SUPABASE_URL || 'https://olyzmkbhbxfydenosjjn.supabase.co';
+  const SUPABASE_ANON_KEY = window.NESADIV_SUPABASE_ANON_KEY || 'sb_publishable_4oHv_WTEx2_1doyXfyVEGg_oJ5ZMppd';
 
-/**
- * Global Logout Handler
- * Signs out of Supabase, clears local state, and redirects cleanly.
- * @param {string} redirectTo - Target login page
- */
-window.ndLogout = async function (redirectTo = '/dashboard/login.html') {
-  try {
-    if (window.ndSupabase) {
-      await window.ndSupabase.auth.signOut();
+  function getClient() {
+    if (!window.supabase || !window.supabase.createClient) {
+      console.error('Supabase JS CDN not loaded.');
+      return null;
     }
-  } catch (err) {
-    console.error('Logout error:', err);
-  } finally {
-    localStorage.removeItem('nd_user_role');
+    if (!window._ndSupabaseClient) {
+      window._ndSupabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    }
+    return window._ndSupabaseClient;
+  }
+
+  async function getCurrentSessionAndProfile() {
+    const sb = getClient();
+    if (!sb) return { session: null, profile: null };
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session) return { session: null, profile: null };
+
+    const { data: profile } = await sb
+      .from('profiles')
+      .select('*, companies(*)')
+      .eq('id', session.user.id)
+      .single();
+
+    return { session, profile };
+  }
+
+  async function requireRole(allowedRoles, loginRedirectPath) {
+    const { session, profile } = await getCurrentSessionAndProfile();
+    if (!session || !profile) {
+      window.location.href = loginRedirectPath;
+      return null;
+    }
+    if (Array.isArray(allowedRoles) && !allowedRoles.includes(profile.role)) {
+      if (profile.role === 'employer') window.location.href = '/employer/index.html';
+      else if (profile.role === 'officer' || profile.role === 'godmode') window.location.href = '/backend/index.html';
+      else window.location.href = '/candidate/index.html';
+      return null;
+    }
+    return { session, profile };
+  }
+
+  async function signOutAndRedirect(redirectTo = '/') {
+    const sb = getClient();
+    if (sb) await sb.auth.signOut();
     window.location.href = redirectTo;
   }
-};
 
-/**
- * Session Guard for Protected Pages (Professionals Dashboard & Employer Suite)
- * @param {string} requiredType - 'professional' or 'employer'
- * @returns {Promise<{session: object, profile: object}|null>}
- */
-window.ndRequireAuth = async function (requiredType = 'professional') {
-  const loginUrl =
-    requiredType === 'employer'
-      ? '/employer-app/login.html'
-      : '/dashboard/login.html';
-
-  if (!window.ndSupabase) {
-    window.location.href = loginUrl;
-    return null;
+  async function sendTransactionalEmail({ to, subject, templateType, payload }) {
+    try {
+      const res = await fetch('/api/send-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ to, subject, templateType, payload })
+      });
+      return await res.json();
+    } catch (e) {
+      return { ok: false };
+    }
   }
 
-  const {
-    data: { session },
-    error,
-  } = await window.ndSupabase.auth.getSession();
-
-  if (error || !session) {
-    window.location.href = loginUrl;
-    return null;
+  async function verifyCertificatePublic(certCode) {
+    const res = await fetch('/api/verify-certificate?id=' + encodeURIComponent(certCode));
+    return await res.json();
   }
 
-  // Fetch user profile to verify account_type
-  const { data: profile } = await window.ndSupabase
-    .from('profiles')
-    .select('*')
-    .eq('id', session.user.id)
-    .single();
-
-  if (profile && profile.account_type !== requiredType) {
-    window.location.href =
-      profile.account_type === 'employer'
-        ? '/employer-app/index.html'
-        : '/dashboard/index.html';
-    return null;
-  }
-
-  return { session, profile };
-};
+  window.NesaDivAuth = {
+    getClient,
+    getCurrentSessionAndProfile,
+    requireRole,
+    signOutAndRedirect,
+    sendTransactionalEmail,
+    verifyCertificatePublic
+  };
+})();
