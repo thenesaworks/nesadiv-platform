@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candidate Portal Login — NesaDiv</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="/assets/js/supabase-client.js"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between font-sans antialiased">
+
+  <!-- Top Institutional Bar -->
+  <header class="border-b border-slate-800/80 bg-slate-950/90 px-6 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5">
+      <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+      <span class="font-bold tracking-tight text-white text-lg">NesaDiv</span>
+      <span class="text-xs uppercase tracking-widest text-slate-400 border-l border-slate-700 pl-2.5">Candidate Portal</span>
+    </a>
+    <a href="/" class="text-xs text-slate-400 hover:text-white transition">&larr; Back to Institutional Home</a>
+  </header>
+
+  <!-- Main Auth Card -->
+  <main class="flex-1 flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl">
+      <div class="mb-6">
+        <span class="inline-block text-[11px] font-semibold uppercase tracking-widest text-sky-400 bg-sky-950/60 border border-sky-800/60 px-2.5 py-1 rounded">
+          Zero-BGV Encrypted Workspace
+        </span>
+        <h1 id="auth-heading" class="text-2xl font-bold text-white mt-3">Sign in to Your Worthiness Dossier</h1>
+        <p id="auth-subtext" class="text-sm text-slate-400 mt-1">
+          Access your 300–900 Salary Worthiness Score, forensic offer audits, and verified certificates.
+        </p>
+      </div>
+
+      <!-- Mode Switcher -->
+      <div class="grid grid-cols-2 bg-slate-950 p-1 rounded-lg border border-slate-800 mb-6 text-xs font-semibold">
+        <button id="tab-login" type="button" class="py-2 rounded-md bg-slate-800 text-white transition">Sign In</button>
+        <button id="tab-signup" type="button" class="py-2 rounded-md text-slate-400 hover:text-white transition">Create Dossier</button>
+      </div>
+
+      <!-- Alert Banner -->
+      <div id="auth-alert" class="hidden mb-4 p-3 rounded-lg text-xs border"></div>
+
+      <form id="candidate-auth-form" class="space-y-4">
+        <!-- Sign-up only fields -->
+        <div id="signup-fields" class="hidden space-y-4">
+          <div>
+            <label class="block text-xs font-medium text-slate-300 mb-1">Full Name</label>
+            <input id="full-name" type="text" placeholder="Arjun Nair"
+              class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-sky-500" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">Primary Track</label>
+              <select id="role-track"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:border-sky-500">
+                <option value="Backend Engineering">Backend Engineering</option>
+                <option value="Frontend / Full-Stack">Frontend / Full-Stack</option>
+                <option value="Product Management">Product Management</option>
+                <option value="Data & AI">Data &amp; AI</option>
+                <option value="Design & UX">Design &amp; UX</option>
+                <option value="Operations & Finance">Operations &amp; Finance</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1">Metro Hub</label>
+              <select id="metro-hub"
+                class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:border-sky-500">
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Delhi NCR">Delhi NCR</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+                <option value="Chennai">Chennai</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1">Personal Email Address</label>
+          <input id="email" type="email" required placeholder="you@domain.com"
+            class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-sky-500" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1">Password</label>
+          <input id="password" type="password" required minlength="6" placeholder="••••••••"
+            class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-sky-500" />
+        </div>
+
+        <button id="submit-btn" type="submit"
+          class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold py-2.5 rounded-lg text-sm transition cursor-pointer">
+          Access Candidate Dashboard &rarr;
+        </button>
+      </form>
+
+      <div class="mt-6 pt-5 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+        <span>Hiring for a business?</span>
+        <a href="/employer/login.html" class="text-sky-400 hover:underline font-medium">Employer Portal &rarr;</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-900 py-4 px-6 text-center text-xs text-slate-500">
+    NesaDiv Compensation Intelligence &bull; We never contact your current or past employers.
+  </footer>
+
+  <script>
+    (function () {
+      let mode = 'login';
+      const tabLogin = document.getElementById('tab-login');
+      const tabSignup = document.getElementById('tab-signup');
+      const signupFields = document.getElementById('signup-fields');
+      const heading = document.getElementById('auth-heading');
+      const submitBtn = document.getElementById('submit-btn');
+      const alertBox = document.getElementById('auth-alert');
+
+      function showAlert(msg, isError) {
+        alertBox.textContent = msg;
+        alertBox.className = isError
+          ? 'mb-4 p-3 rounded-lg text-xs border bg-rose-950/60 border-rose-800 text-rose-200'
+          : 'mb-4 p-3 rounded-lg text-xs border bg-emerald-950/60 border-emerald-800 text-emerald-200';
+        alertBox.classList.remove('hidden');
+      }
+
+      tabLogin.addEventListener('click', () => {
+        mode = 'login';
+        tabLogin.className = 'py-2 rounded-md bg-slate-800 text-white transition';
+        tabSignup.className = 'py-2 rounded-md text-slate-400 hover:text-white transition';
+        signupFields.classList.add('hidden');
+        heading.textContent = 'Sign in to Your Worthiness Dossier';
+        submitBtn.textContent = 'Access Candidate Dashboard →';
+        alertBox.classList.add('hidden');
+      });
+
+      tabSignup.addEventListener('click', () => {
+        mode = 'signup';
+        tabSignup.className = 'py-2 rounded-md bg-slate-800 text-white transition';
+        tabLogin.className = 'py-2 rounded-md text-slate-400 hover:text-white transition';
+        signupFields.classList.remove('hidden');
+        heading.textContent = 'Initialize Candidate Worthiness Profile';
+        submitBtn.textContent = 'Create Dossier & Calculate Score →';
+        alertBox.classList.add('hidden');
+      });
+
+      // Redirect immediately if already logged in
+      window.addEventListener('DOMContentLoaded', async () => {
+        const { session, profile } = await window.NesaDivAuth.getCurrentSessionAndProfile();
+        if (session && profile) {
+          if (profile.role === 'employer') window.location.href = '/employer/index.html';
+          else if (profile.role === 'officer' || profile.role === 'godmode') window.location.href = '/backend/index.html';
+          else window.location.href = '/candidate/index.html';
+        }
+      });
+
+      document.getElementById('candidate-auth-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const sb = window.NesaDivAuth.getClient();
+        const email = document.getElementById('email').value.trim();
+        const password = document.getElementById('password').value;
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Authenticating...';
+
+        try {
+          if (mode === 'login') {
+            const { error } = await sb.auth.signInWithPassword({ email, password });
+            if (error) throw error;
+            window.location.href = '/candidate/index.html';
+          } else {
+            const fullName = document.getElementById('full-name').value.trim() || email.split('@')[0];
+            const roleTrack = document.getElementById('role-track').value;
+            const city = document.getElementById('metro-hub').value;
+
+            const { data, error } = await sb.auth.signUp({
+              email,
+              password,
+              options: {
+                data: {
+                  role: 'candidate',
+                  full_name: fullName,
+                  role_track: roleTrack,
+                  city: city
+                }
+              }
+            });
+            if (error) throw error;
+
+            if (data.session) {
+              window.location.href = '/candidate/index.html';
+            } else {
+              showAlert('Account initialized. Check your email inbox to confirm your address, then sign in.', false);
+            }
+          }
+        } catch (err) {
+          showAlert(err.message || 'Authentication failed.', true);
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = mode === 'login'
+            ? 'Access Candidate Dashboard →'
+            : 'Create Dossier & Calculate Score →';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
